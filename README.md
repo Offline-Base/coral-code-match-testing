@@ -10,9 +10,10 @@ This is an experiment, not a product. Every number below was measured on one boa
 
 ## Demo
 
-[![Phone walkthrough: click to play](demo/poster.png)](demo/ask-your-data-demo.mp4)
+<p align="center"><img src="demo/ask-your-data-demo.gif" width="390" alt="Phone walkthrough of Ask your data on the Coral board"></p>
 
-[`demo/ask-your-data-demo.mp4`](demo/ask-your-data-demo.mp4) (87 s, phone size). It was recorded
+The GIF plays at 1.25x. Full quality, real speed: [`demo/ask-your-data-demo.mp4`](demo/ask-your-data-demo.mp4)
+(87 s, 780x1688). It was recorded
 on 2026-12-06 against the live board, in a headless browser driven by `demo/record.js`. The
 captions and the blue tap marker are added for the video only. In order, it shows:
 
