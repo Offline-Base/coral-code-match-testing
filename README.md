@@ -56,6 +56,12 @@ time, but the numbers are real.
 - **Recording it again:** `demo/record_panel.js` drives `demo/stage.html`, which frames the app
   next to a side panel. The panel needs a `board.jpg` beside `stage.html`. It is not in this
   repo because the image used includes Synaptics' marketing artwork.
+- **Vertical version:** `demo/record_vertical.js` and `demo/stage_vertical.html` make 1080x1920
+  versions for short-form video. The chat runs in its phone layout, with the timer and the steps
+  above it and `board.jpg` as a short opening card. The arguments are the same as
+  `record_panel.js`, except that the fifth is the hook shown on the opening card. Join the
+  frames with `setpts=PTS/1.5`, and add a silent audio track (`-f lavfi -i anullsrc`) for
+  platforms that require one.
 
 ## How it works
 

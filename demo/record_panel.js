@@ -38,6 +38,7 @@ const W = 1536, H = 864, SCALE = 1.25;  // 1920x1080 frames
   })();
   const stage = (fn, ...a) => page.evaluate(([fn, a]) => window.stage[fn](...a), [fn, a]);
   const click = async (loc, pause = 250, before = null) => {
+    await loc.scrollIntoViewIfNeeded();
     const b = await loc.boundingBox();
     await stage("point", b.x + b.width / 2, b.y + b.height / 2); await sleep(500);
     await stage("press"); if (before) await before(); await loc.click(); await sleep(pause);
@@ -57,7 +58,10 @@ const W = 1536, H = 864, SCALE = 1.25;  // 1920x1080 frames
   await stage("note", "Read on the board. The file stays there."); await sleep(1800);
   // 2. the rows
   await stage("step", 2); await stage("note", "");
-  await click(app.locator("#v-data"), 1500);
+  await click(app.locator("#v-data"), 0);
+  // wait until the rows of the new file, with the column to sort, are on screen
+  await app.waitForFunction(c => [...document.querySelectorAll(".sortbtn")].some(b => b.textContent.startsWith(c) && b.getBoundingClientRect().width > 0), SORTCOL, { timeout: 30000 });
+  await sleep(1300);
   await stage("note", "Sort or search any column");
   await click(app.locator(".sortbtn", { hasText: SORTCOL }).first(), 900);
   await click(app.locator(".sortbtn", { hasText: SORTCOL }).first(), 1400);

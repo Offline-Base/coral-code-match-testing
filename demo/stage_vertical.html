@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ask your data vertical stage</title>
+<style>
+  /* the chat page's own tokens (eda/app/index.html, light theme) */
+  :root {
+    --bg: #fcfcfc; --rail: #f9f9f9; --surface: #ffffff; --hover: #ececec; --text: #0d0d0d; --text-2: #5d5d5d; --text-3: #8f8f8f;
+    --line-2: rgba(13,13,13,.05); --accent: #3c66bf; --code: #f4f4f4; --seg: #f4f4f4;
+    --composer-shadow: 0 0 0 1px rgba(0,0,0,.06), 0 2px 8px rgba(0,0,0,.04), 0 4px 80px 8px rgba(0,0,0,.024);
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 540px; height: 960px; overflow: hidden; background: var(--rail); color: var(--text);
+    font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  #top { position: absolute; left: 0; top: 0; width: 540px; height: 262px; padding: 0 16px; }
+  .head { height: 62px; display: flex; align-items: center; gap: 10px; }
+  .avatar { width: 40px; height: 40px; border-radius: 12px; box-shadow: var(--composer-shadow); background: url(board.jpg) 47% 79% / 340% auto no-repeat; }
+  .head b { font-size: 16px; font-weight: 600; line-height: 20px; display: block; }
+  .head small { font-size: 13px; color: var(--text-3); line-height: 18px; }
+  .timer { background: var(--surface); border-radius: 24px; box-shadow: var(--composer-shadow); padding: 10px 18px 12px; }
+  .trow { display: flex; align-items: baseline; justify-content: space-between; }
+  .tlabel { display: flex; align-items: center; gap: 8px; font-size: 14px; line-height: 18px; color: var(--text-3); }
+  .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--text); display: none; animation: pulse 1s ease-in-out infinite; }
+  .timer.run .pulse { display: block; }
+  @keyframes pulse { 50% { transform: scale(.6); opacity: .5; } }
+  .tnum { font-size: 38px; line-height: 44px; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .tnum small { font-size: 20px; font-weight: 500; color: var(--text-2); margin-left: 4px; letter-spacing: 0; }
+  .timer.idle .tnum { color: var(--text-3); }
+  .parts { display: flex; gap: 6px; margin-top: 4px; min-height: 26px; }
+  .parts span { white-space: nowrap; font-size: 13px; line-height: 18px; color: var(--text-2); background: var(--code); border-radius: 8px; padding: 4px 8px; font-variant-numeric: tabular-nums; }
+  .parts span b { font-weight: 600; color: var(--text); }
+  /* the steps look like the chat's Chat | Data toggle */
+  #steps { margin: 12px auto 0; width: max-content; display: flex; gap: 2px; padding: 3px; border-radius: 999px; background: var(--seg); }
+  .step { display: flex; align-items: center; gap: 7px; padding: 6px 14px; border-radius: 999px; font-size: 14px; color: var(--text-3); transition: background .3s, color .3s, box-shadow .3s; }
+  .step i { width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid currentColor; display: grid; place-items: center; font: 600 10px/1 inherit; font-style: normal; }
+  .step.on { background: var(--surface); color: var(--text); box-shadow: 0 0 0 1px rgba(0,0,0,.06), 0 1px 3px rgba(0,0,0,.08); }
+  .step.on i { background: var(--text); border-color: var(--text); color: #fff; }
+  .step.done { color: var(--text-2); }
+  #note { height: 26px; margin-top: 8px; text-align: center; font-size: 15px; line-height: 22px; color: var(--text-2); opacity: 0; transition: opacity .3s; white-space: nowrap; }
+  #app { position: absolute; left: 0; top: 262px; width: 540px; height: 698px; border: 0; border-top: 1px solid var(--line-2); background: var(--bg); }
+  /* opening card: the board picture and the one-line pitch */
+  #intro { position: absolute; inset: 0; background: #fff; z-index: 20; transition: opacity .5s; display: flex; align-items: center; justify-content: center; }
+  #intro img { width: 540px; height: 960px; object-fit: contain; }
+  #intro p { position: absolute; left: 50%; top: 47%; transform: translateX(-50%); width: max-content; max-width: 470px; text-align: center;
+    background: rgba(13,13,13,.88); color: #fff; font-size: 24px; line-height: 32px; font-weight: 600; padding: 14px 22px; border-radius: 22px; }
+  #intro.gone { opacity: 0; pointer-events: none; }
+  #foot { position: absolute; right: 12px; top: 20px; font-size: 12px; color: var(--text-3); text-align: right; line-height: 16px; }
+  #dot { position: absolute; left: 270px; top: 1100px; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%;
+    background: rgba(60,102,191,.35); border: 2px solid rgba(60,102,191,.9); z-index: 10; pointer-events: none; transition: left .45s ease, top .45s ease, transform .15s; }
+</style>
+</head>
+<body>
+<div id="top">
+  <div class="head">
+    <span class="avatar"></span>
+    <span><b>Coralboard SL</b><small>Synaptics SL2619 · NPU · offline</small></span>
+  </div>
+  <div class="timer idle" id="timer">
+    <div class="trow">
+      <div class="tlabel"><span class="pulse"></span><span id="tlabel">Time on the board</span></div>
+      <div class="tnum" id="tnum">0.00<small>s</small></div>
+    </div>
+    <div class="parts" id="parts"></div>
+  </div>
+  <div id="steps">
+    <div class="step" data-n="1"><i>1</i>Add a file</div>
+    <div class="step" data-n="2"><i>2</i>See the rows</div>
+    <div class="step" data-n="3"><i>3</i>Ask</div>
+  </div>
+  <p id="note"></p>
+</div>
+<iframe id="app" title="Ask your data"></iframe>
+<div id="foot"></div>
+<div id="intro"><img src="board.jpg" alt="Coralboard SL"><p id="hook"></p></div>
+<div id="dot"></div>
+<script>
+  const $ = id => document.getElementById(id);
+  let t0 = 0, raf = 0;
+  const show = ms => { $("tnum").innerHTML = `${(ms / 1000).toFixed(2)}<small>s</small>`; };
+  window.stage = {
+    intro(on) { $("intro").classList.toggle("gone", !on); },
+    step(n) { document.querySelectorAll(".step").forEach(s => { const k = +s.dataset.n; s.classList.toggle("on", k === n); s.classList.toggle("done", k < n); }); },
+    note(t) { $("note").style.opacity = t ? 1 : 0; if (t) $("note").textContent = t; },
+    point(x, y) { $("dot").style.left = x + "px"; $("dot").style.top = y + "px"; },
+    press() { $("dot").style.transform = "scale(.7)"; setTimeout(() => $("dot").style.transform = "", 160); },
+    timerStart(label) {
+      $("timer").className = "timer run"; $("tlabel").textContent = label; $("parts").replaceChildren(); t0 = performance.now();
+      const tick = () => { show(performance.now() - t0); raf = requestAnimationFrame(tick); }; tick();
+    },
+    timerStop(label, parts) {
+      cancelAnimationFrame(raf); show(performance.now() - t0); $("timer").className = "timer"; $("tlabel").textContent = label;
+      $("parts").replaceChildren(...parts.map(([k, ms]) => { const s = document.createElement("span"); s.innerHTML = `${k} <b>${typeof ms === "string" ? ms : ms >= 1000 ? (ms / 1000).toFixed(2) + " s" : Math.round(ms) + " ms"}</b>`; return s; }));
+    },
+  };
+  const q = new URLSearchParams(location.search);
+  $("hook").textContent = q.get("hook") || "";
+  $("foot").textContent = q.get("speed") && q.get("speed") !== "1" ? `${q.get("speed")}x speed · real times` : "";
+  $("app").src = q.get("app");
+</script>
+</body>
+</html>
