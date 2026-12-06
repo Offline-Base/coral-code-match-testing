@@ -5,3 +5,4 @@ uploads/
 app/server.out
 app/server.err
 .DS_Store
+fit_cache.npy

@@ -6,7 +6,7 @@ fills in the columns and runs the script. No model writes code, and the data nev
 board. A phone on the same Wi-Fi uses it through a chat page.
 
 This is an experiment, not a product. Every number below was measured on one board on
-2026-12-05.
+2026-12-05 and 2026-12-06.
 
 ## Demo
 
@@ -33,6 +33,10 @@ captions and the blue tap marker are added for the video only. In order, it show
    - a small softmax classifier trained on the library's example vectors;
    - the nearest examples;
    - BM25 keywords, weighted by how many of the question's words the library knows.
+
+   The library has English examples, plus three per script in Swahili, Portuguese, Spanish,
+   French and Hindi. The translated ones are used only when under 30% of the question's words
+   are in the English library, so English questions route exactly as before.
 3. The best six scripts are reranked by how many of their required columns the question names.
 4. Columns are filled from three things:
    - a column-name embedding;
@@ -48,14 +52,22 @@ captions and the blue tap marker are added for the video only. In order, it show
 | Word overlap only, no model | 53% | 68% |
 | Nearest examples (embeddings) | 76% | 91% |
 | Classifier + nearest examples + column rerank | 84.4% | 95.6% |
-| Same + gated BM25 keywords (live) | 84.4% | 95.0% |
+| Same + gated BM25 keywords | 84.4% | 95.0% |
+| Same + translated examples for non-English questions (live) | 85.0% | 96.9% |
 
 - **Keywords:** BM25 adds no measurable gain at this sample size. Without the gate it hurt
   non-English questions (78.8%).
-- **Auto-run:** about 72% of questions clear the confidence cutoff, and 91% of those are right.
+- **Auto-run:** about 73% of questions clear the confidence cutoff, and 94% of those are right.
 - **Columns:** when the script is right, the exact labelled columns are chosen 83% of the time.
-- **Language** (first pick): Spanish, French, Portuguese and Hindi are close to English.
-  Swahili is the weak spot, because the library's examples are English only.
+- **Language** (first pick, all 320 questions): non-English goes from 78.6% to 85.4% with the
+  translated examples, and Swahili from 11 of 22 to 19 of 22. English is unchanged (194 of 217).
+  Portuguese drops from 17 to 15. 11 questions were fixed and 4 broken, all non-English.
+- **Caveats on the translations:**
+  - The 30% gate was chosen on the dev half, but designed after seeing English losses that
+    included test questions.
+  - No native speaker has checked the Swahili or Hindi wording.
+  - Columns are still filled from English words, so a Swahili question can get the right script
+    and the wrong column.
 
 ## Speed on the board
 
@@ -75,6 +87,9 @@ captions and the blue tap marker are added for the video only. In order, it show
 | `data/` | Four synthetic CSVs (sales, clinic, farm, school) with deliberate flaws. Rebuild with `make_data.py` |
 | `router.py` | Script ranking helpers, column typing and filling, evidence fit |
 | `keywords.py` | BM25 index and the score fusion used live |
+| `examples_i18n.json` | 600 translated example questions: 3 per script in sw, pt, es, fr, hi. Written without opening `tests/` |
+| `embed_i18n.py` | Runs on the board: embeds the translations into `i18n_vectors.npz` |
+| `i18n_eval.py` | Scores the translations against the live path, writes `i18n.json` and `classifier_i18n.npz` |
 | `embed_all.py` | Runs on the board: embeds library, columns and questions into `vectors.npz` |
 | `route_eval.py`, `route_tune.py`, `hybrid_tune.py` | Accuracy evaluations (numpy only, run anywhere) |
 | `make_classifier.py` | Builds `classifier.npz` from `vectors.npz` |
@@ -102,7 +117,8 @@ Reproduce the accuracy numbers on any machine with numpy and pandas:
 
 ```sh
 python route_tune.py vectors.npz > tune.json
-python hybrid_tune.py
+python hybrid_tune.py          # builds fit_cache.npy on the first run
+python i18n_eval.py vectors.npz i18n_vectors.npz > i18n.json
 ```
 
 ## Notes

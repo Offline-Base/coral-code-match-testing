@@ -1,0 +1,238 @@
+{
+ "live": {
+  "top1_all": 85.9,
+  "top3_all": 95.3,
+  "top1_test": 84.4,
+  "top3_test": 95.0,
+  "top1_non_english": 78.6,
+  "top3_non_english": 90.3,
+  "top1_by_lang_all": {
+   "en": "194/217",
+   "es": "18/21",
+   "fr": "17/20",
+   "pt": "17/20",
+   "sw": "11/22",
+   "hi": "18/20"
+  },
+  "top1_by_lang_test": {
+   "en": "92/107",
+   "es": "10/11",
+   "fr": "8/9",
+   "pt": "10/11",
+   "sw": "6/12",
+   "hi": "9/10"
+  },
+  "top1_dev": 87.5,
+  "top3_dev": 95.6,
+  "cutoff": 1.24,
+  "auto_share_test": 72.5,
+  "auto_right_test": 91.4
+ },
+ "+lib": {
+  "top1_all": 86.2,
+  "top3_all": 96.6,
+  "top1_test": 83.8,
+  "top3_test": 97.5,
+  "top1_non_english": 83.5,
+  "top3_non_english": 94.2,
+  "top1_by_lang_all": {
+   "en": "190/217",
+   "es": "19/21",
+   "fr": "17/20",
+   "pt": "15/20",
+   "sw": "17/22",
+   "hi": "18/20"
+  },
+  "top1_by_lang_test": {
+   "en": "91/107",
+   "es": "10/11",
+   "fr": "7/9",
+   "pt": "10/11",
+   "sw": "7/12",
+   "hi": "9/10"
+  },
+  "top1_dev": 88.8,
+  "top3_dev": 95.6,
+  "cutoff": 1.443,
+  "auto_share_test": 73.1,
+  "auto_right_test": 94.9,
+  "vs_live_all": {
+   "fixed": 13,
+   "broken": 12,
+   "fixed_non_english": 9,
+   "broken_non_english": 4,
+   "broken_english": 8
+  }
+ },
+ "+lib+kw": {
+  "top1_all": 86.6,
+  "top3_all": 96.6,
+  "top1_test": 84.4,
+  "top3_test": 96.9,
+  "top1_non_english": 85.4,
+  "top3_non_english": 96.1,
+  "top1_by_lang_all": {
+   "en": "189/217",
+   "es": "19/21",
+   "fr": "17/20",
+   "pt": "15/20",
+   "sw": "19/22",
+   "hi": "18/20"
+  },
+  "top1_by_lang_test": {
+   "en": "91/107",
+   "es": "10/11",
+   "fr": "7/9",
+   "pt": "9/11",
+   "sw": "9/12",
+   "hi": "9/10"
+  },
+  "top1_dev": 88.8,
+  "top3_dev": 96.2,
+  "cutoff": 1.541,
+  "auto_share_test": 74.4,
+  "auto_right_test": 95.8,
+  "vs_live_all": {
+   "fixed": 15,
+   "broken": 13,
+   "fixed_non_english": 11,
+   "broken_non_english": 4,
+   "broken_english": 9
+  }
+ },
+ "near+kw": {
+  "top1_all": 85.9,
+  "top3_all": 96.9,
+  "top1_test": 84.4,
+  "top3_test": 96.2,
+  "top1_non_english": 85.4,
+  "top3_non_english": 95.1,
+  "top1_by_lang_all": {
+   "en": "187/217",
+   "es": "19/21",
+   "fr": "17/20",
+   "pt": "15/20",
+   "sw": "19/22",
+   "hi": "18/20"
+  },
+  "top1_by_lang_test": {
+   "en": "90/107",
+   "es": "10/11",
+   "fr": "8/9",
+   "pt": "9/11",
+   "sw": "9/12",
+   "hi": "9/10"
+  },
+  "top1_dev": 87.5,
+  "top3_dev": 97.5,
+  "cutoff": 1.557,
+  "auto_share_test": 70.6,
+  "auto_right_test": 95.6,
+  "vs_live_all": {
+   "fixed": 12,
+   "broken": 12,
+   "fixed_non_english": 10,
+   "broken_non_english": 3,
+   "broken_english": 9
+  }
+ },
+ "gated": {
+  "top1_all": 88.1,
+  "top3_all": 97.2,
+  "top1_test": 85.0,
+  "top3_test": 96.9,
+  "top1_non_english": 85.4,
+  "top3_non_english": 96.1,
+  "top1_by_lang_all": {
+   "en": "194/217",
+   "es": "19/21",
+   "fr": "17/20",
+   "pt": "15/20",
+   "sw": "19/22",
+   "hi": "18/20"
+  },
+  "top1_by_lang_test": {
+   "en": "92/107",
+   "es": "10/11",
+   "fr": "7/9",
+   "pt": "9/11",
+   "sw": "9/12",
+   "hi": "9/10"
+  },
+  "top1_dev": 91.2,
+  "top3_dev": 97.5,
+  "cutoff": 1.549,
+  "auto_share_test": 73.1,
+  "auto_right_test": 94.0,
+  "threshold": 0.3,
+  "share_using_translations_en": 0.005,
+  "share_using_translations_non_en": 0.932,
+  "vs_live_all": {
+   "fixed": 11,
+   "broken": 4,
+   "fixed_non_english": 11,
+   "broken_non_english": 4,
+   "broken_english": 0
+  }
+ },
+ "gated_curve": {
+  "0.2": {
+   "top1_dev": 90.6,
+   "top1_test": 85.0,
+   "top1_all": 87.8,
+   "top1_non_english": 84.5,
+   "share_using_translations_en": 0.005,
+   "share_using_translations_non_en": 0.816
+  },
+  "0.3": {
+   "top1_dev": 91.2,
+   "top1_test": 85.0,
+   "top1_all": 88.1,
+   "top1_non_english": 85.4,
+   "share_using_translations_en": 0.005,
+   "share_using_translations_non_en": 0.932
+  },
+  "0.4": {
+   "top1_dev": 91.2,
+   "top1_test": 85.0,
+   "top1_all": 88.1,
+   "top1_non_english": 85.4,
+   "share_using_translations_en": 0.014,
+   "share_using_translations_non_en": 0.971
+  },
+  "0.5": {
+   "top1_dev": 91.2,
+   "top1_test": 85.0,
+   "top1_all": 88.1,
+   "top1_non_english": 85.4,
+   "share_using_translations_en": 0.028,
+   "share_using_translations_non_en": 0.99
+  },
+  "0.6": {
+   "top1_dev": 91.2,
+   "top1_test": 85.0,
+   "top1_all": 88.1,
+   "top1_non_english": 85.4,
+   "share_using_translations_en": 0.055,
+   "share_using_translations_non_en": 0.99
+  },
+  "0.7": {
+   "top1_dev": 90.6,
+   "top1_test": 83.8,
+   "top1_all": 87.2,
+   "top1_non_english": 85.4,
+   "share_using_translations_en": 0.175,
+   "share_using_translations_non_en": 1.0
+  },
+  "0.8": {
+   "top1_dev": 90.0,
+   "top1_test": 83.8,
+   "top1_all": 86.9,
+   "top1_non_english": 85.4,
+   "share_using_translations_en": 0.35,
+   "share_using_translations_non_en": 1.0
+  }
+ },
+ "n_translations": 600,
+ "chosen_on_dev": "gated"
+}

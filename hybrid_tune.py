@@ -50,7 +50,7 @@ def zrows(a):
 Z0 = zrows(LOGITS) + zrows(NEAR)
 
 # ---- evidence fit for every (request, script): params from fill_params as in ask() ----
-cache = Path("/private/tmp/claude-501/s/805252646685/scratchpad/fit_cache.npy")
+cache = HERE / "fit_cache.npy"  # built on the first run (a few minutes), then reused
 if cache.exists():
     FIT = np.load(cache)
 else:

@@ -82,6 +82,22 @@ colv = unit(Z["colname_qd"])
 # held-out 83% top-1, 96% top-3 (route_tune.py, classifier + nearest examples, z-scored)
 LIBV = unit(Z["lib_qd"]); LIB_IDS = np.array(list(Z["lib_id"])); LIB_DESC = Z["lib_kind"] == "desc"
 LIB_MASKS = [LIB_IDS == sid for sid in SIDS]
+# translated examples (sw, pt, es, fr, hi; examples_i18n.json, i18n_eval.py): used only when the
+# question shares few words with the English library, so English questions route as before
+I18N_COV = 0.3
+I18N = EDA / "i18n_vectors.npz"
+if I18N.exists() and (EDA / "classifier_i18n.npz").exists():
+    X = np.load(I18N); C2 = np.load(EDA / "classifier_i18n.npz")
+    assert list(C2["sids"]) == SIDS
+    CW2, CB2 = C2["W"], C2["b"]; CUT = float(C2["cutoff"])
+    LIBV2 = np.vstack([LIBV, unit(X["lib_qd"])]); LIB_DESC2 = np.r_[LIB_DESC, np.zeros(len(X["lib_id"]), bool)]
+    LIB_IDS2 = np.r_[LIB_IDS, np.array(list(X["lib_id"]))]; LIB_MASKS2 = [LIB_IDS2 == sid for sid in SIDS]
+    _docs = keywords._docs_from(mods, SIDS)
+    for _sid, _q in zip(X["lib_id"], X["lib_text"]):
+        _docs[str(_sid)].append(str(_q))
+    KWX2 = keywords.KeywordIndex(_docs, SIDS, **keywords.CONFIG)
+else:
+    KWX2 = None
 for ds, label in BUILTIN.items():
     df = pd.read_csv(EDA / "data" / f"{ds}.csv")
     add_file(ds, df, label, True, {c: colv[i] for i, (d, c) in enumerate(zip(Z["col_ds"], Z["col_name"])) if d == ds})
@@ -205,10 +221,16 @@ def ask(name, question):
     t = time.perf_counter()
     q = unit(model.encode_text(question, prompt_name="query")); embed_ms = (time.perf_counter() - t) * 1e3
     t = time.perf_counter()
-    logits = (q * SCALE) @ CW + CB
-    sim = LIBV @ q; sim = np.where(LIB_DESC, sim * 1.1, sim)
-    near = np.array([np.sort(sim[m])[::-1][:2].mean() for m in LIB_MASKS])
     kw, cov = KWX.scores(question, with_coverage=True)
+    if KWX2 is not None and cov < I18N_COV:  # few English words: use the translated examples too
+        logits = (q * SCALE) @ CW2 + CB2
+        sim = LIBV2 @ q; sim = np.where(LIB_DESC2, sim * 1.1, sim)
+        near = np.array([np.sort(sim[m])[::-1][:2].mean() for m in LIB_MASKS2])
+        kw, cov = KWX2.scores(question, with_coverage=True)
+    else:
+        logits = (q * SCALE) @ CW + CB
+        sim = LIBV @ q; sim = np.where(LIB_DESC, sim * 1.1, sim)
+        near = np.array([np.sort(sim[m])[::-1][:2].mean() for m in LIB_MASKS])
     z = keywords.fuse(logits, near, kw, coverage=cov)
     # rerank the best six by how many of each script's required columns the question names
     cand = {}

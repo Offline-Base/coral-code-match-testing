@@ -1,0 +1,1082 @@
+{
+ "anomalies_over_time": {
+  "sw": [
+   "Kuna siku zenye mauzo yasiyo ya kawaida, juu sana au chini sana?",
+   "Ni wiki gani idadi ya wagonjwa ilipanda ghafla kupita kawaida?",
+   "Nionyeshe miezi ambayo mavuno yalikuwa ya ajabu ukilinganisha na kawaida"
+  ],
+  "pt": [
+   "Teve algum dia com vendas fora do normal, muito acima ou abaixo?",
+   "Em que semanas o número de consultas deu um pico estranho?",
+   "Mostra os meses em que o total de colheita foi anormal"
+  ],
+  "es": [
+   "¿Hubo días con ventas raras, mucho más altas o más bajas de lo normal?",
+   "¿Qué semanas tuvieron un pico inusual de pacientes?",
+   "Detecta los meses donde el ingreso total se salió de lo normal"
+  ],
+  "fr": [
+   "Y a-t-il des jours où les ventes ont été anormalement hautes ou basses ?",
+   "Quelles semaines ont eu un pic bizarre de consultations ?",
+   "Repère les mois où le total des récoltes sort de l'ordinaire"
+  ],
+  "hi": [
+   "क्या किसी दिन बिक्री असामान्य रूप से बहुत ज़्यादा या बहुत कम रही?",
+   "किन हफ्तों में मरीज़ों की संख्या में अचानक अजीब उछाल आया?",
+   "वो महीने दिखाओ जब कुल पैदावार सामान्य से बिल्कुल हटकर थी"
+  ]
+ },
+ "binning": {
+  "sw": [
+   "Gawa umri wa wagonjwa katika makundi 5 na uhesabu kila kundi",
+   "Mashamba mangapi yako katika kila kiwango cha ukubwa wa hekta?",
+   "Panga alama za hesabu katika madaraja ya ukubwa sawa na idadi ya wanafunzi kila moja"
+  ],
+  "pt": [
+   "Divide as idades em faixas e conta quantos pacientes tem em cada uma",
+   "Quantos pedidos caem em cada faixa de receita?",
+   "Separa a chuva em 4 intervalos e conta as roças em cada um"
+  ],
+  "es": [
+   "Agrupa las edades en rangos de 10 años y cuenta cuántos hay en cada uno",
+   "¿Cuántas ventas caen en cada tramo de ingreso?",
+   "Divide el tamaño de las parcelas en cuartiles y cuenta cada grupo"
+  ],
+  "fr": [
+   "Découpe l'âge en tranches et compte les patients par tranche",
+   "Combien de commandes tombent dans chaque tranche de chiffre d'affaires ?",
+   "Range les notes de maths en 5 classes et compte les élèves dans chacune"
+  ],
+  "hi": [
+   "उम्र को 5 ग्रुप में बांटो और हर ग्रुप में कितने लोग हैं गिनो",
+   "हर revenue रेंज में कितने ऑर्डर आते हैं?",
+   "बारिश को कुछ रेंज में बांटकर बताओ हर रेंज में कितने खेत हैं"
+  ]
+ },
+ "boxplot_by_group": {
+  "sw": [
+   "Nionyeshe boxplot ya muda wa kusubiri kwa kila wilaya",
+   "Mavuno yanatofautiana kiasi gani ndani ya kila zao? Nataka kuona mtawanyiko",
+   "Linganisha mtawanyiko wa alama za hesabu kati ya shule kwa chati ya box"
+  ],
+  "pt": [
+   "Faz um boxplot da receita por região",
+   "Como varia o tempo de espera dentro de cada distrito? Quero ver a dispersão",
+   "Qual aldeia tem a colheita mais espalhada? Mostra em caixas"
+  ],
+  "es": [
+   "Gráfico de cajas del puntaje de matemáticas por escuela",
+   "¿Cómo se reparte el tiempo de espera en cada distrito, mediana y rango?",
+   "¿En qué canal el precio está más disperso? Muéstralo con cajas"
+  ],
+  "fr": [
+   "Fais une boîte à moustaches du rendement par culture",
+   "Compare la dispersion du temps d'attente entre les districts",
+   "Dans quelle école les notes sont-elles le plus étalées ? Montre-le en boîtes"
+  ],
+  "hi": [
+   "हर ज़िले के लिए wait time का boxplot दिखाओ",
+   "हर फसल में पैदावार कितनी ऊपर-नीचे होती है, फैलाव दिखाओ",
+   "स्कूलों के बीच गणित के नंबरों का फैलाव box chart में तुलना करो"
+  ]
+ },
+ "chi_square": {
+  "sw": [
+   "Je, matokeo ya mgonjwa yanategemea wilaya anayotoka?",
+   "Kuna uhusiano kati ya jinsia na kupata chakula shuleni, au ni bahati tu?",
+   "Je, zao analolima mkulima linahusiana na kijiji chake? Fanya chi-square"
+  ],
+  "pt": [
+   "O desfecho do paciente depende do distrito?",
+   "Teste qui-quadrado entre sexo e diagnóstico",
+   "Ser sócio da cooperativa tem relação com irrigar a roça ou é acaso?"
+  ],
+  "es": [
+   "¿El resultado del paciente depende del distrito o es casualidad?",
+   "Prueba de chi cuadrado entre género y programa de comida",
+   "¿Están relacionados el canal de venta y la región?"
+  ],
+  "fr": [
+   "Est-ce que l'issue dépend du district ?",
+   "Test du khi-deux entre le sexe et le diagnostic",
+   "Le choix de culture est-il lié au village ou c'est le hasard ?"
+  ],
+  "hi": [
+   "क्या मरीज़ का नतीजा उसके ज़िले पर निर्भर करता है?",
+   "gender और meals program के बीच chi-square टेस्ट करो",
+   "क्या फसल का चुनाव गांव से जुड़ा है या ये बस संयोग है?"
+  ]
+ },
+ "column_profile": {
+  "sw": [
+   "Nieleze kila kitu kuhusu safu ya umri",
+   "Safu ya wilaya ina thamani gani na zimegawanyika vipi?",
+   "Nipe maelezo kamili ya safu moja tu, ya bei"
+  ],
+  "pt": [
+   "Me fala tudo sobre a coluna idade",
+   "Quais valores aparecem na coluna distrito e quantos estão vazios?",
+   "Faz um perfil só da coluna preço"
+  ],
+  "es": [
+   "Cuéntame todo sobre la columna edad",
+   "Describe solo esta columna: tipo, vacíos y valores más comunes",
+   "¿Qué valores toma la columna resultado?"
+  ],
+  "fr": [
+   "Dis-moi tout sur la colonne âge",
+   "Fais le profil de la colonne prix : type, vides, moyenne",
+   "Quelles valeurs prend le champ district ?"
+  ],
+  "hi": [
+   "age कॉलम के बारे में सब कुछ बताओ",
+   "सिर्फ इस एक कॉलम का पूरा विवरण दो: टाइप, खाली सेल, आम वैल्यू",
+   "district वाले कॉलम में क्या-क्या वैल्यू हैं?"
+  ]
+ },
+ "compare_two_groups": {
+  "sw": [
+   "Mashamba yenye umwagiliaji yanavuna zaidi kuliko yasiyo na umwagiliaji kweli?",
+   "Kuna tofauti halisi ya alama kati ya wavulana na wasichana?",
+   "Wanawake wanasubiri muda mrefu kuliko wanaume, au ni bahati tu?"
+  ],
+  "pt": [
+   "As roças irrigadas produzem mesmo mais que as de sequeiro?",
+   "Existe diferença real nas notas entre meninos e meninas?",
+   "Os sócios da cooperativa colhem mais que os não sócios ou é acaso?"
+  ],
+  "es": [
+   "¿Las parcelas con riego rinden más que las de temporal, de verdad?",
+   "¿Hay una diferencia significativa en las notas entre niños y niñas?",
+   "Prueba t de la presión arterial entre referidos y no referidos"
+  ],
+  "fr": [
+   "Les parcelles irriguées produisent-elles vraiment plus que les autres ?",
+   "Y a-t-il une vraie différence de notes entre filles et garçons ?",
+   "Les femmes attendent-elles plus longtemps que les hommes, ou c'est le hasard ?"
+  ],
+  "hi": [
+   "क्या सिंचाई वाले खेतों में सच में ज़्यादा पैदावार होती है बिना सिंचाई वालों से?",
+   "लड़कों और लड़कियों के नंबरों में असली फर्क है क्या?",
+   "meals program वाले बच्चों का reading score बाकियों से अलग है, t test करो"
+  ]
+ },
+ "correlation_matrix": {
+  "sw": [
+   "Namba zipi kwenye data hii zinahusiana na zipi?",
+   "Nionyeshe heatmap ya uhusiano kati ya safu zote za namba",
+   "Ni vitu gani vinapanda pamoja zaidi kwenye data hii?"
+  ],
+  "pt": [
+   "Quais números estão relacionados entre si?",
+   "Matriz de correlação de todas as colunas",
+   "O que sobe junto nesses dados? Mostra um mapa de calor"
+  ],
+  "es": [
+   "¿Qué variables numéricas están relacionadas entre ellas?",
+   "Matriz de correlación de todas las columnas numéricas",
+   "¿Qué factores están más conectados con la cosecha? Revisa todas las columnas"
+  ],
+  "fr": [
+   "Quelles colonnes numériques sont liées entre elles ?",
+   "Matrice de corrélation de toutes les colonnes",
+   "Montre une carte de chaleur des corrélations"
+  ],
+  "hi": [
+   "कौन-कौन से नंबर आपस में जुड़े हुए हैं?",
+   "सारे कॉलम का correlation matrix बनाओ",
+   "इस डेटा में क्या-क्या साथ में बढ़ता है, heatmap दिखाओ"
+  ]
+ },
+ "correlation_pair": {
+  "sw": [
+   "Kuna uhusiano kati ya mvua na mavuno?",
+   "Wagonjwa wazee wana shinikizo la damu juu zaidi?",
+   "Alama za hesabu na za kusoma zinahusiana kwa kiasi gani?"
+  ],
+  "pt": [
+   "Tem ligação entre a chuva e a colheita?",
+   "A distância até a escola tem relação com a frequência?",
+   "Quanto a nota de matemática e a de leitura andam juntas?"
+  ],
+  "es": [
+   "¿Hay relación entre la lluvia y la cosecha?",
+   "¿Los pacientes mayores tienen la presión más alta?",
+   "Gráfico de dispersión del descuento contra el ingreso"
+  ],
+  "fr": [
+   "Y a-t-il un lien entre la pluie et la récolte ?",
+   "L'âge et le poids sont-ils liés ?",
+   "Corrélation entre la distance à l'école et l'assiduité"
+  ],
+  "hi": [
+   "क्या बारिश और पैदावार में कोई संबंध है?",
+   "क्या उम्र बढ़ने के साथ BP भी बढ़ता है?",
+   "math और reading score कितने जुड़े हुए हैं?"
+  ]
+ },
+ "count_over_time": {
+  "sw": [
+   "Tulipata oda ngapi kila mwezi?",
+   "Idadi ya wagonjwa waliokuja kila wiki",
+   "Wanafunzi wangapi walisajiliwa kila mwaka?"
+  ],
+  "pt": [
+   "Quantos pedidos tivemos por mês?",
+   "Número de atendimentos por semana",
+   "Quantos alunos se matricularam em cada ano?"
+  ],
+  "es": [
+   "¿Cuántos pedidos recibimos cada mes?",
+   "Número de consultas por semana",
+   "¿Estamos viendo más pacientes que antes? Cuéntalos por mes"
+  ],
+  "fr": [
+   "Combien de commandes par mois ?",
+   "Nombre de consultations par semaine",
+   "Combien d'élèves inscrits chaque année ?"
+  ],
+  "hi": [
+   "हर महीने कितने ऑर्डर आए?",
+   "हर हफ्ते कितने मरीज़ आए, गिनती दिखाओ",
+   "हर साल कितने बच्चों का दाखिला हुआ?"
+  ]
+ },
+ "crosstab": {
+  "sw": [
+   "Hesabu wagonjwa kwa wilaya na ugonjwa kwenye jedwali moja",
+   "Wavulana na wasichana wangapi wako katika kila darasa?",
+   "Oda ngapi zilikuja kupitia kila njia ya mauzo katika kila mkoa?"
+  ],
+  "pt": [
+   "Quantos pedidos vieram por cada canal em cada região?",
+   "Tabela cruzada de sexo e escola",
+   "Quantos meninos e meninas tem em cada série?"
+  ],
+  "es": [
+   "Tabla cruzada de género y escuela",
+   "¿Cuántos pacientes hay por distrito y diagnóstico?",
+   "Desglosa el resultado por sexo en porcentajes de fila"
+  ],
+  "fr": [
+   "Tableau croisé du canal de vente par région",
+   "Combien de garçons et de filles dans chaque classe ?",
+   "Nombre de patients par district et par diagnostic"
+  ],
+  "hi": [
+   "हर region में हर channel से कितने ऑर्डर आए?",
+   "gender और school का cross tab बनाओ",
+   "हर ज़िले और बीमारी के हिसाब से मरीज़ों की गिनती की टेबल"
+  ]
+ },
+ "data_quality_report": {
+  "sw": [
+   "Kagua data hii kama ina makosa yoyote",
+   "Data hii ni safi? Nini kinahitaji kurekebishwa kabla ya uchambuzi?",
+   "Tafuta matatizo kwenye faili: makosa ya tahajia, namba hasi, nakala"
+  ],
+  "pt": [
+   "Verifica se esses dados têm problemas",
+   "Essa planilha está limpa? O que precisa corrigir antes de analisar?",
+   "Procura erros na tabela: valores estranhos, erros de digitação, linhas repetidas"
+  ],
+  "es": [
+   "Revisa si los datos tienen problemas",
+   "¿Estos datos están limpios o hay que corregir algo antes de analizar?",
+   "Haz un control de calidad del archivo"
+  ],
+  "fr": [
+   "Vérifie la qualité des données",
+   "Est-ce que ce fichier est propre ? Qu'est-ce qu'il faut corriger ?",
+   "Cherche les erreurs : fautes de frappe, valeurs impossibles, doublons"
+  ],
+  "hi": [
+   "डेटा में कोई गड़बड़ी है क्या, चेक करो",
+   "क्या ये डेटा साफ़ है? analysis से पहले क्या ठीक करना होगा?",
+   "फाइल की quality check करो, गलत वैल्यू और टाइपो ढूंढो"
+  ]
+ },
+ "date_range": {
+  "sw": [
+   "Data hii inaanzia tarehe gani na kuishia lini?",
+   "Kuna mapengo katika tarehe, siku ambazo hazina rekodi?",
+   "Ziara ya kwanza na ya mwisho ilikuwa lini?"
+  ],
+  "pt": [
+   "Esses dados vão de que data até quando?",
+   "Tem buracos nas datas, dias sem registro?",
+   "Qual foi o primeiro e o último pedido?"
+  ],
+  "es": [
+   "¿Qué fechas cubren estos datos?",
+   "¿Cuál es la primera y la última fecha de visita?",
+   "¿Hay huecos en las fechas, días sin registros?"
+  ],
+  "fr": [
+   "Quelle période couvrent ces données ?",
+   "Quelle est la première et la dernière date de visite ?",
+   "Y a-t-il des trous dans les dates ?"
+  ],
+  "hi": [
+   "ये डेटा किस तारीख से किस तारीख तक का है?",
+   "पहली और आखिरी visit कब हुई थी?",
+   "क्या तारीखों में कोई gap है, किन दिनों का रिकॉर्ड नहीं है?"
+  ]
+ },
+ "duplicates": {
+  "sw": [
+   "Kuna mistari iliyojirudia kwenye data?",
+   "Kuna kitu kiliingizwa mara mbili?",
+   "Je, kuna patient_id inayojirudia?"
+  ],
+  "pt": [
+   "Tem linhas duplicadas?",
+   "Alguma coisa foi lançada duas vezes?",
+   "Algum ID de aluno aparece repetido?"
+  ],
+  "es": [
+   "¿Hay filas duplicadas?",
+   "¿Se registró algo dos veces?",
+   "¿Se repite algún ID de cliente?"
+  ],
+  "fr": [
+   "Y a-t-il des lignes en double ?",
+   "Est-ce que quelque chose a été saisi deux fois ?",
+   "Des identifiants patients répétés ?"
+  ],
+  "hi": [
+   "क्या कोई duplicate पंक्तियां हैं?",
+   "कोई एंट्री दो बार तो नहीं डली?",
+   "क्या कोई student_id दोहराया गया है?"
+  ]
+ },
+ "filter_rows": {
+  "sw": [
+   "Nionyeshe oda zenye mapato zaidi ya 1000",
+   "Wagonjwa gani walikuwa na homa zaidi ya 38?",
+   "Orodhesha wanafunzi waliopata chini ya 40 kwenye hesabu"
+  ],
+  "pt": [
+   "Mostra os pedidos acima de 1000",
+   "Quais pacientes tiveram febre acima de 38?",
+   "Lista as roças que não foram irrigadas"
+  ],
+  "es": [
+   "Muéstrame las ventas mayores a 1000",
+   "¿Qué alumnos sacaron menos de 40 en matemáticas?",
+   "¿Cuántas visitas fueron del distrito Kibera?"
+  ],
+  "fr": [
+   "Montre les commandes au-dessus de 1000",
+   "Quels patients avaient plus de 38 de fièvre ?",
+   "Liste les élèves avec moins de 40 en maths"
+  ],
+  "hi": [
+   "1000 से ज़्यादा वाले ऑर्डर दिखाओ",
+   "किन मरीज़ों का बुखार 38 से ऊपर था?",
+   "जिन खेतों में सिंचाई नहीं हुई उनकी लिस्ट दो"
+  ]
+ },
+ "group_mean": {
+  "sw": [
+   "Wastani wa alama kwa kila shule",
+   "Wastani wa muda wa kusubiri katika kila wilaya ni upi?",
+   "Wastani wa mavuno kwa kila zao"
+  ],
+  "pt": [
+   "Média de nota por escola",
+   "Qual o tempo médio de espera em cada distrito?",
+   "Qual região tem o preço médio mais alto?"
+  ],
+  "es": [
+   "Promedio de puntaje por escuela",
+   "¿Cuál es el tiempo de espera promedio en cada distrito?",
+   "Rendimiento promedio por cultivo"
+  ],
+  "fr": [
+   "Moyenne des notes par école",
+   "Quel est le temps d'attente moyen dans chaque district ?",
+   "Rendement moyen par culture"
+  ],
+  "hi": [
+   "हर स्कूल का average score",
+   "हर ज़िले में औसत इंतज़ार का समय कितना है?",
+   "हर फसल की औसत पैदावार बताओ"
+  ]
+ },
+ "group_stats": {
+  "sw": [
+   "Nipe idadi, wastani, wastani wa kati, ndogo na kubwa ya mapato kwa kila mkoa",
+   "Muda wa kusubiri: kiwango cha chini, cha juu na wastani kwa kila wilaya",
+   "Takwimu za uzito kwa jinsia, pamoja na median na kiwango"
+  ],
+  "pt": [
+   "Resumo da receita por região: média, mediana, mínimo e máximo",
+   "Menor e maior tamanho de roça em cada aldeia, com a mediana",
+   "Estatísticas do peso por sexo"
+  ],
+  "es": [
+   "Mínimo, máximo y promedio del tiempo de espera por distrito",
+   "Mediana y promedio del valor del pedido por canal",
+   "Estadísticas de las notas escuela por escuela"
+  ],
+  "fr": [
+   "Min, max et moyenne du temps d'attente par district",
+   "Médiane et moyenne du montant par canal",
+   "Statistiques du poids selon le sexe"
+  ],
+  "hi": [
+   "हर region के revenue का सारांश: गिनती, औसत, median, min, max",
+   "हर ज़िले में wait time का सबसे कम, सबसे ज़्यादा और औसत",
+   "लिंग के हिसाब से वज़न के आंकड़े, median के साथ"
+  ]
+ },
+ "group_sum": {
+  "sw": [
+   "Jumla ya mapato kwa kila mkoa",
+   "Kila bidhaa iliuza kiasi gani kwa jumla?",
+   "Jumla ya mavuno ya kila kijiji"
+  ],
+  "pt": [
+   "Receita total por região",
+   "Quanto cada produto vendeu no total?",
+   "Soma da colheita de cada aldeia"
+  ],
+  "es": [
+   "Ingreso total por región",
+   "¿Cuánto vendió cada producto en total?",
+   "Suma de las unidades por canal de venta"
+  ],
+  "fr": [
+   "Chiffre d'affaires total par région",
+   "Combien chaque produit a vendu au total ?",
+   "Somme des récoltes par village"
+  ],
+  "hi": [
+   "हर region का कुल revenue",
+   "हर प्रोडक्ट की कुल बिक्री कितनी हुई?",
+   "हर गांव की कुल पैदावार जोड़कर बताओ"
+  ]
+ },
+ "histogram": {
+  "sw": [
+   "Nionyeshe histogram ya umri",
+   "Alama za hesabu zimesambaa vipi? Nyingi ziko chini au juu?",
+   "Chati ya mgawanyo wa muda wa kusubiri"
+  ],
+  "pt": [
+   "Mostra o histograma das idades",
+   "Como as notas de matemática estão distribuídas?",
+   "Gráfico de frequência do peso dos pacientes"
+  ],
+  "es": [
+   "Histograma de los ingresos",
+   "¿Cómo se distribuyen las edades?",
+   "Muéstrame cómo se reparte la lluvia, ¿la mayoría es baja o alta?"
+  ],
+  "fr": [
+   "Histogramme des âges",
+   "Comment se répartissent les notes de maths ?",
+   "Montre la distribution du temps d'attente"
+  ],
+  "hi": [
+   "उम्र का histogram दिखाओ",
+   "गणित के नंबर कैसे फैले हुए हैं, ज़्यादातर कम हैं या ज़्यादा?",
+   "मरीज़ों के वज़न का distribution चार्ट"
+  ]
+ },
+ "kmeans_segments": {
+  "sw": [
+   "Gawa wateja katika makundi yanayofanana kitabia",
+   "Panga mashamba katika aina 3 kulingana na ukubwa, mvua na mavuno",
+   "Tafuta makundi ya asili ya wanafunzi kwa alama na mahudhurio"
+  ],
+  "pt": [
+   "Separa os clientes em grupos que se comportam parecido",
+   "Agrupa as roças em 3 tipos",
+   "Que tipos de alunos temos pelas notas e frequência? Faz clusters"
+  ],
+  "es": [
+   "Divide a los clientes en segmentos parecidos",
+   "Agrupa las fincas en 3 tipos según tamaño, lluvia y cosecha",
+   "k-means con 4 grupos usando edad y peso"
+  ],
+  "fr": [
+   "Regroupe les clients en segments qui se ressemblent",
+   "Classe les exploitations en 3 types",
+   "Trouve des groupes naturels d'élèves selon leurs notes et leur présence"
+  ],
+  "hi": [
+   "ग्राहकों को मिलते-जुलते ग्रुप में बांटो",
+   "खेतों को साइज़, बारिश और पैदावार के हिसाब से 3 तरह के clusters में बांटो",
+   "एक जैसे मरीज़ों को segment में ग्रुप करो"
+  ]
+ },
+ "linear_regression": {
+  "sw": [
+   "Kila kilo ya ziada ya mbolea inaongeza mavuno kiasi gani?",
+   "Tabiri alama kutokana na mahudhurio",
+   "Mgonjwa wa miaka 60 tungetarajia shinikizo la damu kiasi gani?"
+  ],
+  "pt": [
+   "Quanto a mais de colheita eu ganho por quilo extra de adubo?",
+   "Prevê a nota a partir da frequência",
+   "Ajusta uma reta da receita contra as unidades vendidas e me dá a inclinação"
+  ],
+  "es": [
+   "¿Cuánta cosecha extra da cada kilo más de fertilizante?",
+   "Si un paciente tiene 60 años, ¿qué presión esperaríamos?",
+   "Regresión del peso sobre la edad"
+  ],
+  "fr": [
+   "Combien de récolte en plus par kilo d'engrais supplémentaire ?",
+   "Prédis la note à partir de l'assiduité",
+   "Chaque kilomètre de plus fait baisser la présence de combien ?"
+  ],
+  "hi": [
+   "हर एक किलो ज़्यादा खाद से कितनी ज़्यादा पैदावार मिलती है?",
+   "attendance से score का अंदाज़ा लगाओ, regression line बनाओ",
+   "अगर मरीज़ 60 साल का है तो उसका BP कितना होने की उम्मीद है?"
+  ]
+ },
+ "missing_by_group": {
+  "sw": [
+   "Wilaya ipi ina data nyingi zinazokosekana?",
+   "Je, nafasi tupu ni nyingi zaidi katika vijiji fulani kuliko vingine?",
+   "Asilimia ya visanduku vitupu kwa kila shule"
+  ],
+  "pt": [
+   "Qual distrito tem mais dados faltando?",
+   "Os campos em branco aparecem mais em algumas aldeias?",
+   "Qual canal de venda tem os registros mais incompletos?"
+  ],
+  "es": [
+   "¿Qué distrito tiene más datos faltantes?",
+   "Valores vacíos desglosados por escuela",
+   "¿Alguna región deja más campos en blanco que las otras?"
+  ],
+  "fr": [
+   "Quel district a le plus de données manquantes ?",
+   "Les cases vides sont-elles plus fréquentes dans certains villages ?",
+   "Compare la complétude des données entre les classes"
+  ],
+  "hi": [
+   "किस ज़िले के रिकॉर्ड में सबसे ज़्यादा डेटा missing है?",
+   "क्या कुछ गांवों में बाकियों से ज़्यादा खाली खाने हैं?",
+   "हर स्कूल के हिसाब से खाली वैल्यू का प्रतिशत"
+  ]
+ },
+ "missing_values": {
+  "sw": [
+   "Safu zipi zina data zinazokosekana?",
+   "Kuna visanduku vitupu vingapi kwenye data?",
+   "Hesabu nafasi tupu katika kila safu"
+  ],
+  "pt": [
+   "Quais colunas têm valores faltando?",
+   "Quantas células em branco tem na planilha?",
+   "Falta alguma informação nesses dados?"
+  ],
+  "es": [
+   "¿Qué columnas tienen valores faltantes?",
+   "¿Cuántas celdas vacías hay en los datos?",
+   "¿Qué porcentaje de los datos falta?"
+  ],
+  "fr": [
+   "Quelles colonnes ont des valeurs manquantes ?",
+   "Combien de cellules vides dans le fichier ?",
+   "Il manque des infos dans ces données ?"
+  ],
+  "hi": [
+   "किन कॉलम में वैल्यू missing हैं?",
+   "डेटा में कितनी खाली सेल हैं?",
+   "हर कॉलम में कितने खाने खाली हैं, गिनो"
+  ]
+ },
+ "moving_average": {
+  "sw": [
+   "Wastani wa siku 7 unaosonga wa mauzo",
+   "Lainisha namba za kila siku zisiwe na kelele",
+   "Wastani wa wiki 4 zilizopita wa wagonjwa kwa wiki"
+  ],
+  "pt": [
+   "Média móvel de 7 dias da receita",
+   "Suaviza os números diários pra eu ver a tendência",
+   "Média dos últimos 3 meses das vendas, rolando"
+  ],
+  "es": [
+   "Media móvil de 7 días de las ventas",
+   "Suaviza los números diarios para ver la tendencia sin ruido",
+   "Promedio móvil de pacientes por semana"
+  ],
+  "fr": [
+   "Moyenne mobile sur 7 jours du chiffre d'affaires",
+   "Lisse les chiffres journaliers pour enlever le bruit",
+   "Moyenne glissante sur 4 semaines des consultations"
+  ],
+  "hi": [
+   "revenue का 7 दिन का moving average",
+   "रोज़ के नंबरों को smooth करके दिखाओ",
+   "पिछले 4 हफ्तों का rolling average, मरीज़ों की संख्या का"
+  ]
+ },
+ "normality_check": {
+  "sw": [
+   "Umri unafuata mgawanyo wa kawaida, umbo la kengele?",
+   "Muda wa kusubiri umeegemea upande mmoja?",
+   "Je, alama za mtihani ni normal?"
+  ],
+  "pt": [
+   "A idade segue uma distribuição normal?",
+   "O preço tem formato de sino?",
+   "O tempo de espera é assimétrico? Calcula assimetria e curtose"
+  ],
+  "es": [
+   "¿La edad sigue una distribución normal?",
+   "¿Las notas tienen forma de campana?",
+   "¿Los tiempos de espera están sesgados? Dame asimetría y curtosis"
+  ],
+  "fr": [
+   "L'âge suit-il une loi normale ?",
+   "Les notes ont-elles une forme de cloche ?",
+   "Le temps d'attente est-il asymétrique ?"
+  ],
+  "hi": [
+   "क्या उम्र का डेटा normal distribution में है?",
+   "क्या score की बनावट घंटी जैसी है?",
+   "wait time एक तरफ झुका हुआ है क्या? skewness बताओ"
+  ]
+ },
+ "outliers_iqr": {
+  "sw": [
+   "Kuna thamani za ajabu kwenye mapato?",
+   "Tafuta umri usio wa kawaida",
+   "Oda zipi ni kubwa kupita kiasi kwa njia ya kutiliwa shaka?"
+  ],
+  "pt": [
+   "Tem outliers na receita?",
+   "Acha idades fora do normal",
+   "Quais pedidos são suspeitosamente grandes?"
+  ],
+  "es": [
+   "¿Hay valores atípicos en el ingreso?",
+   "Encuentra edades raras",
+   "Muéstrame tiempos de espera extremos"
+  ],
+  "fr": [
+   "Y a-t-il des valeurs aberrantes dans le chiffre d'affaires ?",
+   "Trouve les âges anormaux",
+   "Quelles commandes sont étrangement grosses ?"
+  ],
+  "hi": [
+   "revenue में कोई outlier है क्या?",
+   "अजीब उम्र वाली एंट्री ढूंढो",
+   "बहुत ज़्यादा या बहुत कम पैदावार वाले खेत निकालो"
+  ]
+ },
+ "overview": {
+  "sw": [
+   "Faili hili lina nini ndani yake?",
+   "Nipe muhtasari wa haraka wa data",
+   "Data ina mistari mingapi na safu ngapi?"
+  ],
+  "pt": [
+   "O que tem nesse arquivo?",
+   "Me dá uma visão geral rápida dos dados",
+   "Quantas linhas e colunas tem a planilha?"
+  ],
+  "es": [
+   "¿Qué hay en este archivo?",
+   "Dame un resumen rápido de los datos",
+   "¿Qué columnas tiene esta hoja y cuántas filas?"
+  ],
+  "fr": [
+   "Qu'est-ce qu'il y a dans ce fichier ?",
+   "Donne-moi un aperçu rapide des données",
+   "Combien de lignes et de colonnes ?"
+  ],
+  "hi": [
+   "इस फाइल में क्या है?",
+   "डेटा का जल्दी से overview दो",
+   "कितनी पंक्तियां और कितने कॉलम हैं?"
+  ]
+ },
+ "pareto": {
+  "sw": [
+   "Je, wateja wachache ndio wanaleta mapato mengi?",
+   "Vijiji gani vinachangia asilimia 80 ya mavuno?",
+   "Panga bidhaa kutoka kubwa hadi ndogo kwa mauzo na asilimia limbikizi"
+  ],
+  "pt": [
+   "Poucos clientes trazem a maior parte da receita?",
+   "Gráfico de Pareto das vendas por produto",
+   "A regra 80/20 vale pros nossos produtos?"
+  ],
+  "es": [
+   "¿Unos pocos clientes traen la mayor parte del ingreso?",
+   "Gráfico de Pareto de ventas por producto",
+   "¿Qué aldeas suman el 80 por ciento de la cosecha?"
+  ],
+  "fr": [
+   "Est-ce que quelques clients font l'essentiel du chiffre d'affaires ?",
+   "Diagramme de Pareto des ventes par produit",
+   "Quels villages font 80 % de la récolte ?"
+  ],
+  "hi": [
+   "क्या थोड़े से ग्राहक ही ज़्यादातर revenue लाते हैं?",
+   "प्रोडक्ट के हिसाब से बिक्री का pareto chart",
+   "कौन से गांव मिलकर 80 प्रतिशत पैदावार देते हैं?"
+  ]
+ },
+ "percent_share": {
+  "sw": [
+   "Kila mkoa unachangia asilimia ngapi ya mauzo?",
+   "Mgao wa jumla ya mavuno kwa kila zao kwa asilimia",
+   "Kila bidhaa inaleta sehemu gani ya pesa zote?"
+  ],
+  "pt": [
+   "Que porcentagem das vendas vem de cada região?",
+   "Participação de cada cultura no total da colheita",
+   "Quanto do dinheiro cada produto traz, em porcentagem?"
+  ],
+  "es": [
+   "¿Qué porcentaje de las ventas viene de cada región?",
+   "Participación de cada cultivo en la cosecha total",
+   "¿Cómo se reparte el total entre las escuelas, en porcentaje?"
+  ],
+  "fr": [
+   "Quel pourcentage des ventes vient de chaque région ?",
+   "Part de chaque culture dans la récolte totale",
+   "Répartition du chiffre d'affaires par canal en pourcentage"
+  ],
+  "hi": [
+   "हर region से कुल बिक्री का कितना प्रतिशत आता है?",
+   "कुल पैदावार में हर फसल का हिस्सा कितने प्रतिशत है?",
+   "हर प्रोडक्ट कुल पैसे का कितना हिस्सा लाता है?"
+  ]
+ },
+ "period_change": {
+  "sw": [
+   "Mabadiliko ya mapato mwezi kwa mwezi",
+   "Mauzo yamekua kiasi gani ukilinganisha na mwaka jana?",
+   "Asilimia ya mabadiliko ya ziara kutoka mwezi mmoja hadi mwingine"
+  ],
+  "pt": [
+   "Variação da receita mês a mês",
+   "Quanto as vendas cresceram em relação ao ano passado?",
+   "Fomos melhor neste trimestre do que no anterior?"
+  ],
+  "es": [
+   "Cambio mes a mes en los ingresos",
+   "¿Cuánto crecieron las ventas respecto al año pasado?",
+   "Compara cada mes con el mismo mes del año anterior"
+  ],
+  "fr": [
+   "Évolution du chiffre d'affaires d'un mois sur l'autre",
+   "De combien les ventes ont augmenté par rapport à l'an dernier ?",
+   "Variation en pourcentage des consultations d'un mois à l'autre"
+  ],
+  "hi": [
+   "revenue में महीने-दर-महीने कितना बदलाव हुआ?",
+   "पिछले साल के मुकाबले बिक्री कितनी बढ़ी?",
+   "इस तिमाही में पिछली तिमाही से कितना फर्क आया, प्रतिशत में"
+  ]
+ },
+ "pivot_table": {
+  "sw": [
+   "Jumla ya mapato kwa mkoa na bidhaa kwenye jedwali",
+   "Wastani wa alama za hesabu kwa kila shule na darasa",
+   "Pivot ya mavuno kwa kijiji na zao"
+  ],
+  "pt": [
+   "Receita total por região e produto, em tabela dinâmica",
+   "Média de matemática por escola e série",
+   "Tabela dinâmica da colheita por aldeia e cultura"
+  ],
+  "es": [
+   "Tabla dinámica del ingreso por región y producto",
+   "Promedio de matemáticas por escuela y grado",
+   "Tiempo de espera medio por distrito y diagnóstico"
+  ],
+  "fr": [
+   "Tableau croisé dynamique du chiffre d'affaires par région et produit",
+   "Moyenne de maths par école et par classe",
+   "Somme des unités par région, découpée par canal"
+  ],
+  "hi": [
+   "region और प्रोडक्ट के हिसाब से कुल revenue की pivot table",
+   "हर स्कूल और कक्षा का गणित में औसत score",
+   "गांव और फसल के हिसाब से पैदावार का pivot बनाओ"
+  ]
+ },
+ "ratio_by_group": {
+  "sw": [
+   "Mavuno kwa kila hekta katika kila kijiji",
+   "Mapato kwa kila kipande kilichouzwa, katika kila mkoa",
+   "Kilo za mbolea kwa hekta kwa kila zao"
+  ],
+  "pt": [
+   "Produtividade por hectare em cada aldeia",
+   "Receita por unidade vendida em cada região",
+   "Quilos de adubo por hectare para cada cultura"
+  ],
+  "es": [
+   "Rendimiento por hectárea en cada aldea",
+   "Ingreso por unidad vendida en cada región",
+   "Divide el ingreso total entre las unidades para cada categoría"
+  ],
+  "fr": [
+   "Rendement par hectare dans chaque village",
+   "Chiffre d'affaires par unité vendue selon la région",
+   "Kilos d'engrais par hectare pour chaque culture"
+  ],
+  "hi": [
+   "हर गांव में प्रति हेक्टेयर पैदावार",
+   "हर region में प्रति यूनिट कितना revenue आया",
+   "हर फसल के लिए प्रति हेक्टेयर कितनी खाद लगी"
+  ]
+ },
+ "sample_rows": {
+  "sw": [
+   "Nionyeshe mistari 10 ya kwanza",
+   "Niache nione mistari michache ya data",
+   "Nipe sampuli ya rekodi chache kwa nasibu"
+  ],
+  "pt": [
+   "Mostra as 10 primeiras linhas",
+   "Deixa eu ver umas linhas dos dados",
+   "Me dá uma amostra aleatória de registros"
+  ],
+  "es": [
+   "Muéstrame las primeras 10 filas",
+   "Enséñame unas cuantas filas al azar",
+   "Muestra las últimas filas del archivo"
+  ],
+  "fr": [
+   "Montre les 10 premières lignes",
+   "Fais-moi voir quelques lignes au hasard",
+   "Affiche les dernières lignes du fichier"
+  ],
+  "hi": [
+   "पहली 10 पंक्तियां दिखाओ",
+   "डेटा की कुछ लाइनें दिखाओ, देखूं कैसा है",
+   "कुछ random रिकॉर्ड निकाल कर दिखाओ"
+  ]
+ },
+ "seasonality": {
+  "sw": [
+   "Mwezi gani wa mwaka una mauzo mengi zaidi?",
+   "Kuna siku za wiki zenye wagonjwa wengi kuliko nyingine?",
+   "Wastani wa mvua kwa kila mwezi wa mwaka"
+  ],
+  "pt": [
+   "Qual mês do ano vende mais?",
+   "Tem dia da semana mais movimentado que os outros?",
+   "Existe um padrão sazonal nas consultas?"
+  ],
+  "es": [
+   "¿Qué mes del año tiene más ventas?",
+   "¿Hay días de la semana con más pacientes?",
+   "¿Los pacientes esperan más los lunes?"
+  ],
+  "fr": [
+   "Quel mois de l'année on vend le plus ?",
+   "Certains jours de la semaine sont-ils plus chargés ?",
+   "Y a-t-il une saisonnalité dans les consultations ?"
+  ],
+  "hi": [
+   "साल के किस महीने में सबसे ज़्यादा बिक्री होती है?",
+   "क्या हफ्ते के कुछ दिन ज़्यादा भीड़ वाले होते हैं?",
+   "क्या मरीज़ों के आने में मौसमी पैटर्न है?"
+  ]
+ },
+ "summary_stats": {
+  "sw": [
+   "Nipe takwimu za msingi za namba zote",
+   "Wastani, kiwango cha chini na cha juu cha kila safu ya namba ni vipi?",
+   "Fupisha safu zote za namba"
+  ],
+  "pt": [
+   "Me dá as estatísticas básicas dos números",
+   "Média, mínimo e máximo de cada coluna numérica",
+   "Resume as colunas de números, com desvio padrão"
+  ],
+  "es": [
+   "Dame las estadísticas básicas de los números",
+   "¿Cuáles son el promedio, el mínimo y el máximo de cada columna?",
+   "Resume las columnas numéricas"
+  ],
+  "fr": [
+   "Donne-moi les statistiques de base des colonnes numériques",
+   "Moyenne, min et max de chaque mesure",
+   "Résume les chiffres de ce tableau"
+  ],
+  "hi": [
+   "सारे नंबर वाले कॉलम के basic आंकड़े दो",
+   "हर कॉलम का औसत, न्यूनतम और अधिकतम क्या है?",
+   "numeric कॉलम का summary दो, standard deviation के साथ"
+  ]
+ },
+ "threshold_rate": {
+  "sw": [
+   "Asilimia ngapi ya wagonjwa walikuwa na homa zaidi ya 38 katika kila wilaya?",
+   "Kwa kila shule, asilimia ya wanafunzi waliopata chini ya 50 kwenye hesabu",
+   "Asilimia ya wagonjwa waliopewa rufaa katika kila wilaya"
+  ],
+  "pt": [
+   "Que porcentagem dos pacientes teve febre acima de 38 em cada distrito?",
+   "Proporção de alunos com frequência abaixo de 80% por série",
+   "Percentual de roças com colheita abaixo de 1000 kg em cada aldeia"
+  ],
+  "es": [
+   "¿Qué porcentaje de pacientes tuvo fiebre arriba de 38 en cada distrito?",
+   "Proporción de alumnos con menos de 50 en matemáticas por escuela",
+   "Tasa de ventas con descuento en cada canal"
+  ],
+  "fr": [
+   "Quel pourcentage de patients avait plus de 38 de fièvre dans chaque district ?",
+   "Part des élèves sous 50 en maths, par école",
+   "Taux de patients référés par district"
+  ],
+  "hi": [
+   "हर ज़िले में कितने प्रतिशत मरीज़ों को 38 से ज़्यादा बुखार था?",
+   "हर स्कूल में गणित में 50 से कम लाने वाले बच्चों का प्रतिशत",
+   "हर गांव में कितने प्रतिशत खेतों की पैदावार 1000 किलो से कम रही?"
+  ]
+ },
+ "top_categories_over_time": {
+  "sw": [
+   "Mapato ya bidhaa zetu bora yalibadilika vipi kila mwezi?",
+   "Magonjwa 5 yanayoongoza kwa muda",
+   "Linganisha mazao makuu msimu kwa msimu"
+  ],
+  "pt": [
+   "Como a receita dos nossos principais produtos mudou mês a mês?",
+   "As 5 doenças mais comuns ao longo do tempo",
+   "Qual produto liderou em cada trimestre?"
+  ],
+  "es": [
+   "¿Cómo cambió mes a mes el ingreso de nuestros productos principales?",
+   "Los 5 diagnósticos más frecuentes a lo largo del tiempo",
+   "Ventas mensuales de los artículos más vendidos"
+  ],
+  "fr": [
+   "Comment ont évolué chaque mois les ventes de nos meilleurs produits ?",
+   "Les 5 diagnostics principaux au fil du temps",
+   "Quelles régions progressent le plus vite, mois par mois ?"
+  ],
+  "hi": [
+   "हमारे टॉप प्रोडक्ट्स का revenue हर महीने कैसे बदला?",
+   "समय के साथ सबसे आम 5 बीमारियां",
+   "सबसे बड़े ज़िलों में visits का ट्रेंड, महीने के हिसाब से"
+  ]
+ },
+ "top_n": {
+  "sw": [
+   "Nionyeshe oda 10 kubwa zaidi",
+   "Wagonjwa gani walisubiri muda mrefu zaidi?",
+   "Mashamba matano yenye mavuno madogo zaidi"
+  ],
+  "pt": [
+   "Mostra os 10 maiores pedidos",
+   "Quais pacientes esperaram mais tempo?",
+   "Os 20 melhores alunos em matemática"
+  ],
+  "es": [
+   "Muéstrame los 10 pedidos más grandes",
+   "¿Cuáles son las cinco fincas con menor cosecha?",
+   "Los 20 mejores alumnos en matemáticas"
+  ],
+  "fr": [
+   "Montre les 10 plus grosses commandes",
+   "Quels patients ont attendu le plus longtemps ?",
+   "Les 5 exploitations avec la plus petite récolte"
+  ],
+  "hi": [
+   "सबसे बड़े 10 ऑर्डर दिखाओ",
+   "किन मरीज़ों ने सबसे ज़्यादा इंतज़ार किया?",
+   "गणित में टॉप 20 छात्र"
+  ]
+ },
+ "trend_over_time": {
+  "sw": [
+   "Mapato yanapanda au yanashuka?",
+   "Mauzo ya kila mwezi kwa miaka miwili iliyopita",
+   "Wastani wa muda wa kusubiri umebadilika vipi kadiri muda unavyokwenda?"
+  ],
+  "pt": [
+   "A receita está subindo ou caindo?",
+   "Vendas mensais dos últimos dois anos",
+   "As notas estão melhorando com os anos?"
+  ],
+  "es": [
+   "¿El ingreso va subiendo o bajando?",
+   "Ventas por mes en los últimos dos años",
+   "¿Cómo ha cambiado el tiempo de espera promedio con el tiempo?"
+  ],
+  "fr": [
+   "Le chiffre d'affaires monte ou baisse ?",
+   "Ventes mensuelles sur les deux dernières années",
+   "La température moyenne augmente-t-elle avec le temps ?"
+  ],
+  "hi": [
+   "revenue बढ़ रहा है या घट रहा है?",
+   "पिछले दो साल की महीनेवार बिक्री",
+   "औसत wait time समय के साथ कैसे बदला है?"
+  ]
+ },
+ "unique_counts": {
+  "sw": [
+   "Kila safu ina thamani tofauti ngapi?",
+   "Hesabu thamani za kipekee katika kila safu",
+   "Safu zipi ni makundi na zipi ni namba za utambulisho?"
+  ],
+  "pt": [
+   "Quantos valores diferentes tem cada coluna?",
+   "Conta os valores únicos em todas as colunas",
+   "Tem alguma coluna com o mesmo valor em tudo?"
+  ],
+  "es": [
+   "¿Cuántos valores distintos tiene cada columna?",
+   "Cuenta los valores únicos en todas las columnas",
+   "¿Qué columnas son categorías y cuáles son IDs?"
+  ],
+  "fr": [
+   "Combien de valeurs différentes dans chaque colonne ?",
+   "Compte les valeurs uniques de toutes les colonnes",
+   "Quelles colonnes sont des catégories et lesquelles sont des identifiants ?"
+  ],
+  "hi": [
+   "हर कॉलम में कितनी अलग-अलग वैल्यू हैं?",
+   "सभी कॉलम में unique वैल्यू गिनो",
+   "क्या किसी कॉलम में हर जगह एक ही वैल्यू है?"
+  ]
+ },
+ "value_counts": {
+  "sw": [
+   "Kila aina iko mara ngapi?",
+   "Ugonjwa upi unajitokeza mara nyingi zaidi?",
+   "Wanafunzi wavulana ni wangapi na wasichana ni wangapi?"
+  ],
+  "pt": [
+   "Quantos tem de cada tipo?",
+   "Qual diagnóstico aparece mais?",
+   "Quantos alunos são meninos e quantos são meninas?"
+  ],
+  "es": [
+   "¿Cuántos hay de cada tipo?",
+   "¿Qué diagnóstico aparece más seguido?",
+   "Cuenta las filas por región"
+  ],
+  "fr": [
+   "Combien y en a-t-il de chaque type ?",
+   "Quel diagnostic revient le plus souvent ?",
+   "Fréquence de chaque culture"
+  ],
+  "hi": [
+   "हर टाइप के कितने हैं?",
+   "कौन सी बीमारी सबसे ज़्यादा बार आती है?",
+   "कितने लड़के हैं और कितनी लड़कियां?"
+  ]
+ }
+}
