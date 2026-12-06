@@ -1,0 +1,649 @@
+water_point_id,county,ward,type,year_built,depth_m,people_served,functional,days_since_repair,repair_cost_ksh,survey_date
+WP-0001,Turkana,Turkana North,shallow well,2022,23.0,298.0,yes,794,18100.0,2026-06-08
+WP-0002,Makueni,Makueni North,spring,2005,,410.0,yes,51,8000.0,2026-08-21
+WP-0003,Turkana,Turkana North,shallow well,2015,12.1,269.0,yes,591,7500.0,2026-08-24
+WP-0004,Kitui,Kitui Central,spring,2019,,214.0,yes,563,7000.0,2026-08-09
+WP-0005,Makueni,Makueni North,shallow well,2013,13.4,480.0,no,551,9800.0,2026-06-08
+WP-0006,Garissa,Garissa South,water kiosk,2021,,537.0,yes,859,32300.0,2026-07-01
+WP-0007,Garissa,Garissa Central,shallow well,2023,14.1,491.0,yes,243,7300.0,2026-09-09
+WP-0008,Kitui,Kitui South,shallow well,2016,16.2,462.0,yes,645,4900.0,2026-09-25
+WP-0009,Garissa,Garissa Central,borehole,2016,53.3,351.0,yes,153,84100.0,2026-09-06
+WP-0010,Kitui,Kitui North,shallow well,2009,8.1,202.0,no,1937,57000.0,2026-08-27
+WP-0011,Kitui,Kitui East,borehole,2015,100.0,96.0,yes,866,104600.0,2026-08-18
+WP-0012,Garissa,Garissa East,borehole,2004,36.7,630.0,no,1358,130200.0,2026-06-04
+WP-0013,Makueni,Makueni Central,shallow well,2020,6.9,511.0,yes,882,31600.0,2026-08-20
+WP-0014,Turkana,Turkana Central,spring,2002,,640.0,yes,242,17500.0,2026-07-22
+WP-0015,Garissa,Garissa South,shallow well,2004,16.1,549.0,no,1435,34800.0,2026-07-17
+WP-0016,Garissa,Garissa South,borehole,2014,75.6,219.0,no,1947,14800.0,2026-09-05
+WP-0017,Machakos,Machakos Central,borehole,2010,71.7,728.0,no,605,70300.0,2026-07-25
+WP-0018,Kitui,Kitui North,borehole,2022,112.1,165.0,yes,736,45700.0,2026-09-10
+WP-0019,Makueni,Makueni Central,shallow well,2009,13.7,390.0,no,1238,26000.0,2026-08-19
+WP-0020,Turkana,Turkana South,spring,2013,,694.0,yes,90,10200.0,2026-06-24
+WP-0021,Makueni,Makueni North,water kiosk,2012,,268.0,yes,15,8500.0,2026-07-16
+WP-0022,Garissa,Garissa East,borehole,2021,69.3,325.0,yes,767,54800.0,2026-06-29
+WP-0023,Makueni,Makueni North,borehole,2004,73.7,230.0,no,239,73600.0,2026-07-09
+WP-0024,Makueni,Makueni South,borehole,2004,64.5,267.0,yes,263,28500.0,2026-08-22
+WP-0025,Garissa,Garissa Central,shallow well,2014,16.1,286.0,no,1791,15900.0,2026-09-22
+WP-0026,Machakos,Machakos North,borehole,2015,106.0,387.0,yes,295,45300.0,2026-08-08
+WP-0027,Makueni,Makueni North,spring,2014,,453.0,yes,898,24900.0,2026-08-09
+WP-0028,Kitui,Kitui South,borehole,2015,40.6,281.0,yes,501,65000.0,2026-07-29
+WP-0029,Makueni,Makueni East,water kiosk,2012,,367.0,no,904,2300.0,2026-09-17
+WP-0030,Turkana,Turkana South,shallow well,2013,10.6,322.0,no,1699,7300.0,2026-07-01
+WP-0031,Turkana,Turkana Central,water kiosk,2010,,212.0,yes,798,23000.0,2026-09-15
+WP-0032,Kitui,Kitui East,water kiosk,2006,,178.0,yes,773,19000.0,2026-07-01
+WP-0033,Garissa,Garissa East,water kiosk,2006,,666.0,no,1650,39600.0,2026-07-17
+WP-0034,Kitui,Kitui Central,shallow well,2022,13.5,632.0,yes,270,17100.0,2026-07-03
+WP-0035,Machakos,Machakos Central,borehole,2003,129.2,485.0,yes,458,100600.0,2026-06-13
+WP-0036,Makueni,Makueni East,water kiosk,2002,,361.0,no,1709,9600.0,2026-06-18
+WP-0037,Kitui,Kitui North,borehole,2010,104.8,363.0,yes,100,81900.0,2026-07-06
+WP-0038,Machakos,Machakos Central,shallow well,2011,11.3,319.0,yes,836,7400.0,2026-06-21
+WP-0039,Kitui,Kitui South,shallow well,2003,11.2,467.0,yes,123,17500.0,2026-06-09
+WP-0040,Turkana,Turkana Central,shallow well,2022,13.4,443.0,yes,432,1500.0,2026-08-04
+WP-0041,Kitui,Kitui North,shallow well,2004,10.4,460.0,yes,249,,2026-08-03
+WP-0042,Garissa,Garissa East,water kiosk,2007,,192.0,yes,764,8800.0,2026-07-06
+WP-0043,Kitui,Kitui Central,water kiosk,2008,,723.0,yes,335,15800.0,2026-07-31
+WP-0044,Makueni,Makueni Central,borehole,2025,79.8,439.0,yes,428,25900.0,2026-08-26
+WP-0045,Makueni,Makueni South,shallow well,2011,12.0,480.0,yes,274,7400.0,2026-07-12
+WP-0046,Garissa,Garissa Central,spring,2013,,632.0,yes,278,10000.0,2026-08-19
+WP-0047,Makueni,Makueni South,shallow well,2021,10.0,971.0,yes,420,22100.0,2026-07-30
+WP-0048,Turkana,Turkana East,shallow well,2002,14.1,481.0,no,1715,4200.0,2026-06-26
+WP-0049,Makueni,Makueni East,shallow well,2020,13.2,375.0,yes,180,21300.0,2026-06-14
+WP-0050,Garissa,Garissa East,shallow well,2013,18.1,185.0,no,539,22200.0,2026-08-22
+WP-0051,Garissa,Garissa Central,shallow well,2020,17.9,613.0,yes,771,26300.0,2026-09-25
+WP-0052,Garissa,Garissa South,spring,2017,,911.0,no,1596,9100.0,2026-07-28
+WP-0053,Kitui,Kitui South,shallow well,2014,7.7,280.0,no,782,17800.0,2026-08-30
+WP-0054,Turkana,Turkana South,water kiosk,2016,,377.0,yes,14,3900.0,2026-09-03
+WP-0055,Turkana,Turkana North,spring,2002,,906.0,no,247,10100.0,2026-08-08
+WP-0056,Makueni,Makueni East,shallow well,2025,11.0,289.0,yes,104,7200.0,2026-08-24
+WP-0057,Kitui,Kitui East,borehole,2010,103.9,208.0,yes,438,16600.0,2026-06-03
+WP-0058,Kitui,Kitui South,borehole,2014,104.2,2018.0,yes,197,57500.0,2026-09-18
+WP-0059,Kitui,Kitui North,borehole,2021,39.9,362.0,yes,372,5800.0,2026-07-22
+WP-0060,Kitui,Kitui North,spring,2008,,320.0,yes,468,24900.0,2026-06-24
+WP-0061,Garissa,Garissa Central,shallow well,2015,10.1,898.0,yes,538,28800.0,2026-06-10
+WP-0062,Machakos,Machakos South,spring,2022,,249.0,no,1206,4300.0,2026-08-22
+WP-0063,Turkana,Turkana Central,water kiosk,2017,,1520.0,yes,125,9400.0,2026-08-26
+WP-0064,Makueni,Makueni Central,spring,2017,,245.0,no,813,36600.0,2026-06-25
+WP-0065,Kitui,Kitui North,borehole,2014,88.0,625.0,no,1245,27200.0,2026-08-18
+WP-0066,Makueni,Makueni Central,spring,2016,,338.0,no,1758,9000.0,2026-09-19
+WP-0067,Makueni,Makueni Central,borehole,2021,101.7,249.0,yes,634,94100.0,2026-06-07
+WP-0068,Garissa,Garissa North,shallow well,2021,13.6,528.0,no,1640,12800.0,2026-08-07
+WP-0069,Makueni,Makueni North,borehole,2008,110.0,231.0,yes,803,36900.0,2026-08-24
+WP-0070,Garissa,Garissa South,shallow well,2025,17.7,189.0,no,1242,16400.0,2026-08-29
+WP-0071,Garissa,Garissa North,water kiosk,2002,,226.0,no,846,9800.0,2026-06-03
+WP-0072,Machakos,Machakos North,water kiosk,2006,,369.0,yes,827,25900.0,2026-08-05
+WP-0073,Kitui,Kitui South,water kiosk,2023,,571.0,yes,131,45200.0,2026-06-17
+WP-0074,Machakos,Machakos East,shallow well,2007,16.6,180.0,yes,652,6000.0,2026-09-21
+WP-0075,Machakos,Machakos North,water kiosk,2011,,309.0,yes,584,12300.0,2026-09-09
+WP-0076,Machakos,Machakos South,borehole,2023,27.8,158.0,yes,231,48900.0,2026-06-16
+WP-0077,Makueni,Makueni East,shallow well,2010,20.9,231.0,yes,545,25500.0,2026-08-26
+WP-0078,Kitui,Kitui North,borehole,2013,83.1,921.0,no,1524,37500.0,2026-08-30
+WP-0079,Turkana,Turkana East,spring,2015,,521.0,yes,467,7700.0,2026-06-03
+WP-0080,Kitui,Kitui Central,shallow well,2017,13.8,859.0,yes,816,2000.0,2026-08-01
+WP-0081,Turkana,Turkana North,shallow well,2003,14.2,395.0,no,1155,11400.0,2026-07-07
+WP-0082,Turkana,Turkana North,shallow well,2012,7.8,2323.0,yes,227,4600.0,2026-08-05
+WP-0083,Kitui,Kitui Central,spring,2008,,,yes,220,7000.0,2026-06-15
+WP-0084,Kitui,Kitui East,shallow well,2016,10.3,512.0,yes,252,20000.0,2026-08-04
+WP-0085,Kitui,Kitui North,water kiosk,2023,,471.0,yes,544,7900.0,2026-08-14
+WP-0086,Makueni,Makueni North,shallow well,2018,15.7,426.0,yes,132,17900.0,2026-06-09
+WP-0087,Makueni,Makueni Central,spring,2016,,368.0,yes,143,20600.0,2026-09-27
+WP-0088,Garissa,Garissa Central,borehole,2024,131.2,440.0,no,1530,25500.0,2026-07-26
+WP-0089,Machakos,Machakos South,water kiosk,2019,,1009.0,yes,442,16600.0,2026-09-02
+WP-0090,Turkana,Turkana East,borehole,2022,115.7,219.0,yes,353,16400.0,2026-06-02
+WP-0091,Garissa,Garissa North,shallow well,2011,14.2,806.0,yes,300,7500.0,2026-08-26
+WP-0092,Makueni,Makueni East,shallow well,2023,9.8,289.0,yes,176,7700.0,2026-08-01
+WP-0093,Kitui,Kitui Central,water kiosk,2012,,209.0,yes,442,15400.0,2026-06-26
+WP-0094,Kitui,Kitui Central,shallow well,2021,7.5,420.0,yes,262,41200.0,2026-08-07
+WP-0095,Kitui,Kitui South,shallow well,2003,15.0,156.0,no,1449,10100.0,2026-07-16
+WP-0096,Kitui,Kitui South,shallow well,2004,17.4,1224.0,no,1037,31800.0,2026-07-30
+WP-0097,Kitui,Kitui South,borehole,2006,-1.1,792.0,no,649,25900.0,2026-07-24
+WP-0098,Kitui,Kitui North,water kiosk,2025,,167.0,yes,395,12700.0,2026-08-12
+WP-0099,Machakos,Machakos Central,borehole,2010,76.4,175.0,yes,897,148100.0,2026-07-31
+WP-0100,Turkana,Turkana South,borehole,2012,78.8,521.0,yes,525,23800.0,2026-09-05
+WP-0101,Garissa,Garissa South,shallow well,2017,6.0,314.0,no,1030,32600.0,2026-06-06
+WP-0102,Kitui,Kitui South,borehole,2009,78.1,1331.0,no,1166,15600.0,2026-07-26
+WP-0103,Garissa,Garissa North,borehole,2022,106.0,430.0,yes,239,18900.0,2026-08-03
+WP-0104,Garissa,Garissa North,borehole,2014,49.9,248.0,yes,734,27100.0,2026-08-20
+WP-0105,Makueni,Makueni Central,shallow well,2021,13.6,311.0,no,1807,21700.0,2026-09-14
+WP-0106,Kitui,Kitui South,water kiosk,2002,,300.0,yes,83,21700.0,2026-09-17
+WP-0107,Machakos,Machakos North,shallow well,2015,15.2,545.0,no,264,6100.0,2026-07-25
+WP-0108,Garissa,Garissa South,spring,2005,,230.0,yes,390,35000.0,2026-08-16
+WP-0109,Makueni,Makueni North,borehole,2023,131.1,631.0,yes,231,21100.0,2026-06-11
+WP-0110,Turkana,Turkana South,shallow well,2025,6.9,824.0,yes,399,27300.0,2026-06-10
+WP-0111,Machakos,Machakos East,shallow well,2007,7.6,432.0,no,1076,3000.0,2026-07-22
+WP-0112,Garissa,Garissa Central,spring,2010,,702.0,yes,499,16000.0,2026-07-13
+WP-0113,Turkana,Turkana East,shallow well,2010,18.2,1017.0,yes,317,4900.0,2026-06-05
+WP-0114,Makueni,Makueni South,spring,2014,,,yes,639,26500.0,2026-08-05
+WP-0115,Makueni,Makueni East,borehole,2015,113.2,206.0,yes,303,18100.0,2026-06-13
+WP-0116,Turkana,Turkana North,shallow well,2002,17.6,370.0,yes,382,24700.0,2026-08-31
+WP-0117,Makueni,Makueni North,shallow well,2020,17.4,507.0,yes,183,10100.0,2026-07-22
+WP-0118,Garissa,Garissa North,borehole,2012,49.0,705.0,yes,85,65000.0,2026-08-02
+WP-0119,Machakos,Machakos South,shallow well,2012,9.1,581.0,no,1922,7700.0,2026-08-08
+WP-0120,Makueni,Makueni South,spring,2009,,119.0,no,1339,63600.0,2026-09-14
+WP-0121,Kitui,Kitui North,borehole,2014,85.2,783.0,yes,386,52900.0,2026-08-06
+WP-0122,Garissa,Garissa East,water kiosk,2019,,390.0,yes,402,5900.0,2026-08-16
+WP-0123,Turkana,Turkana Central,spring,2023,,218.0,yes,435,27200.0,2026-08-16
+WP-0124,Machakos,Machakos South,spring,2004,,492.0,no,1287,34100.0,2026-08-23
+WP-0125,Garissa,Garissa South,shallow well,2025,10.1,346.0,no,1366,7800.0,2026-08-15
+WP-0126,Turkana,Turkana North,shallow well,2012,12.9,129.0,yes,681,9100.0,2026-06-21
+WP-0127,Machakos,Machakos Central,water kiosk,2024,,405.0,yes,159,5300.0,2026-09-04
+WP-0128,Machakos,Machakos North,borehole,2022,59.4,245.0,yes,10,102900.0,2026-06-05
+WP-0129,Machakos,Machakos Central,spring,2010,,1157.0,yes,435,8300.0,2026-08-12
+WP-0130,Kitui,Kitui South,borehole,2015,67.9,419.0,no,564,18500.0,2026-08-10
+WP-0131,Turkana,Turkana North,borehole,2017,65.7,991.0,no,1758,59800.0,2026-09-12
+WP-0132,Turkana,Turkana North,water kiosk,2024,,260.0,yes,410,38100.0,2026-06-13
+WP-0133,Turkana,Turkana South,shallow well,2012,11.8,422.0,yes,889,30200.0,2026-06-03
+WP-0134,Kitui,Kitui East,shallow well,2018,3.7,134.0,yes,144,26200.0,2026-07-11
+WP-0135,Makueni,Makueni North,borehole,2016,109.0,437.0,yes,159,31000.0,2026-08-16
+WP-0136,Turkana,Turkana East,spring,2021,,1541.0,no,1266,4200.0,2026-09-03
+WP-0137,Kitui,Kitui Central,borehole,2024,58.0,371.0,yes,629,15200.0,2026-07-07
+WP-0138,Makueni,Makueni South,shallow well,2012,8.2,652.0,yes,442,7800.0,2026-07-13
+WP-0139,Kitui,Kitui Central,borehole,2022,25.1,276.0,yes,854,78200.0,2026-08-23
+WP-0140,Makueni,Makueni East,shallow well,2022,9.0,203.0,yes,768,11300.0,2026-07-04
+WP-0141,Makueni,Makueni South,spring,2009,,554.0,yes,22,500.0,2026-07-05
+WP-0142,Makueni,Makueni East,spring,2023,,579.0,yes,689,34200.0,2026-09-02
+WP-0143,Garissa,Garissa East,shallow well,2004,7.4,383.0,no,1629,7100.0,2026-09-14
+WP-0144,Makueni,Makueni East,water kiosk,2015,,958.0,yes,601,36100.0,2026-08-29
+WP-0145,Machakos,Machakos East,shallow well,2020,16.5,1008.0,yes,573,10300.0,2026-09-12
+WP-0146,Makueni,Makueni Central,water kiosk,2016,,481.0,yes,71,5500.0,2026-07-09
+WP-0147,Kitui,Kitui North,borehole,2010,96.4,364.0,no,756,20600.0,2026-07-10
+WP-0148,Machakos,Machakos Central,borehole,2023,124.5,293.0,yes,897,84000.0,2026-08-06
+WP-0149,Machakos,Machakos Central,shallow well,2020,13.1,289.0,yes,800,5100.0,2026-08-24
+WP-0150,Machakos,Machakos Central,borehole,2007,66.8,206.0,yes,164,63400.0,2026-09-22
+WP-0151,Kitui,Kitui East,spring,2022,,209.0,yes,405,10200.0,2026-08-21
+WP-0152,Turkana,Turkana East,shallow well,2006,19.7,1178.0,yes,820,8600.0,2026-07-07
+WP-0153,Kitui,Kitui Central,shallow well,2005,12.5,732.0,no,218,23400.0,2026-08-30
+WP-0154,Makueni,Makueni South,shallow well,2022,11.7,215.0,no,1572,15400.0,2026-06-10
+WP-0155,Turkana,Turkana Central,borehole,2013,68.5,362.0,no,1648,96700.0,2026-08-12
+WP-0156,Machakos,Machakos Central,borehole,2024,88.9,367.0,yes,240,82600.0,2026-08-09
+WP-0157,Makueni,Makueni Central,borehole,2007,59.5,673.0,no,646,73500.0,2026-07-07
+WP-0158,Machakos,Machakos East,spring,2006,,299.0,yes,465,3000.0,2026-07-28
+WP-0159,Kitui,Kitui North,spring,2016,,635.0,yes,332,40400.0,2026-07-17
+WP-0160,Garissa,Garissa East,spring,2013,,241.0,yes,482,34700.0,2026-07-14
+WP-0161,Machakos,Machakos South,borehole,2003,116.7,873.0,yes,662,16700.0,2026-08-03
+WP-0162,Makueni,Makueni Central,spring,2014,,177.0,yes,51,64400.0,2026-09-06
+WP-0163,Kitui,Kitui South,borehole,2005,104.8,447.0,no,1937,69200.0,2026-07-14
+WP-0164,Machakos,Machakos North,spring,2024,,887.0,yes,51,,2026-09-08
+WP-0165,Machakos,Machakos North,borehole,2015,86.2,839.0,yes,432,60700.0,2026-09-08
+WP-0166,Machakos,Machakos Central,shallow well,2009,12.4,300.0,no,1681,9800.0,2026-08-06
+WP-0167,Kitui,Kitui Central,shallow well,2017,7.2,308.0,no,271,24700.0,2026-06-17
+WP-0168,Garissa,Garissa Central,water kiosk,2016,,473.0,yes,136,18000.0,2026-09-02
+WP-0169,Kitui,Kitui North,shallow well,2016,13.2,262.0,yes,569,27700.0,2026-08-26
+WP-0170,Kitui,Kitui South,borehole,2019,72.6,552.0,yes,864,36100.0,2026-07-24
+WP-0171,Machakos,Machakos North,shallow well,2020,8.1,,no,1680,7600.0,2026-07-04
+WP-0172,Kitui,Kitui Central,water kiosk,2011,,211.0,yes,768,25000.0,2026-08-05
+WP-0173,Machakos,Machakos North,shallow well,2017,11.4,107.0,yes,636,19800.0,2026-07-24
+WP-0174,Kitui,Kitui East,borehole,2023,85.9,375.0,yes,885,42400.0,2026-08-30
+WP-0175,Makueni,Makueni North,water kiosk,2008,,709.0,yes,547,4400.0,2026-06-24
+WP-0176,Kitui,Kitui East,borehole,2015,68.8,494.0,no,539,56500.0,2026-06-04
+WP-0177,Garissa,Garissa Central,borehole,2003,90.6,189.0,yes,87,64000.0,2026-08-02
+WP-0178,Turkana,Turkana North,shallow well,2021,13.6,411.0,yes,193,20100.0,2026-09-07
+WP-0179,Turkana,Turkana Central,shallow well,2021,10.9,241.0,no,477,14000.0,2026-09-04
+WP-0180,Makueni,Makueni South,shallow well,2019,6.6,434.0,yes,284,23000.0,2026-08-07
+WP-0181,Kitui,Kitui North,spring,2022,,1215.0,yes,541,16800.0,2026-08-08
+WP-0182,Makueni,Makueni Central,shallow well,2013,12.4,554.0,no,236,3900.0,2026-07-11
+WP-0183,Makueni,Makueni South,borehole,2019,74.1,253.0,yes,59,76800.0,2026-06-28
+WP-0184,Makueni,Makueni Central,borehole,2020,41.1,878.0,yes,478,18900.0,2026-07-02
+WP-0185,Machakos,Machakos North,water kiosk,2003,,804.0,no,277,58200.0,2026-08-30
+WP-0186,Kitui,Kitui South,borehole,2014,86.3,311.0,yes,597,24300.0,2026-08-25
+WP-0187,Turkana,Turkana Central,shallow well,2010,14.2,330.0,yes,669,18900.0,2026-09-07
+WP-0188,Garissa,Garissa North,water kiosk,2023,,166.0,yes,712,19300.0,2026-09-05
+WP-0189,Kitui,Kitui East,shallow well,2004,7.2,106.0,no,743,3200.0,2026-07-08
+WP-0190,Turkana,Turkana Central,borehole,2012,88.0,433.0,yes,327,11800.0,2026-09-09
+WP-0191,Machakos,Machakos Central,borehole,2014,46.7,179.0,yes,396,35100.0,2026-08-21
+WP-0192,Machakos,Machakos Central,borehole,2008,94.7,279.0,no,1742,46900.0,2026-06-28
+WP-0193,Turkana,Turkana South,shallow well,2014,11.9,123.0,yes,332,5200.0,2026-06-02
+WP-0194,Kitui,Kitui Central,borehole,2010,85.7,396.0,yes,242,15500.0,2026-09-14
+WP-0195,Garissa,Garissa North,shallow well,2020,15.3,678.0,yes,180,21500.0,2026-06-08
+WP-0196,Kitui,Kitui East,borehole,2021,127.5,503.0,no,1771,39500.0,2026-06-30
+WP-0197,Kitui,Kitui North,water kiosk,2010,,555.0,yes,204,19800.0,2026-07-29
+WP-0198,Garissa,Garissa North,shallow well,2019,9.8,775.0,no,1468,18600.0,2026-09-02
+WP-0199,Garissa,Garissa East,shallow well,2003,16.0,385.0,no,500,2800.0,2026-09-14
+WP-0200,Kitui,Kitui South,water kiosk,2013,,634.0,yes,69,5800.0,2026-06-13
+WP-0201,Machakos,Machakos Central,borehole,2009,131.1,910.0,no,812,12600.0,2026-07-31
+WP-0202,Makueni,Makueni Central,water kiosk,2003,,393.0,yes,35,12500.0,2026-09-04
+WP-0203,Makueni,Makueni East,water kiosk,2025,,280.0,yes,483,14800.0,2026-09-05
+WP-0204,Makueni,Makueni East,borehole,2022,54.7,340.0,no,944,65200.0,2026-09-04
+WP-0205,Garissa,Garissa North,borehole,2002,63.9,615.0,yes,471,80900.0,2026-09-02
+WP-0206,Garissa,Garissa South,shallow well,2012,10.5,1311.0,yes,767,11100.0,2026-09-20
+WP-0207,Turkana,Turkana East,water kiosk,2002,,1792.0,yes,88,28400.0,2026-06-09
+WP-0208,Turkana,Turkana North,spring,2011,,831.0,yes,437,35900.0,2026-09-10
+WP-0209,Kitui,Kitui Central,borehole,2025,86.0,356.0,yes,239,27600.0,2026-06-01
+WP-0210,Kitui,Kitui South,borehole,2018,102.7,448.0,yes,609,19100.0,2026-07-26
+WP-0211,Machakos,Machakos North,water kiosk,2025,,221.0,yes,889,8400.0,2026-06-15
+WP-0212,Turkana,Turkana South,borehole,2020,21.8,686.0,yes,337,12300.0,2026-06-09
+WP-0213,Machakos,Machakos North,shallow well,2002,7.1,544.0,no,1610,8900.0,2026-09-24
+WP-0214,Kitui,Kitui East,borehole,2016,61.9,160.0,yes,42,88600.0,2026-06-28
+WP-0215,Garissa,Garissa South,borehole,2013,76.1,529.0,yes,898,58100.0,2026-07-11
+WP-0216,Makueni,Makueni East,borehole,2017,71.3,349.0,yes,659,63300.0,2026-06-09
+WP-0217,Kitui,Kitui North,water kiosk,2022,,318.0,no,764,23400.0,2026-07-07
+WP-0218,Kitui,Kitui North,borehole,2013,76.7,181.0,no,868,23700.0,2026-09-03
+WP-0219,Turkana,Turkana East,spring,2018,,445.0,yes,437,44800.0,2026-08-08
+WP-0220,Garissa,Garissa South,borehole,2013,44.0,305.0,no,1583,22700.0,2026-06-10
+WP-0221,Kitui,Kitui East,spring,2006,,193.0,yes,611,14700.0,2026-06-03
+WP-0222,Makueni,Makueni South,spring,2013,,571.0,yes,366,15000.0,2026-07-16
+WP-0223,Kitui,Kitui Central,borehole,2023,100.5,285.0,yes,177,49500.0,2026-09-09
+WP-0224,Machakos,Machakos East,borehole,2020,85.0,122.0,yes,701,49000.0,2026-08-17
+WP-0225,Garissa,Garissa North,shallow well,2022,13.1,274.0,yes,172,10200.0,2026-09-03
+WP-0226,Machakos,Machakos North,shallow well,2008,11.7,247.0,no,1299,23700.0,2026-09-18
+WP-0227,Turkana,Turkana Central,spring,2005,,1346.0,yes,320,5700.0,2026-06-11
+WP-0228,Turkana,Turkana South,shallow well,2015,8.6,583.0,yes,732,46700.0,2026-09-08
+WP-0229,Kitui,Kitui North,shallow well,2005,12.6,261.0,no,818,6800.0,2026-06-12
+WP-0230,Makueni,Makueni Central,borehole,2007,76.2,574.0,no,1055,42700.0,2026-07-06
+WP-0231,Garissa,Garissa Central,shallow well,2017,5.8,575.0,yes,503,8800.0,2026-06-11
+WP-0232,Turkana,Turkana Central,shallow well,2003,9.2,140.0,yes,351,3800.0,2026-06-03
+WP-0233,Makueni,Makueni North,borehole,2009,5.3,515.0,no,1642,14200.0,2026-09-09
+WP-0234,Makueni,Makueni North,spring,2022,,583.0,yes,355,16700.0,2026-09-12
+WP-0235,Machakos,Machakos East,borehole,2002,83.3,210.0,yes,373,19400.0,2026-07-27
+WP-0236,Kitui,Kitui North,shallow well,2003,13.8,248.0,no,1922,5300.0,2026-06-23
+WP-0237,Machakos,Machakos East,shallow well,2023,13.0,808.0,yes,433,29400.0,2026-07-06
+WP-0238,Kitui,Kitui East,spring,2022,,380.0,no,790,8200.0,2026-08-28
+WP-0239,Makueni,Makueni South,borehole,2018,103.3,,yes,878,55600.0,2026-06-01
+WP-0240,Turkana,Turkana Central,borehole,2018,80.8,632.0,no,1774,15900.0,2026-08-18
+WP-0241,Turkana,Turkana East,shallow well,2002,10.9,714.0,yes,887,48500.0,2026-07-16
+WP-0242,Kitui,Kitui South,borehole,2023,87.0,227.0,yes,732,26200.0,2026-08-27
+WP-0243,Kitui,Kitui South,spring,2012,,618.0,no,500,6300.0,2026-08-17
+WP-0244,Machakos,Machakos Central,borehole,2011,132.4,333.0,no,966,59800.0,2026-06-09
+WP-0245,Kitui,Kitui East,shallow well,2012,8.0,350.0,yes,784,16400.0,2026-06-03
+WP-0246,Kitui,Kitui East,shallow well,2003,5.9,504.0,yes,175,2200.0,2026-09-03
+WP-0247,Makueni,Makueni South,water kiosk,2010,,295.0,no,479,20000.0,2026-06-16
+WP-0248,Turkana,Turkana East,shallow well,2009,12.3,554.0,no,773,17000.0,2026-08-24
+WP-0249,Kitui,Kitui Central,shallow well,2014,5.2,181.0,yes,291,30200.0,2026-09-26
+WP-0250,Garissa,Garissa East,shallow well,2005,12.2,354.0,no,1874,33300.0,2026-09-22
+WP-0251,Garissa,Garissa East,spring,2016,,508.0,yes,456,11600.0,2026-08-19
+WP-0252,Machakos,Machakos East,water kiosk,2014,,2034.0,yes,429,8300.0,2026-08-25
+WP-0253,Machakos,Machakos South,water kiosk,2022,,191.0,yes,715,18800.0,2026-09-11
+WP-0254,Kitui,Kitui East,borehole,2005,75.8,91.0,yes,161,46300.0,2026-09-04
+WP-0255,Turkana,Turkana North,shallow well,2005,8.5,2205.0,no,648,15700.0,2026-07-27
+WP-0256,Makueni,Makueni East,water kiosk,2009,,473.0,yes,829,13500.0,2026-08-30
+WP-0257,Turkana,Turkana North,borehole,2008,71.0,601.0,no,240,50400.0,2026-09-01
+WP-0258,Turkana,Turkana South,shallow well,2020,9.7,705.0,yes,478,15500.0,2026-07-06
+WP-0259,Turkana,Turkana South,shallow well,2005,16.2,234.0,no,1026,10400.0,2026-09-27
+WP-0260,Makueni,Makueni East,water kiosk,2009,,156.0,yes,580,25200.0,2026-09-16
+WP-0261,Turkana,Turkana Central,borehole,2014,29.6,404.0,no,984,72800.0,2026-08-03
+WP-0262,Makueni,Makueni East,water kiosk,2015,,183.0,no,1375,12000.0,2026-07-27
+WP-0263,Machakos,Machakos Central,borehole,2004,124.8,474.0,yes,723,74300.0,2026-07-17
+WP-0264,Makueni,Makueni North,water kiosk,2019,,237.0,yes,329,33500.0,2026-06-27
+WP-0265,Garissa,Garissa East,borehole,2012,127.4,874.0,yes,885,19700.0,2026-07-01
+WP-0266,Turkana,Turkana North,borehole,2004,111.0,406.0,no,1480,12900.0,2026-07-21
+WP-0267,Kitui,Kitui East,borehole,2017,77.1,550.0,yes,573,66900.0,2026-07-24
+WP-0268,Garissa,Garissa East,water kiosk,2010,,391.0,no,385,13200.0,2026-08-20
+WP-0269,Turkana,Turkana Central,spring,2022,,205.0,yes,382,9300.0,2026-06-14
+WP-0270,Makueni,Makueni North,shallow well,2020,10.1,231.0,yes,763,24000.0,2026-09-13
+WP-0271,Kitui,Kitui East,borehole,2010,119.5,241.0,no,1162,77700.0,2026-08-20
+WP-0272,Turkana,Turkana East,shallow well,2002,12.5,673.0,yes,199,10300.0,2026-08-26
+WP-0273,Makueni,Makueni South,shallow well,2006,7.6,2262.0,yes,459,25500.0,2026-06-21
+WP-0274,Kitui,Kitui East,water kiosk,2014,,505.0,yes,278,13600.0,2026-06-23
+WP-0275,Machakos,Machakos South,water kiosk,2017,,230.0,yes,250,4100.0,2026-09-05
+WP-0276,Makueni,Makueni East,borehole,2002,87.9,490.0,yes,794,21700.0,2026-09-12
+WP-0277,Makueni,Makueni East,borehole,2022,23.8,1136.0,yes,360,114400.0,2026-06-16
+WP-0278,Garissa,Garissa North,spring,2002,,958.0,yes,761,10500.0,2026-08-13
+WP-0279,Kitui,Kitui Central,shallow well,2019,11.9,314.0,yes,52,10200.0,2026-09-03
+WP-0280,Makueni,Makueni East,shallow well,2008,8.8,,no,1188,16300.0,2026-08-22
+WP-0281,Kitui,Kitui South,water kiosk,2018,,251.0,yes,237,900.0,2026-08-26
+WP-0282,Garissa,Garissa East,water kiosk,2008,,847.0,yes,335,12500.0,2026-09-04
+WP-0283,Kitui,Kitui East,water kiosk,2010,,127.0,no,1504,13200.0,2026-08-04
+WP-0284,Garissa,Garissa Central,borehole,2008,45.9,184.0,yes,723,48300.0,2026-08-03
+WP-0285,Makueni,Makueni East,shallow well,2023,17.8,224.0,yes,531,14200.0,2026-06-04
+WP-0286,Makueni,Makueni Central,borehole,2011,32.7,260.0,no,1894,143800.0,2026-07-24
+WP-0287,Machakos,Machakos South,borehole,2016,122.9,372.0,yes,507,48200.0,2026-09-27
+WP-0288,Machakos,Machakos Central,borehole,2007,52.7,534.0,no,1010,16000.0,2026-07-27
+WP-0289,Kitui,Kitui Central,borehole,2008,138.5,400.0,yes,123,15500.0,2026-07-20
+WP-0290,Kitui,Kitui North,borehole,2010,73.7,527.0,yes,253,45900.0,2026-07-30
+WP-0291,Turkana,Turkana East,shallow well,2002,5.6,190.0,no,409,2700.0,2026-08-11
+WP-0292,Turkana,Turkana South,borehole,2020,66.7,447.0,no,993,79700.0,2026-09-24
+WP-0293,Turkana,Turkana East,water kiosk,2010,,270.0,yes,174,10000.0,2026-06-18
+WP-0294,Garissa,Garissa East,borehole,2003,24.7,366.0,no,648,5200.0,2026-09-18
+WP-0295,Machakos,Machakos Central,shallow well,2017,14.0,346.0,yes,439,9500.0,2026-09-01
+WP-0296,Turkana,Turkana South,borehole,2023,102.2,193.0,yes,562,31000.0,2026-08-21
+WP-0297,Garissa,Garissa Central,borehole,2008,54.1,802.0,yes,280,103300.0,2026-06-18
+WP-0298,Machakos,Machakos South,borehole,2024,102.1,909.0,yes,91,10200.0,2026-08-20
+WP-0299,Machakos,Machakos Central,shallow well,2014,10.7,778.0,no,1508,7800.0,2026-07-14
+WP-0300,Garissa,Garissa North,spring,2016,,349.0,no,1787,13500.0,2026-07-24
+WP-0301,Machakos,Machakos East,shallow well,2022,5.2,254.0,yes,272,4200.0,2026-06-12
+WP-0302,Kitui,Kitui Central,borehole,2015,7.1,745.0,yes,675,18900.0,2026-09-14
+WP-0303,Machakos,Machakos South,water kiosk,2021,,733.0,yes,761,9600.0,2026-09-26
+WP-0304,Makueni,Makueni Central,spring,2003,,250.0,no,710,6700.0,2026-06-07
+WP-0305,Machakos,Machakos Central,spring,2021,,290.0,yes,896,23900.0,2026-09-03
+WP-0306,Turkana,Turkana East,spring,2005,,194.0,yes,127,20200.0,2026-09-03
+WP-0307,Kitui,Kitui North,shallow well,2018,9.9,454.0,yes,428,19200.0,2026-06-20
+WP-0308,Turkana,Turkana South,shallow well,2008,16.1,537.0,yes,207,33500.0,2026-09-17
+WP-0309,Garissa,Garissa Central,spring,2019,,350.0,yes,801,11400.0,2026-06-06
+WP-0310,Kitui,Kitui North,water kiosk,2012,,364.0,yes,574,28800.0,2026-07-15
+WP-0311,Turkana,Turkana East,shallow well,2019,10.0,287.0,no,1733,16800.0,2026-07-16
+WP-0312,Garissa,Garissa South,borehole,2023,105.4,566.0,yes,254,6900.0,2026-08-16
+WP-0313,Garissa,Garissa East,borehole,2007,72.2,304.0,no,1222,102000.0,2026-06-29
+WP-0314,Kitui,Kitui Central,borehole,2022,127.7,248.0,yes,209,39600.0,2026-09-05
+WP-0315,Kitui,Kitui North,shallow well,2014,7.7,567.0,yes,61,29400.0,2026-06-17
+WP-0316,Makueni,Makueni Central,shallow well,2018,8.1,576.0,yes,453,41700.0,2026-09-17
+WP-0317,Kitui,Kitui North,shallow well,2014,11.2,237.0,no,251,6700.0,2026-07-01
+WP-0318,Turkana,Turkana North,borehole,2019,137.2,667.0,no,1978,29200.0,2026-06-16
+WP-0319,Machakos,Machakos Central,water kiosk,2008,,711.0,yes,860,6700.0,2026-08-07
+WP-0320,Makueni,Makueni East,spring,2012,,410.0,yes,669,14800.0,2026-09-26
+WP-0321,Garissa,Garissa North,shallow well,2004,9.8,371.0,no,571,5300.0,2026-07-07
+WP-0322,Makueni,Makueni Central,shallow well,2003,11.2,367.0,yes,445,6000.0,2026-08-07
+WP-0323,Machakos,Machakos East,shallow well,2022,16.4,326.0,no,493,48100.0,2026-07-21
+WP-0324,Machakos,Machakos South,borehole,2023,137.5,127.0,yes,630,52100.0,2026-07-26
+WP-0325,Makueni,Makueni Central,spring,2007,,233.0,yes,872,2700.0,2026-08-27
+WP-0326,Kitui,Kitui East,borehole,2005,79.0,543.0,yes,209,55700.0,2026-06-15
+WP-0327,Machakos,Machakos East,shallow well,2015,12.3,654.0,yes,725,67300.0,2026-08-29
+WP-0328,Kitui,Kitui North,borehole,2008,33.3,615.0,yes,857,124900.0,2026-08-21
+WP-0329,Makueni,Makueni North,shallow well,2015,15.7,300.0,yes,313,14200.0,2026-06-11
+WP-0330,Kitui,Kitui East,shallow well,2017,15.2,172.0,no,664,6500.0,2026-07-18
+WP-0331,Machakos,Machakos East,spring,2018,,821.0,yes,41,28600.0,2026-08-30
+WP-0332,Makueni,Makueni Central,shallow well,2020,14.9,598.0,yes,760,5800.0,2026-08-14
+WP-0333,Makueni,Makueni South,borehole,2018,107.3,635.0,yes,295,27000.0,2026-06-25
+WP-0334,Garissa,Garissa Central,borehole,2006,39.3,321.0,no,548,18000.0,2026-09-18
+WP-0335,Garissa,Garissa South,borehole,2006,47.2,483.0,yes,372,48600.0,2026-06-27
+WP-0336,Makueni,Makueni Central,shallow well,2003,8.3,393.0,yes,270,6900.0,2026-08-19
+WP-0337,Turkana,Turkana South,shallow well,2017,6.0,215.0,no,567,12700.0,2026-06-29
+WP-0338,Kitui,Kitui Central,shallow well,2003,5.4,1122.0,no,860,20400.0,2026-07-23
+WP-0339,Kitui,Kitui North,spring,2015,,710.0,yes,52,11900.0,2026-09-10
+WP-0340,Garissa,Garissa South,spring,2019,,507.0,no,490,12300.0,2026-09-01
+WP-0341,Kitui,Kitui Central,borehole,2009,87.1,298.0,yes,511,26900.0,2026-09-14
+WP-0342,Kitui,Kitui South,borehole,2014,58.9,364.0,yes,885,8200.0,2026-08-22
+WP-0343,Turkana,Turkana Central,shallow well,2020,11.8,744.0,yes,143,2400.0,2026-08-20
+WP-0344,Garissa,Garissa Central,borehole,2009,141.6,516.0,yes,572,66500.0,2026-08-18
+WP-0345,Garissa,Garissa North,shallow well,2017,14.4,241.0,no,1830,12300.0,2026-07-04
+WP-0346,Machakos,Machakos North,spring,2017,,608.0,yes,733,4800.0,2026-09-11
+WP-0347,Kitui,Kitui South,borehole,2022,112.8,496.0,yes,12,45800.0,2026-07-10
+WP-0348,Garissa,Garissa East,water kiosk,2018,,580.0,yes,257,8500.0,2026-06-02
+WP-0349,Turkana,Turkana Central,borehole,2013,37.5,628.0,yes,126,60700.0,2026-07-27
+WP-0350,Turkana,Turkana South,water kiosk,2010,,170.0,yes,366,22700.0,2026-08-20
+WP-0351,Machakos,Machakos East,borehole,2011,74.4,741.0,yes,428,19600.0,2026-07-11
+WP-0352,Turkana,Turkana North,water kiosk,2004,,582.0,no,615,30500.0,2026-09-09
+WP-0353,Turkana,Turkana Central,spring,2004,,292.0,yes,380,36300.0,2026-09-04
+WP-0354,Makueni,Makueni North,water kiosk,2003,,441.0,no,1776,15000.0,2026-06-27
+WP-0355,Garissa,Garissa North,borehole,2013,106.1,399.0,yes,742,41300.0,2026-09-13
+WP-0356,Machakos,Machakos South,spring,2018,,1102.0,yes,477,26900.0,2026-09-12
+WP-0357,Machakos,Machakos South,shallow well,2005,9.0,346.0,no,581,2400.0,2026-08-13
+WP-0358,Garissa,Garissa Central,water kiosk,2012,,249.0,no,1777,4200.0,2026-06-16
+WP-0359,Makueni,Makueni North,water kiosk,2015,,122.0,no,687,8000.0,2026-06-15
+WP-0360,Garissa,Garissa Central,water kiosk,2024,,156.0,yes,800,24900.0,2026-07-27
+WP-0361,Garissa,Garissa South,water kiosk,2021,,379.0,yes,697,19400.0,2026-06-10
+WP-0362,Machakos,Machakos Central,water kiosk,2021,,242.0,yes,459,11200.0,2026-06-27
+WP-0363,Makueni,Makueni Central,borehole,2024,136.5,704.0,yes,436,80700.0,2026-07-02
+WP-0364,Garissa,Garissa South,water kiosk,2004,,590.0,no,256,24500.0,2026-06-30
+WP-0365,Kitui,Kitui South,water kiosk,2017,,306.0,yes,240,12200.0,2026-06-20
+WP-0366,Kitui,Kitui Central,borehole,2012,74.4,359.0,yes,799,13000.0,2026-08-14
+WP-0367,Garissa,Garissa South,borehole,2024,102.6,276.0,yes,44,28600.0,2026-07-22
+WP-0368,Makueni,Makueni East,borehole,2022,66.3,390.0,yes,418,27200.0,2026-08-24
+WP-0369,Machakos,Machakos Central,shallow well,2014,13.4,321.0,no,1445,23200.0,2026-07-08
+WP-0370,Kitui,Kitui South,water kiosk,2002,,1022.0,yes,703,4700.0,2026-09-14
+WP-0371,Turkana,Turkana East,borehole,2023,69.8,175.0,yes,147,19100.0,2026-09-05
+WP-0372,Garissa,Garissa North,borehole,2019,153.6,426.0,no,707,15700.0,2026-06-01
+WP-0373,Machakos,Machakos Central,borehole,2008,61.2,471.0,yes,103,22600.0,2026-09-03
+WP-0374,Turkana,Turkana South,shallow well,2016,20.2,447.0,no,1823,3600.0,2026-09-03
+WP-0375,Machakos,Machakos East,shallow well,2016,9.1,611.0,yes,589,7200.0,2026-08-30
+WP-0376,Kitui,Kitui Central,borehole,2019,136.8,335.0,yes,169,41900.0,2026-09-14
+WP-0377,Makueni,Makueni East,shallow well,2021,11.5,291.0,no,813,15900.0,2026-06-26
+WP-0378,Makueni,Makueni East,spring,2014,,500.0,yes,540,10500.0,2026-07-15
+WP-0379,Kitui,Kitui North,borehole,2007,142.1,1255.0,yes,474,17900.0,2026-07-01
+WP-0380,Makueni,Makueni North,water kiosk,2014,,957.0,yes,500,17500.0,2026-07-06
+WP-0381,Turkana,Turkana East,spring,2003,,302.0,yes,643,12700.0,2026-06-14
+WP-0382,Kitui,Kitui Central,shallow well,2018,11.7,514.0,no,828,8900.0,2026-06-25
+WP-0383,Turkana,Turkana North,shallow well,2005,13.8,153.0,no,710,26800.0,2026-09-22
+WP-0384,Kitui,Kitui North,shallow well,2022,15.7,596.0,yes,132,10800.0,2026-09-20
+WP-0385,Turkana,Turkana East,water kiosk,2025,,753.0,yes,461,22000.0,2026-06-22
+WP-0386,Garissa,Garissa South,shallow well,2020,17.6,123.0,yes,83,26800.0,2026-06-22
+WP-0387,Kitui,Kitui North,borehole,2013,107.4,489.0,yes,150,30600.0,2026-09-15
+WP-0388,Machakos,Machakos Central,water kiosk,2012,,166.0,yes,253,18500.0,2026-08-27
+WP-0389,Makueni,Makueni South,shallow well,2017,13.6,265.0,yes,861,41600.0,2026-09-13
+WP-0390,Turkana,Turkana East,spring,2004,,1151.0,yes,721,14700.0,2026-07-07
+WP-0391,Makueni,Makueni North,spring,2015,,264.0,yes,173,8500.0,2026-07-27
+WP-0392,Kitui,Kitui North,shallow well,2007,13.9,693.0,yes,254,5800.0,2026-07-16
+WP-0393,Kitui,Kitui South,borehole,2016,27.9,401.0,yes,287,17100.0,2026-09-16
+WP-0394,Makueni,Makueni North,borehole,2020,89.2,1018.0,no,1018,67500.0,2026-09-13
+WP-0395,Garissa,Garissa South,spring,2009,,396.0,yes,860,28100.0,2026-06-07
+WP-0396,Turkana,Turkana East,shallow well,2021,6.2,245.0,yes,41,29200.0,2026-07-12
+WP-0397,Kitui,Kitui North,shallow well,2011,6.0,994.0,no,1301,10900.0,2026-06-15
+WP-0398,Machakos,Machakos East,borehole,2018,102.5,809.0,yes,197,7400.0,2026-07-18
+WP-0399,Kitui,Kitui East,water kiosk,2023,,265.0,yes,331,31600.0,2026-07-05
+WP-0400,Turkana,Turkana South,borehole,2019,94.1,360.0,no,873,18600.0,2026-06-03
+WP-0401,Makueni,Makueni South,spring,2024,,449.0,yes,247,5700.0,2026-09-19
+WP-0402,Turkana,Turkana Central,shallow well,2019,16.6,764.0,yes,487,14000.0,2026-09-27
+WP-0403,Kitui,Kitui North,shallow well,2021,8.2,132.0,yes,214,13000.0,2026-08-29
+WP-0404,Garissa,Garissa South,water kiosk,2020,,394.0,yes,238,15900.0,2026-06-13
+WP-0405,Garissa,Garissa South,water kiosk,2007,,438.0,no,1584,23000.0,2026-06-07
+WP-0406,Kitui,Kitui South,borehole,2005,72.7,431.0,no,852,39500.0,2026-06-11
+WP-0407,Machakos,Machakos North,water kiosk,2023,,420.0,yes,139,28800.0,2026-09-04
+WP-0408,Turkana,Turkana East,borehole,2007,86.2,322.0,yes,733,19300.0,2026-09-14
+WP-0409,Kitui,Kitui East,shallow well,2013,5.3,215.0,no,861,5900.0,2026-08-21
+WP-0410,Turkana,Turkana East,borehole,2006,98.4,1542.0,yes,250,19200.0,2026-09-12
+WP-0411,Kitui,Kitui East,borehole,2019,132.2,667.0,yes,682,135100.0,2026-09-21
+WP-0412,Turkana,Turkana North,spring,2018,,599.0,yes,488,5500.0,2026-08-15
+WP-0413,Garissa,Garissa East,spring,2021,,481.0,yes,498,5300.0,2026-06-09
+WP-0414,Garissa,Garissa North,borehole,2021,108.1,378.0,yes,413,58500.0,2026-09-16
+WP-0415,Makueni,Makueni East,shallow well,2019,14.3,284.0,yes,307,51700.0,2026-09-10
+WP-0416,Kitui,Kitui South,spring,2025,,387.0,no,1802,13500.0,2026-09-07
+WP-0417,Turkana,Turkana East,borehole,2021,61.2,329.0,no,1340,22200.0,2026-07-09
+WP-0418,Machakos,Machakos East,borehole,2019,42.4,391.0,no,1203,54900.0,2026-07-01
+WP-0419,Makueni,Makueni North,shallow well,2011,14.7,316.0,no,1891,3400.0,2026-07-16
+WP-0420,Makueni,Makueni Central,borehole,2002,95.6,260.0,no,1097,54100.0,2026-07-04
+WP-0421,Machakos,Machakos South,water kiosk,2009,,193.0,yes,256,12400.0,2026-06-16
+WP-0422,Makueni,Makueni South,spring,2015,,646.0,no,1541,26700.0,2026-06-27
+WP-0423,Machakos,Machakos East,water kiosk,2020,,1085.0,yes,433,700.0,2026-09-22
+WP-0424,Turkana,Turkana South,shallow well,2009,9.5,586.0,yes,443,14100.0,2026-08-19
+WP-0425,Makueni,Makueni North,shallow well,2018,8.7,424.0,no,919,3200.0,2026-07-08
+WP-0426,Machakos,Machakos East,spring,2016,,454.0,yes,120,21100.0,2026-09-04
+WP-0427,Kitui,Kitui East,shallow well,2007,19.3,447.0,no,1186,20600.0,2026-07-24
+WP-0428,Kitui,Kitui North,borehole,2014,74.8,428.0,yes,731,56900.0,2026-06-14
+WP-0429,Kitui,Kitui Central,water kiosk,2003,,401.0,yes,781,7400.0,2026-08-30
+WP-0430,Garissa,Garissa Central,spring,2013,,592.0,yes,721,36200.0,2026-07-13
+WP-0431,Machakos,Machakos North,water kiosk,2012,,656.0,no,1129,39300.0,2026-08-10
+WP-0432,Turkana,Turkana Central,shallow well,2009,8.6,,no,1894,5900.0,2026-07-09
+WP-0433,Turkana,Turkana South,borehole,2002,95.7,200.0,no,1075,10500.0,2026-09-05
+WP-0434,Kitui,Kitui South,water kiosk,2018,,241.0,yes,878,5000.0,2026-08-31
+WP-0435,Machakos,Machakos Central,shallow well,2002,8.7,498.0,no,1907,14100.0,2026-09-15
+WP-0436,Turkana,Turkana Central,spring,2017,,287.0,no,1581,9400.0,2026-07-08
+WP-0437,Makueni,Makueni East,borehole,2012,113.6,193.0,yes,807,4500.0,2026-07-20
+WP-0438,Machakos,Machakos East,water kiosk,2024,,379.0,yes,600,18200.0,2026-09-12
+WP-0439,Garissa,Garissa South,borehole,2012,90.9,221.0,yes,548,20000.0,2026-09-25
+WP-0440,Kitui,Kitui South,borehole,2014,60.6,349.0,no,1232,61100.0,2026-07-01
+WP-0441,Kitui,Kitui East,borehole,2008,67.0,173.0,yes,441,,2026-09-24
+WP-0442,Machakos,Machakos South,borehole,2024,70.8,430.0,no,1819,13500.0,2026-07-15
+WP-0443,Kitui,Kitui Central,spring,2007,,602.0,yes,870,2700.0,2026-07-14
+WP-0444,Makueni,Makueni North,borehole,2018,55.7,391.0,yes,344,65400.0,2026-08-28
+WP-0445,Garissa,Garissa South,borehole,2016,67.4,461.0,yes,234,41500.0,2026-09-05
+WP-0446,Makueni,Makueni Central,water kiosk,2021,,990.0,yes,24,,2026-07-03
+WP-0447,Kitui,Kitui North,borehole,2022,86.5,175.0,no,380,27900.0,2026-08-29
+WP-0448,Machakos,Machakos South,borehole,2002,115.6,108.0,yes,551,,2026-08-18
+WP-0449,Turkana,Turkana East,borehole,2009,86.5,459.0,no,865,41900.0,2026-06-13
+WP-0450,Kitui,Kitui East,spring,2008,,109.0,yes,330,13300.0,2026-06-21
+WP-0451,Garissa,Garissa East,shallow well,2015,13.2,436.0,no,1586,7800.0,2026-09-05
+WP-0452,Kitui,Kitui North,borehole,2024,78.5,378.0,yes,695,28400.0,2026-07-01
+WP-0453,Turkana,Turkana Central,shallow well,2006,15.9,383.0,no,1740,24900.0,2026-07-13
+WP-0454,Machakos,Machakos North,borehole,2023,53.7,1178.0,yes,612,25000.0,2026-09-15
+WP-0455,Machakos,Machakos South,borehole,2020,42.4,483.0,yes,661,45000.0,2026-09-16
+WP-0456,Turkana,Turkana South,shallow well,2005,13.5,1056.0,yes,467,12400.0,2026-08-05
+WP-0457,Turkana,Turkana Central,spring,2018,,536.0,no,1167,40900.0,2026-06-01
+WP-0458,Makueni,Makueni Central,borehole,2025,99.7,626.0,yes,726,22200.0,2026-09-25
+WP-0459,Kitui,Kitui East,water kiosk,2025,,707.0,yes,428,14400.0,2026-09-13
+WP-0460,Makueni,Makueni North,borehole,2010,87.6,512.0,yes,425,10400.0,2026-06-22
+WP-0461,Turkana,Turkana South,borehole,2006,114.1,515.0,no,1526,11600.0,2026-07-19
+WP-0462,Machakos,Machakos Central,spring,2003,,346.0,yes,739,10700.0,2026-08-13
+WP-0463,Kitui,Kitui North,borehole,2021,56.1,189.0,no,1220,67300.0,2026-07-09
+WP-0464,Makueni,Makueni North,borehole,2022,76.5,333.0,yes,18,14900.0,2026-06-14
+WP-0465,Garissa,Garissa Central,water kiosk,2002,,270.0,yes,615,400.0,2026-06-11
+WP-0466,Machakos,Machakos East,borehole,2019,72.3,584.0,yes,218,48000.0,2026-09-01
+WP-0467,Garissa,Garissa North,shallow well,2011,13.3,533.0,yes,258,13400.0,2026-07-20
+WP-0468,Garissa,Garissa South,water kiosk,2014,,271.0,yes,540,2800.0,2026-07-19
+WP-0469,Turkana,Turkana North,borehole,2011,104.4,237.0,yes,297,13900.0,2026-08-24
+WP-0470,Kitui,Kitui Central,spring,2010,,383.0,yes,486,6800.0,2026-06-01
+WP-0471,Kitui,Kitui South,borehole,2014,68.8,471.0,no,1748,49500.0,2026-07-22
+WP-0472,Machakos,Machakos East,shallow well,2016,11.3,307.0,yes,315,24300.0,2026-08-01
+WP-0473,Kitui,Kitui Central,spring,2014,,322.0,yes,648,8300.0,2026-08-01
+WP-0474,Makueni,Makueni East,shallow well,2014,10.1,207.0,no,1893,17100.0,2026-06-30
+WP-0475,Machakos,Machakos East,water kiosk,2011,,701.0,no,1522,21100.0,2026-08-10
+WP-0476,Kitui,Kitui Central,borehole,2008,95.8,524.0,yes,20,3700.0,2026-08-17
+WP-0477,Machakos,Machakos East,spring,2015,,603.0,no,1640,6800.0,2026-07-05
+WP-0478,Machakos,Machakos Central,shallow well,2021,2.9,364.0,yes,850,15500.0,2026-07-16
+WP-0479,Machakos,Machakos East,borehole,2016,99.2,493.0,no,1632,52000.0,2026-06-02
+WP-0480,Makueni,Makueni North,shallow well,2004,15.4,752.0,no,1147,16800.0,2026-06-27
+WP-0481,Turkana,Turkana East,spring,2022,,537.0,yes,469,22800.0,2026-06-14
+WP-0482,Garissa,Garissa North,borehole,2007,115.5,223.0,yes,76,5900.0,2026-09-10
+WP-0483,Machakos,Machakos Central,borehole,2022,3.3,1120.0,yes,319,53000.0,2026-07-09
+WP-0484,Kitui,Kitui East,spring,2011,,866.0,yes,553,35000.0,2026-08-07
+WP-0485,Makueni,Makueni North,spring,2014,,354.0,yes,452,10400.0,2026-06-17
+WP-0486,Kitui,Kitui South,shallow well,2011,7.8,1151.0,no,743,17500.0,2026-07-09
+WP-0487,Machakos,Machakos North,shallow well,2017,7.1,878.0,yes,497,18400.0,2026-08-21
+WP-0488,Machakos,Machakos Central,borehole,2019,77.5,411.0,yes,413,40100.0,2026-07-31
+WP-0489,Makueni,Makueni South,borehole,2007,84.9,1967.0,no,839,12200.0,2026-08-10
+WP-0490,Turkana,Turkana South,shallow well,2007,13.0,681.0,no,1885,18300.0,2026-07-06
+WP-0491,Garissa,Garissa North,borehole,2007,102.9,236.0,yes,726,47200.0,2026-07-21
+WP-0492,Turkana,Turkana Central,borehole,2012,128.4,415.0,no,205,104600.0,2026-07-27
+WP-0493,Kitui,Kitui East,water kiosk,2017,,352.0,no,1432,17500.0,2026-08-01
+WP-0494,Makueni,Makueni East,shallow well,2014,12.5,414.0,yes,420,10300.0,2026-09-11
+WP-0495,Machakos,Machakos East,shallow well,2023,11.0,335.0,yes,237,22700.0,2026-08-23
+WP-0496,Garissa,Garissa East,shallow well,2023,13.0,462.0,yes,730,16700.0,2026-09-13
+WP-0497,Makueni,Makueni North,shallow well,2013,4.5,378.0,no,1882,14300.0,2026-08-07
+WP-0498,Garissa,Garissa East,shallow well,2007,4.1,479.0,yes,267,17600.0,2026-07-12
+WP-0499,Makueni,Makueni North,water kiosk,2010,,471.0,no,1178,48700.0,2026-06-06
+WP-0500,Kitui,Kitui East,shallow well,2023,11.5,265.0,yes,188,15200.0,2026-06-30
+WP-0501,Kitui,Kitui East,shallow well,2010,12.0,128.0,yes,14,23400.0,2026-09-05
+WP-0502,Turkana,Turkana South,shallow well,2019,13.9,617.0,no,833,12600.0,2026-07-14
+WP-0503,Kitui,Kitui Central,shallow well,2009,15.3,396.0,yes,180,24400.0,2026-09-19
+WP-0504,Kitui,Kitui South,borehole,2025,90.6,935.0,yes,275,39300.0,2026-07-02
+WP-0505,Kitui,Kitui North,borehole,2014,126.9,217.0,no,1051,101100.0,2026-07-28
+WP-0506,Turkana,Turkana East,borehole,2019,61.4,450.0,yes,388,32000.0,2026-08-26
+WP-0507,Machakos,Machakos South,borehole,2003,71.1,275.0,yes,394,58400.0,2026-07-27
+WP-0508,Garissa,Garissa South,shallow well,2017,11.7,774.0,no,1087,6400.0,2026-09-21
+WP-0509,Makueni,Makueni East,shallow well,2017,3.9,454.0,no,1738,7400.0,2026-07-13
+WP-0510,Turkana,Turkana East,shallow well,2020,9.2,824.0,no,1094,11800.0,2026-08-11
+WP-0511,Makueni,Makueni North,borehole,2008,85.3,596.0,yes,674,4500.0,2026-07-18
+WP-0512,Garissa,Garissa North,borehole,2008,96.8,288.0,no,1098,33100.0,2026-09-02
+WP-0513,Machakos,Machakos North,spring,2009,,180.0,no,1827,18700.0,2026-07-26
+WP-0514,Machakos,Machakos North,borehole,2018,100.3,525.0,yes,851,54100.0,2026-08-08
+WP-0515,Garissa,Garissa East,shallow well,2016,12.5,135.0,yes,807,2400.0,2026-06-13
+WP-0516,Garissa,Garissa North,spring,2009,,251.0,yes,564,35900.0,2026-07-02
+WP-0517,Machakos,Machakos North,shallow well,2022,13.1,315.0,yes,755,18800.0,2026-07-13
+WP-0518,Makueni,Makueni North,shallow well,2017,14.2,613.0,yes,136,27900.0,2026-09-06
+WP-0519,Machakos,Machakos South,spring,2017,,194.0,yes,217,13600.0,2026-07-28
+WP-0520,Kitui,Kitui East,shallow well,2024,11.5,231.0,yes,445,17700.0,2026-06-10
+WP-0521,Makueni,Makueni East,water kiosk,2015,,200.0,yes,592,30500.0,2026-06-20
+WP-0522,Kitui,Kitui Central,shallow well,2009,12.2,238.0,no,209,25500.0,2026-08-14
+WP-0523,Garissa,Garissa South,shallow well,2013,10.2,475.0,no,974,4000.0,2026-09-22
+WP-0524,Turkana,Turkana North,shallow well,2006,10.4,143.0,no,1338,9300.0,2026-08-13
+WP-0525,Turkana,Turkana Central,shallow well,2003,13.9,251.0,no,644,9400.0,2026-07-06
+WP-0526,Makueni,Makueni Central,borehole,2007,79.4,179.0,yes,210,,2026-09-20
+WP-0527,Machakos,Machakos East,shallow well,2012,9.3,189.0,yes,589,7300.0,2026-06-29
+WP-0528,Kitui,Kitui South,borehole,2016,59.1,1038.0,no,1166,76500.0,2026-06-27
+WP-0529,Machakos,Machakos East,borehole,2014,152.4,271.0,no,429,82700.0,2026-06-25
+WP-0530,Kitui,Kitui East,borehole,2005,88.7,583.0,yes,551,28700.0,2026-09-21
+WP-0531,Machakos,Machakos Central,borehole,2013,131.1,369.0,no,354,65000.0,2026-07-31
+WP-0532,Turkana,Turkana South,borehole,2014,101.3,271.0,yes,584,38900.0,2026-06-20
+WP-0533,Garissa,Garissa East,borehole,2009,81.1,327.0,no,1694,25800.0,2026-07-24
+WP-0534,Garissa,Garissa East,water kiosk,2009,,1207.0,yes,350,18200.0,2026-09-11
+WP-0535,Makueni,Makueni North,borehole,2015,134.1,474.0,no,1369,62900.0,2026-06-11
+WP-0536,Kitui,Kitui Central,spring,2004,,307.0,no,1532,3900.0,2026-09-06
+WP-0537,Machakos,Machakos South,spring,2024,,167.0,yes,120,5300.0,2026-08-13
+WP-0538,Turkana,Turkana South,water kiosk,2010,,521.0,yes,467,22300.0,2026-09-13
+WP-0539,Kitui,Kitui East,shallow well,2006,10.9,397.0,no,771,12200.0,2026-09-10
+WP-0540,Makueni,Makueni East,borehole,2018,98.5,577.0,no,1426,63900.0,2026-07-02
+WP-0541,Machakos,Machakos North,water kiosk,2022,,625.0,yes,683,3000.0,2026-09-18
+WP-0542,Makueni,Makueni South,shallow well,2018,16.5,335.0,yes,809,19200.0,2026-06-13
+WP-0543,Makueni,Makueni South,borehole,2010,116.5,1480.0,no,633,69300.0,2026-06-06
+WP-0544,Garissa,Garissa South,spring,2024,,347.0,yes,785,15800.0,2026-09-18
+WP-0545,Turkana,Turkana Central,shallow well,2018,14.3,160.0,no,1973,7500.0,2026-06-07
+WP-0546,Makueni,Makueni North,borehole,2018,98.7,463.0,no,1019,75500.0,2026-08-29
+WP-0547,Turkana,Turkana Central,shallow well,2024,14.0,776.0,yes,369,16400.0,2026-09-27
+WP-0548,Kitui,Kitui East,shallow well,2018,14.6,508.0,yes,112,7900.0,2026-06-03
+WP-0549,Garissa,Garissa East,shallow well,2009,13.8,434.0,no,1564,28100.0,2026-08-11
+WP-0550,Machakos,Machakos East,shallow well,2014,12.9,233.0,no,1366,63200.0,2026-09-11
+WP-0551,Kitui,Kitui Central,shallow well,2004,11.0,786.0,no,1329,29700.0,2026-07-19
+WP-0552,Machakos,Machakos East,borehole,2019,100.0,941.0,yes,33,51500.0,2026-08-28
+WP-0553,Makueni,Makueni South,shallow well,2015,13.8,289.0,yes,212,28800.0,2026-09-18
+WP-0554,Turkana,Turkana North,borehole,2020,110.1,491.0,yes,385,74200.0,2026-06-25
+WP-0555,Turkana,Turkana South,borehole,2020,83.5,297.0,yes,190,41100.0,2026-07-29
+WP-0556,Kitui,Kitui Central,spring,2011,,169.0,yes,224,,2026-08-04
+WP-0557,Garissa,Garissa North,shallow well,2010,7.0,345.0,no,1600,5200.0,2026-07-13
+WP-0558,Garissa,Garissa South,shallow well,2018,10.3,742.0,yes,821,31700.0,2026-09-21
+WP-0559,Makueni,Makueni East,water kiosk,2023,,219.0,yes,853,41900.0,2026-09-14
+WP-0560,Machakos,Machakos South,spring,2003,,386.0,no,408,600.0,2026-08-06
+WP-0561,Machakos,Machakos Central,water kiosk,2018,,101.0,yes,53,17100.0,2026-07-19
+WP-0562,Makueni,Makueni Central,shallow well,2005,11.0,299.0,yes,55,10800.0,2026-09-13
+WP-0563,Turkana,Turkana North,water kiosk,2017,,280.0,no,1870,15200.0,2026-07-10
+WP-0564,Makueni,Makueni Central,borehole,2015,82.2,223.0,yes,11,71200.0,2026-06-05
+WP-0565,Turkana,Turkana East,spring,2013,,418.0,no,530,39500.0,2026-07-29
+WP-0566,Machakos,Machakos South,borehole,2014,115.7,659.0,no,533,77100.0,2026-09-21
+WP-0567,Turkana,Turkana South,shallow well,2023,11.0,693.0,no,1471,17100.0,2026-08-12
+WP-0568,Makueni,Makueni Central,borehole,2023,64.6,215.0,yes,116,43200.0,2026-06-02
+WP-0569,Machakos,Machakos Central,borehole,2013,68.9,981.0,no,702,61400.0,2026-07-21
+WP-0570,Turkana,Turkana North,borehole,2003,95.3,172.0,yes,113,67700.0,2026-08-06
+WP-0571,Garissa,Garissa South,spring,2011,,120.0,yes,616,35700.0,2026-09-04
+WP-0572,Makueni,Makueni South,borehole,2009,101.6,353.0,yes,592,28300.0,2026-07-20
+WP-0573,Machakos,Machakos Central,borehole,2005,65.2,,no,737,51400.0,2026-07-07
+WP-0574,Garissa,Garissa North,shallow well,2003,7.8,738.0,no,1880,9900.0,2026-09-20
+WP-0575,Turkana,Turkana Central,borehole,2018,94.6,462.0,yes,228,,2026-07-23
+WP-0576,Turkana,Turkana East,spring,2002,,376.0,no,849,19800.0,2026-09-18
+WP-0577,Kitui,Kitui Central,shallow well,2006,6.4,223.0,yes,440,10500.0,2026-08-26
+WP-0578,Turkana,Turkana South,spring,2002,,249.0,no,504,11400.0,2026-08-05
+WP-0579,Machakos,Machakos Central,spring,2012,,259.0,yes,182,17800.0,2026-08-24
+WP-0580,Kitui,Kitui Central,borehole,2016,58.6,147.0,yes,512,72100.0,2026-09-08
+WP-0581,Kitui,Kitui South,borehole,2019,104.6,224.0,yes,73,43300.0,2026-06-02
+WP-0582,Kitui,Kitui East,borehole,2018,123.9,632.0,yes,334,25800.0,2026-06-27
+WP-0583,Turkana,Turkana Central,shallow well,2006,10.9,721.0,yes,86,22700.0,2026-06-09
+WP-0584,Kitui,Kitui Central,borehole,2010,100.6,1942.0,no,1686,14400.0,2026-09-11
+WP-0585,Makueni,Makueni South,borehole,2006,115.2,824.0,no,316,11500.0,2026-06-22
+WP-0586,Turkana,Turkana South,water kiosk,2010,,238.0,no,687,30900.0,2026-06-26
+WP-0587,Makueni,Makueni East,shallow well,2005,10.7,767.0,no,1229,,2026-06-23
+WP-0588,Makueni,Makueni South,spring,2003,,75.0,no,1656,7000.0,2026-07-03
+WP-0589,Makueni,Makueni Central,borehole,2012,135.2,311.0,no,1820,16500.0,2026-06-17
+WP-0590,Kitui,Kitui North,shallow well,2006,9.9,734.0,yes,410,36000.0,2026-09-14
+WP-0591,Makueni,Makueni Central,borehole,2025,43.9,424.0,yes,402,38900.0,2026-08-14
+WP-0592,Turkana,Turkana East,shallow well,2003,12.2,265.0,yes,663,21600.0,2026-08-25
+WP-0593,Turkana,Turkana East,shallow well,2014,13.9,618.0,yes,190,4500.0,2026-06-03
+WP-0594,Turkana,Turkana North,borehole,2020,137.6,304.0,yes,289,45200.0,2026-07-18
+WP-0595,Kitui,Kitui East,borehole,2009,78.0,339.0,yes,340,42300.0,2026-06-16
+WP-0596,Makueni,Makueni North,spring,2018,,317.0,no,1445,11200.0,2026-06-10
+WP-0597,Kitui,Kitui Central,shallow well,2021,15.0,401.0,yes,106,7300.0,2026-08-02
+WP-0598,Machakos,Machakos North,water kiosk,2015,,289.0,no,1439,12100.0,2026-09-19
+WP-0599,Machakos,Machakos East,borehole,2023,90.1,280.0,yes,343,52400.0,2026-07-27
+WP-0600,Garissa,Garissa East,borehole,2003,68.1,192.0,no,1336,32600.0,2026-06-17
+WP-0601,Garissa,Garissa Central,water kiosk,2021,,101.0,yes,833,15200.0,2026-07-12
+WP-0602,Garissa,Garissa South,water kiosk,2003,,112.0,yes,345,6900.0,2026-07-23
+WP-0603,Garissa,Garissa South,shallow well,2007,16.9,476.0,no,744,28200.0,2026-06-07
+WP-0604,Machakos,Machakos East,borehole,2025,75.5,133.0,yes,710,10300.0,2026-06-23
+WP-0605,Kitui,Kitui North,spring,2008,,657.0,yes,167,13000.0,2026-08-13
+WP-0606,Turkana,Turkana South,shallow well,2008,4.9,154.0,yes,441,9500.0,2026-06-22
+WP-0607,Machakos,Machakos North,water kiosk,2011,,,yes,92,12400.0,2026-08-26
+WP-0608,Garissa,Garissa North,borehole,2010,80.4,273.0,yes,711,126200.0,2026-07-29
+WP-0609,Machakos,Machakos East,borehole,2021,96.1,359.0,yes,552,9600.0,2026-06-07
+WP-0610,Makueni,Makueni North,shallow well,2015,11.9,928.0,no,1906,19500.0,2026-07-16
+WP-0611,Turkana,Turkana South,spring,2003,,681.0,no,297,9600.0,2026-09-08
+WP-0612,Machakos,Machakos East,borehole,2023,33.0,662.0,yes,415,79900.0,2026-08-10
+WP-0613,Garissa,Garissa Central,shallow well,2016,9.0,541.0,no,591,11300.0,2026-06-12
+WP-0614,Turkana,Turkana North,borehole,2019,119.1,1524.0,yes,715,36700.0,2026-07-15
+WP-0615,Machakos,Machakos East,borehole,2015,126.5,1124.0,no,311,128000.0,2026-08-06
+WP-0616,Garissa,Garissa East,water kiosk,2023,,200.0,yes,60,24800.0,2026-07-14
+WP-0617,Makueni,Makueni Central,spring,2007,,1149.0,no,1252,25700.0,2026-09-05
+WP-0618,Garissa,Garissa South,shallow well,2007,8.4,359.0,yes,830,4900.0,2026-07-28
+WP-0619,Kitui,Kitui North,shallow well,2018,14.9,202.0,yes,170,19800.0,2026-06-22
+WP-0620,Kitui,Kitui East,spring,2008,,391.0,yes,503,,2026-06-29
+WP-0621,Kitui,Kitui Central,shallow well,2013,17.7,771.0,no,1491,5700.0,2026-06-13
+WP-0622,Machakos,Machakos South,borehole,2019,115.2,282.0,yes,384,20500.0,2026-07-09
+WP-0623,Makueni,Makueni South,spring,2021,,265.0,yes,178,12800.0,2026-08-31
+WP-0624,Makueni,Makueni Central,borehole,2019,40.3,479.0,no,1743,58900.0,2026-08-04
+WP-0625,Garissa,Garissa South,spring,2009,,,yes,187,11300.0,2026-07-15
+WP-0626,Kitui,Kitui North,borehole,2011,102.2,687.0,yes,26,57500.0,2026-08-15
+WP-0627,Garissa,Garissa North,spring,2018,,635.0,yes,37,20000.0,2026-09-18
+WP-0628,Makueni,Makueni East,borehole,2010,56.9,156.0,yes,716,77800.0,2026-06-16
+WP-0629,Garissa,Garissa South,borehole,2023,95.3,358.0,yes,371,13600.0,2026-06-24
+WP-0630,Machakos,Machakos South,borehole,2006,106.6,,yes,88,41300.0,2026-07-27
+WP-0631,Turkana,Turkana East,borehole,2015,72.2,528.0,yes,675,69700.0,2026-09-08
+WP-0632,Kitui,Kitui East,shallow well,2016,11.3,659.0,no,1356,10100.0,2026-08-13
+WP-0633,Kitui,Kitui East,shallow well,2009,9.8,697.0,no,578,10100.0,2026-06-04
+WP-0634,Garissa,Garissa North,borehole,2007,37.7,995.0,yes,292,59300.0,2026-07-09
+WP-0635,Kitui,Kitui Central,borehole,2002,127.7,235.0,no,1651,22300.0,2026-09-14
+WP-0636,Garissa,Garissa North,borehole,2019,136.5,385.0,yes,659,37000.0,2026-06-08
+WP-0637,Machakos,Machakos South,borehole,2019,69.6,489.0,yes,540,95800.0,2026-06-02
+WP-0638,Machakos,Machakos North,borehole,2017,113.9,363.0,yes,437,63500.0,2026-06-11
+WP-0639,Machakos,Machakos North,borehole,2009,12.3,333.0,no,343,69800.0,2026-08-28
+WP-0640,Machakos,Machakos East,water kiosk,2004,,286.0,no,1327,17500.0,2026-06-04
+WP-0133,Turkana,Turkana South,shallow well,2012,11.8,422.0,yes,889,30200.0,2026-06-03
+WP-0623,Makueni,Makueni South,spring,2021,,265.0,yes,178,12800.0,2026-08-31
+WP-0526,Makueni,Makueni Central,borehole,2007,79.4,179.0,yes,210,,2026-09-20
+WP-0290,Kitui,Kitui North,borehole,2010,73.7,527.0,yes,253,45900.0,2026-07-30
+WP-0083,Kitui,Kitui Central,spring,2008,,,yes,220,7000.0,2026-06-15
+WP-0405,Garissa,Garissa South,water kiosk,2007,,438.0,no,1584,23000.0,2026-06-07
+WP-0450,Kitui,Kitui East,spring,2008,,109.0,yes,330,13300.0,2026-06-21
+WP-0632,Kitui,Kitui East,shallow well,2016,11.3,659.0,no,1356,10100.0,2026-08-13

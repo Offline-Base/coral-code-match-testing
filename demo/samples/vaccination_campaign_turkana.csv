@@ -1,0 +1,1109 @@
+date,facility,sub_county,antigen,session,target,doses_given,doses_wasted,stockout,vaccinator
+08/10/2026,Kalokol HC,Turkana Central,PCV,mobile,48,42,4.0,No,P. Ewoi
+07/10/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,72,68,2.0,No,A. Ekai
+21/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,43,30,3.0,No,A. Ekai
+09/10/2026,lodwar ch ,Turkana Central,PCV,mobile,25,18,0.0,No,J. Nakiru
+22/10/2026,Katilu HC,Turkana South,PCV,outreach,56,40,2.0,No,J. Nakiru
+07/09/2026,Katilu HC,Turkana South,PCV,outreach,33,26,1.0,No,P. Ewoi
+23/09/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,34,26,3.0,No,S. Achuka
+27/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,43,23,3.0,No,S. Achuka
+29/09/2026,Katilu HC,Turkana South,Measles-Rubella,outreach,44,34,0.0,No,A. Ekai
+21/09/2026,Kalokol HC,Turkana Central,PCV,fixed,63,17,1.0,Yes,S. Achuka
+08/10/2026,Lodwar CH,Turkana Central,PCV,fixed,31,17,1.0,No,J. Nakiru
+18/09/2026,Katilu HC,Turkana South,Rotavirus,mobile,63,30,2.0,No,J. Nakiru
+18/10/2026,Lokichar HC,Turkana South,Pentavalent,mobile,49,11,1.0,Yes,M. Lokwang
+16/10/2026,Lodwar CH,Turkana Central,PCV,fixed,78,21,3.0,Yes,S. Achuka
+11/09/2026,Kalokol HC,Turkana Central,Pentavalent,mobile,33,26,0.0,No,J. Nakiru
+28/09/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,37,23,2.0,No,A. Ekai
+25/09/2026,Lorugum HC,Turkana West,PCV,outreach,39,10,1.0,Yes,M. Lokwang
+30/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,34,23,2.0,No,M. Lokwang
+19/10/2026,Kakuma MD,Turkana West,Rotavirus,outreach,75,62,2.0,No,A. Ekai
+13/10/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,74,59,3.0,No,S. Achuka
+30/09/2026,Kakuma MD,Turkana West,PCV,fixed,32,9,2.0,Yes,M. Lokwang
+30/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,61,16,3.0,Yes,J. Nakiru
+07/10/2026,Lodwar CH,Turkana Central,PCV,fixed,71,33,4.0,No,S. Achuka
+29/10/2026,Lokichar HC,Turkana South,Rotavirus,mobile,54,34,0.0,No,J. Nakiru
+22/10/2026,Kalokol HC,Turkana Central,PCV,fixed,26,6,2.0,Yes,J. Nakiru
+28/10/2026,Lokichar HC,Turkana South,Pentavalent,fixed,45,27,2.0,No,S. Achuka
+10/09/2026,Kalokol HC,Turkana Central,PCV,outreach,68,57,4.0,No,J. Nakiru
+28/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,45,39,2.0,No,S. Achuka
+27/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,39,5,4.0,Yes,S. Achuka
+06/09/2026,lodwar ch ,Turkana South,Measles-Rubella,fixed,44,31,2.0,No,M. Lokwang
+24/10/2026,Lokichar HC,Turkana South,PCV,outreach,55,40,3.0,No,P. Ewoi
+05/10/2026,Katilu HC,Turkana South,Pentavalent,mobile,44,38,1.0,No,S. Achuka
+13/09/2026,Lokichar HC,Turkana South,Rotavirus,outreach,54,46,1.0,No,A. Ekai
+17/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,37,28,1.0,No,S. Achuka
+13/09/2026,Lokichar HC,Turkana South,Pentavalent,mobile,21,14,2.0,No,P. Ewoi
+13/10/2026,Kalokol HC,Turkana Central,PCV,mobile,20,16,2.0,No,M. Lokwang
+10/10/2026,Katilu HC,Turkana South,PCV,outreach,59,55,2.0,No,S. Achuka
+07/10/2026,Lokichar HC,Turkana South,Pentavalent,fixed,24,19,3.0,No,P. Ewoi
+12/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,34,7,3.0,Yes,J. Nakiru
+20/09/2026,Lokichar HC,Turkana South,Pentavalent,outreach,75,60,2.0,No,A. Ekai
+25/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,70,47,5.0,No,S. Achuka
+25/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,22,15,2.0,No,J. Nakiru
+06/10/2026,Kakuma MD,Turkana West,Measles-Rubella,outreach,31,28,4.0,No,M. Lokwang
+18/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),mobile,56,44,3.0,No,P. Ewoi
+17/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,26,10,3.0,No,M. Lokwang
+30/10/2026,Katilu HC,Turkana South,PCV,outreach,27,19,0.0,No,P. Ewoi
+14/09/2026,Lorugum HC,Turkana West,PCV,fixed,64,17,3.0,Yes,J. Nakiru
+10/10/2026,Kalokol HC,Turkana Central,Rotavirus,outreach,47,31,2.0,No,A. Ekai
+24/09/2026,Kalokol HC,Turkana Central,Rotavirus,outreach,78,59,5.0,No,J. Nakiru
+26/10/2026,Katilu HC,Turkana South,PCV,mobile,55,31,2.0,No,M. Lokwang
+07/09/2026,Lokichar HC,Turkana South,PCV,fixed,39,25,3.0,No,J. Nakiru
+02/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,58,17,3.0,No,S. Achuka
+27/09/2026,Kakuma MD,Turkana West,Rotavirus,outreach,22,19,3.0,No,J. Nakiru
+01/10/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,66,59,1.0,No,A. Ekai
+07/09/2026,Kakuma MD,Turkana West,PCV,outreach,34,21,2.0,No,S. Achuka
+02/09/2026,Lorugum HC,Turkana West,Measles-Rubella,outreach,58,45,,No,A. Ekai
+03/10/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,26,24,2.0,No,M. Lokwang
+13/09/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,57,33,1.0,No,S. Achuka
+23/09/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,24,19,5.0,No,P. Ewoi
+20/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,66,44,1.0,No,M. Lokwang
+09/09/2026,Kakuma MD,Turkana West,Polio (bOPV),mobile,21,15,3.0,No,P. Ewoi
+07/10/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,54,46,0.0,No,P. Ewoi
+17/09/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,74,68,0.0,No,P. Ewoi
+16/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,70,44,0.0,No,A. Ekai
+06/10/2026,Lokichar HC,Turkana South,PCV,outreach,28,18,2.0,No,J. Nakiru
+20/10/2026,Lodwar CH,Turkana Central,Rotavirus,mobile,35,27,1.0,No,P. Ewoi
+19/09/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,76,59,4.0,No,M. Lokwang
+23/09/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,26,22,1.0,No,S. Achuka
+07/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,26,7,2.0,Yes,M. Lokwang
+07/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,25,16,0.0,No,S. Achuka
+11/09/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,36,10,5.0,Yes,M. Lokwang
+02/10/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,37,9,6.0,Yes,J. Nakiru
+19/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,38,26,3.0,No,M. Lokwang
+08/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,29,20,2.0,No,S. Achuka
+29/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,mobile,35,23,2.0,No,P. Ewoi
+19/09/2026,Katilu HC,Turkana South,Polio (bOPV),outreach,75,52,1.0,No,P. Ewoi
+13/10/2026,lodwar ch ,Turkana West,Rotavirus,outreach,37,10,,Yes,S. Achuka
+29/10/2026,Kakuma MD,Turkana West,Rotavirus,fixed,74,54,1.0,No,A. Ekai
+07/09/2026,Kalokol HC,Turkana Central,PCV,outreach,40,38,5.0,No,A. Ekai
+09/09/2026,Katilu HC,Turkana South,PCV,mobile,62,47,3.0,No,S. Achuka
+09/10/2026,Kalokol HC,Turkana Central,Pentavalent,mobile,51,36,4.0,No,P. Ewoi
+13/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,mobile,56,34,1.0,No,A. Ekai
+23/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,33,8,1.0,Yes,J. Nakiru
+12/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,78,15,2.0,Yes,A. Ekai
+12/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,37,27,1.0,No,P. Ewoi
+20/10/2026,Kalokol HC,Turkana Central,Rotavirus,outreach,37,24,3.0,No,P. Ewoi
+07/10/2026,Lorugum HC,Turkana West,Pentavalent,fixed,40,12,2.0,Yes,P. Ewoi
+24/10/2026,Lorugum HC,Turkana West,PCV,fixed,74,71,3.0,No,S. Achuka
+28/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,76,21,0.0,Yes,P. Ewoi
+20/10/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,56,47,1.0,No,A. Ekai
+03/10/2026,Lorugum HC,Turkana West,Rotavirus,outreach,33,7,1.0,Yes,P. Ewoi
+25/09/2026,Katilu HC,Turkana South,Rotavirus,fixed,70,59,1.0,No,J. Nakiru
+12/09/2026,Lorugum HC,Turkana West,Pentavalent,fixed,46,37,1.0,No,A. Ekai
+29/09/2026,Lokichar HC,Turkana South,Rotavirus,mobile,53,48,2.0,No,M. Lokwang
+11/10/2026,Kakuma MD,Turkana West,Pentavalent,outreach,47,42,2.0,No,A. Ekai
+14/09/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,79,72,2.0,No,J. Nakiru
+02/10/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,57,39,3.0,No,J. Nakiru
+27/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,76,60,2.0,No,A. Ekai
+16/10/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,50,32,1.0,No,A. Ekai
+04/10/2026,Katilu HC,Turkana South,PCV,outreach,48,41,2.0,No,P. Ewoi
+08/09/2026,Lokichar HC,Turkana South,Rotavirus,fixed,34,25,1.0,No,M. Lokwang
+11/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,outreach,69,56,1.0,No,P. Ewoi
+12/10/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,20,14,1.0,No,M. Lokwang
+16/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,outreach,39,35,1.0,No,P. Ewoi
+06/09/2026,Katilu HC,Turkana South,Rotavirus,fixed,58,54,2.0,No,J. Nakiru
+14/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,37,15,1.0,No,P. Ewoi
+29/09/2026,Kalokol HC,Turkana Central,PCV,outreach,32,15,,No,J. Nakiru
+17/10/2026,Kakuma MD,Turkana West,Polio (bOPV),mobile,49,40,2.0,No,S. Achuka
+29/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,33,20,0.0,No,P. Ewoi
+15/09/2026,Lorugum HC,Turkana West,Measles-Rubella,outreach,47,29,2.0,No,P. Ewoi
+19/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,38,36,2.0,No,S. Achuka
+16/09/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,69,18,0.0,Yes,M. Lokwang
+01/09/2026,Lokichar HC,Turkana South,Rotavirus,fixed,25,16,2.0,No,A. Ekai
+24/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,24,12,2.0,No,P. Ewoi
+09/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,66,65,3.0,No,P. Ewoi
+03/09/2026,Lokichar HC,Turkana South,Measles-Rubella,outreach,24,19,4.0,No,A. Ekai
+20/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,42,39,3.0,No,J. Nakiru
+10/09/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,28,20,2.0,No,A. Ekai
+30/09/2026,Lokichar HC,Turkana South,Measles-Rubella,outreach,79,40,5.0,No,S. Achuka
+29/10/2026,Lokichar HC,Turkana South,PCV,fixed,26,4,5.0,Yes,J. Nakiru
+05/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,57,49,0.0,No,A. Ekai
+09/10/2026,lodwar ch ,Turkana South,Pentavalent,fixed,62,18,2.0,Yes,S. Achuka
+29/10/2026,Lorugum HC,Turkana West,Rotavirus,fixed,71,44,1.0,No,A. Ekai
+26/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),mobile,47,39,0.0,No,M. Lokwang
+30/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,64,52,0.0,No,J. Nakiru
+02/10/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,48,42,2.0,No,S. Achuka
+14/10/2026,Katilu HC,Turkana South,Pentavalent,outreach,37,31,1.0,No,M. Lokwang
+02/10/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,30,6,2.0,Yes,M. Lokwang
+25/10/2026,Katilu HC,Turkana South,Pentavalent,outreach,53,15,3.0,Yes,J. Nakiru
+20/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,56,32,1.0,No,J. Nakiru
+15/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,59,49,2.0,No,P. Ewoi
+30/09/2026,Lorugum HC,Turkana West,Measles-Rubella,outreach,59,47,3.0,No,J. Nakiru
+06/09/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,40,27,2.0,No,S. Achuka
+21/09/2026,Katilu HC,Turkana South,Rotavirus,outreach,34,30,0.0,No,J. Nakiru
+06/09/2026,Katilu HC,Turkana South,Rotavirus,mobile,55,44,5.0,No,A. Ekai
+17/09/2026,Lodwar CH,Turkana Central,PCV,mobile,42,25,8.0,No,P. Ewoi
+06/09/2026,Lokichar HC,Turkana South,Rotavirus,outreach,74,16,2.0,Yes,A. Ekai
+03/10/2026,Katilu HC,Turkana South,Rotavirus,fixed,73,65,2.0,No,P. Ewoi
+02/10/2026,Lorugum HC,Turkana West,PCV,outreach,41,35,0.0,No,P. Ewoi
+24/10/2026,Lorugum HC,Turkana West,Rotavirus,outreach,56,31,0.0,No,A. Ekai
+05/09/2026,Lorugum HC,Turkana West,Pentavalent,mobile,58,31,0.0,No,A. Ekai
+16/09/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,31,20,1.0,No,P. Ewoi
+06/10/2026,Katilu HC,Turkana South,Pentavalent,fixed,76,55,1.0,No,S. Achuka
+05/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,38,25,5.0,No,A. Ekai
+22/10/2026,Kakuma MD,Turkana West,Rotavirus,outreach,38,35,0.0,No,J. Nakiru
+26/10/2026,Lodwar CH,Turkana Central,PCV,fixed,70,65,2.0,No,M. Lokwang
+12/09/2026,Katilu HC,Turkana South,Rotavirus,fixed,55,51,4.0,No,J. Nakiru
+11/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,40,24,2.0,No,A. Ekai
+07/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,77,69,1.0,No,A. Ekai
+07/09/2026,Kakuma MD,Turkana West,Measles-Rubella,outreach,52,44,1.0,No,P. Ewoi
+25/09/2026,Lorugum HC,Turkana West,Rotavirus,mobile,30,28,0.0,No,P. Ewoi
+07/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,34,22,3.0,No,P. Ewoi
+26/10/2026,Kakuma MD,Turkana West,Pentavalent,fixed,75,45,3.0,No,M. Lokwang
+28/10/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,26,18,2.0,No,P. Ewoi
+03/10/2026,Lodwar CH,Turkana Central,PCV,fixed,68,51,1.0,No,P. Ewoi
+13/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),mobile,41,28,2.0,No,J. Nakiru
+15/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,43,41,2.0,No,S. Achuka
+18/10/2026,Katilu HC,Turkana South,Rotavirus,fixed,49,44,3.0,No,M. Lokwang
+10/10/2026,Lorugum HC,Turkana West,Polio (bOPV),mobile,49,43,1.0,No,A. Ekai
+27/10/2026,Lokichar HC,Turkana South,PCV,fixed,46,41,1.0,No,A. Ekai
+19/09/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,42,26,1.0,No,S. Achuka
+09/09/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,69,61,1.0,No,A. Ekai
+16/09/2026,lodwar ch ,Turkana South,PCV,outreach,48,39,1.0,No,M. Lokwang
+17/09/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,24,18,1.0,No,S. Achuka
+24/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,26,23,2.0,No,S. Achuka
+28/10/2026,Kalokol HC,Turkana Central,Pentavalent,mobile,42,33,1.0,No,A. Ekai
+12/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,67,42,0.0,No,S. Achuka
+14/10/2026,Kakuma MD,Turkana West,Pentavalent,mobile,26,21,4.0,No,J. Nakiru
+23/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,56,44,2.0,No,P. Ewoi
+30/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,55,29,5.0,No,J. Nakiru
+17/10/2026,Kakuma MD,Turkana West,Pentavalent,outreach,33,17,0.0,No,P. Ewoi
+13/10/2026,Kakuma MD,Turkana West,PCV,fixed,57,37,0.0,No,P. Ewoi
+17/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,mobile,49,14,2.0,Yes,J. Nakiru
+21/09/2026,Lorugum HC,Turkana West,PCV,outreach,74,65,0.0,No,P. Ewoi
+24/09/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,24,21,0.0,No,J. Nakiru
+28/09/2026,Katilu HC,Turkana South,Pentavalent,outreach,60,49,2.0,No,J. Nakiru
+14/10/2026,Lorugum HC,Turkana West,Rotavirus,outreach,44,35,,No,S. Achuka
+12/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,32,19,3.0,No,A. Ekai
+01/09/2026,Katilu HC,Turkana South,Measles-Rubella,outreach,37,35,4.0,No,M. Lokwang
+03/09/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,79,65,4.0,No,P. Ewoi
+14/10/2026,Kakuma MD,Turkana West,PCV,fixed,37,31,3.0,No,P. Ewoi
+23/09/2026,Katilu HC,Turkana South,Measles-Rubella,mobile,26,22,3.0,No,P. Ewoi
+30/10/2026,Katilu HC,Turkana South,Rotavirus,fixed,26,23,2.0,No,J. Nakiru
+17/09/2026,Kakuma MD,Turkana West,Measles-Rubella,outreach,63,47,2.0,No,M. Lokwang
+13/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),mobile,51,42,1.0,No,P. Ewoi
+07/10/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,73,33,4.0,No,S. Achuka
+05/10/2026,Kakuma MD,Turkana West,Rotavirus,fixed,65,59,4.0,No,M. Lokwang
+09/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,34,17,1.0,No,A. Ekai
+11/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,44,4,5.0,Yes,P. Ewoi
+10/09/2026,Lorugum HC,Turkana West,Pentavalent,fixed,74,49,4.0,No,A. Ekai
+07/10/2026,Katilu HC,Turkana South,Polio (bOPV),outreach,37,24,3.0,No,P. Ewoi
+23/09/2026,Lodwar CH,Turkana Central,Pentavalent,mobile,22,14,1.0,No,A. Ekai
+21/10/2026,Lorugum HC,Turkana West,Rotavirus,fixed,62,52,2.0,No,P. Ewoi
+08/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,46,32,2.0,No,A. Ekai
+17/10/2026,Lodwar CH,Turkana Central,PCV,outreach,70,19,1.0,Yes,S. Achuka
+05/09/2026,Lokichar HC,Turkana South,Pentavalent,mobile,68,53,2.0,No,J. Nakiru
+16/10/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,58,49,,No,S. Achuka
+21/09/2026,Lorugum HC,Turkana West,Pentavalent,outreach,44,14,1.0,Yes,A. Ekai
+22/09/2026,Lokichar HC,Turkana South,PCV,mobile,50,9,2.0,Yes,A. Ekai
+21/09/2026,Kakuma MD,Turkana West,PCV,mobile,64,60,0.0,No,J. Nakiru
+20/09/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,60,55,2.0,No,A. Ekai
+07/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,33,7,4.0,Yes,P. Ewoi
+09/09/2026,Kakuma MD,Turkana West,Rotavirus,mobile,76,73,4.0,No,J. Nakiru
+21/10/2026,Katilu HC,Turkana South,Rotavirus,fixed,51,28,2.0,No,J. Nakiru
+11/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),mobile,54,10,2.0,Yes,S. Achuka
+20/10/2026,Lodwar CH,Turkana Central,PCV,fixed,69,17,1.0,Yes,M. Lokwang
+13/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,67,36,3.0,No,A. Ekai
+16/09/2026,Lorugum HC,Turkana West,Pentavalent,fixed,76,54,3.0,No,P. Ewoi
+08/10/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,72,23,3.0,Yes,M. Lokwang
+05/10/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,76,65,2.0,No,M. Lokwang
+30/09/2026,Kakuma MD,Turkana West,Rotavirus,mobile,65,38,0.0,No,J. Nakiru
+20/10/2026,Lodwar CH,Turkana Central,PCV,outreach,23,11,2.0,No,S. Achuka
+20/09/2026,Kakuma MD,Turkana West,Pentavalent,mobile,26,19,2.0,No,S. Achuka
+22/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,27,13,2.0,No,P. Ewoi
+18/09/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,56,46,1.0,No,M. Lokwang
+29/10/2026,Katilu HC,Turkana South,Rotavirus,fixed,25,14,2.0,No,J. Nakiru
+13/09/2026,Lorugum HC,Turkana West,PCV,fixed,43,36,3.0,No,S. Achuka
+28/09/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,67,45,2.0,No,S. Achuka
+02/10/2026,Kalokol HC,Turkana Central,Rotavirus,mobile,70,49,2.0,No,S. Achuka
+26/10/2026,Lorugum HC,Turkana West,Rotavirus,outreach,50,46,3.0,No,J. Nakiru
+28/09/2026,Lorugum HC,Turkana West,Measles-Rubella,outreach,68,56,0.0,No,P. Ewoi
+07/10/2026,Lokichar HC,Turkana South,Polio (bOPV),mobile,73,54,3.0,No,P. Ewoi
+23/09/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,47,38,1.0,No,P. Ewoi
+21/10/2026,Katilu HC,Turkana South,Measles-Rubella,fixed,65,47,1.0,No,S. Achuka
+25/10/2026,Lodwar CH,Turkana Central,PCV,outreach,64,14,5.0,Yes,J. Nakiru
+29/09/2026,Lorugum HC,Turkana West,Rotavirus,outreach,75,17,1.0,Yes,S. Achuka
+10/10/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,69,48,0.0,No,M. Lokwang
+01/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,79,34,2.0,No,J. Nakiru
+23/10/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,74,17,1.0,Yes,J. Nakiru
+21/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,65,60,,No,J. Nakiru
+05/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,72,42,2.0,No,S. Achuka
+11/10/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,53,8,4.0,Yes,J. Nakiru
+13/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,35,29,3.0,No,P. Ewoi
+10/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,28,23,4.0,No,M. Lokwang
+05/10/2026,Lorugum HC,Turkana West,Pentavalent,fixed,48,43,3.0,No,P. Ewoi
+18/10/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,73,70,1.0,No,A. Ekai
+24/10/2026,Lorugum HC,Turkana West,Measles-Rubella,outreach,58,33,3.0,No,S. Achuka
+17/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,28,20,2.0,No,A. Ekai
+16/09/2026,Lorugum HC,Turkana West,Measles-Rubella,mobile,35,9,1.0,Yes,P. Ewoi
+28/10/2026,Katilu HC,Turkana South,Polio (bOPV),outreach,75,47,4.0,No,A. Ekai
+05/09/2026,Kakuma MD,Turkana West,Rotavirus,fixed,32,28,1.0,No,A. Ekai
+03/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,59,36,2.0,No,J. Nakiru
+23/10/2026,Kakuma MD,Turkana West,Rotavirus,fixed,41,34,1.0,No,P. Ewoi
+27/09/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,24,22,2.0,No,P. Ewoi
+08/10/2026,Kalokol HC,Turkana Central,Rotavirus,mobile,52,33,2.0,No,S. Achuka
+21/10/2026,Lorugum HC,Turkana West,Rotavirus,mobile,23,21,2.0,No,M. Lokwang
+04/10/2026,Katilu HC,Turkana South,PCV,outreach,58,52,2.0,No,P. Ewoi
+24/10/2026,Kakuma MD,Turkana West,Pentavalent,fixed,53,45,,No,A. Ekai
+07/09/2026,Kalokol HC,Turkana Central,Rotavirus,outreach,72,54,5.0,No,M. Lokwang
+22/10/2026,Lorugum HC,Turkana West,Polio (bOPV),mobile,22,11,2.0,No,S. Achuka
+07/10/2026,Kakuma MD,Turkana West,Rotavirus,fixed,71,52,5.0,No,J. Nakiru
+06/09/2026,Lokichar HC,Turkana South,PCV,fixed,42,27,2.0,No,A. Ekai
+27/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,37,32,2.0,No,P. Ewoi
+03/09/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,46,29,5.0,No,A. Ekai
+22/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,74,40,4.0,No,A. Ekai
+27/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,26,7,1.0,Yes,J. Nakiru
+18/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,21,12,3.0,No,M. Lokwang
+15/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,68,44,0.0,No,J. Nakiru
+13/10/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,63,52,1.0,No,A. Ekai
+29/09/2026,Kalokol HC,Turkana Central,PCV,mobile,54,34,1.0,No,P. Ewoi
+30/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,outreach,36,32,2.0,No,J. Nakiru
+02/09/2026,Kakuma MD,Turkana West,Polio (bOPV),mobile,20,15,0.0,No,A. Ekai
+21/09/2026,Kakuma MD,Turkana West,Pentavalent,outreach,25,22,1.0,No,J. Nakiru
+06/10/2026,Kakuma MD,Turkana West,Rotavirus,outreach,33,17,1.0,No,S. Achuka
+05/09/2026,Kakuma MD,Turkana West,Pentavalent,outreach,51,33,3.0,No,A. Ekai
+20/09/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,54,42,,No,S. Achuka
+03/10/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,48,38,2.0,No,J. Nakiru
+08/10/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,42,19,1.0,No,S. Achuka
+26/09/2026,Lokichar HC,Turkana South,Pentavalent,mobile,28,23,2.0,No,P. Ewoi
+22/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,76,41,1.0,No,P. Ewoi
+26/09/2026,Kakuma MD,Turkana West,PCV,fixed,67,17,2.0,No,A. Ekai
+25/10/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,63,29,3.0,No,M. Lokwang
+04/10/2026,Kakuma MD,Turkana West,Rotavirus,fixed,35,14,2.0,No,S. Achuka
+02/09/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,36,29,2.0,No,A. Ekai
+08/10/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,74,38,0.0,No,S. Achuka
+12/09/2026,Katilu HC,Turkana South,Polio (bOPV),outreach,48,36,1.0,No,M. Lokwang
+13/10/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,53,36,3.0,No,S. Achuka
+27/10/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,20,4,0.0,Yes,J. Nakiru
+16/09/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,48,39,2.0,No,M. Lokwang
+18/10/2026,Kakuma MD,Turkana West,PCV,outreach,35,16,3.0,No,S. Achuka
+01/09/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,43,25,3.0,No,M. Lokwang
+19/09/2026,lodwar ch ,Turkana Central,PCV,fixed,57,52,3.0,No,S. Achuka
+24/10/2026,Lokichar HC,Turkana South,Pentavalent,outreach,49,41,0.0,No,S. Achuka
+26/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,45,27,1.0,No,A. Ekai
+29/09/2026,Kalokol HC,Turkana Central,Rotavirus,outreach,56,36,3.0,No,J. Nakiru
+21/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,41,11,0.0,Yes,S. Achuka
+05/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,79,15,2.0,Yes,S. Achuka
+16/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,72,70,2.0,No,S. Achuka
+05/09/2026,Katilu HC,Turkana South,Pentavalent,outreach,54,38,2.0,No,A. Ekai
+10/10/2026,Lorugum HC,Turkana West,Measles-Rubella,outreach,67,60,1.0,No,J. Nakiru
+20/10/2026,Lorugum HC,Turkana West,Polio (bOPV),mobile,62,43,6.0,No,P. Ewoi
+11/09/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,77,61,3.0,No,J. Nakiru
+18/10/2026,Kalokol HC,Turkana Central,PCV,fixed,38,11,3.0,Yes,J. Nakiru
+01/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,61,39,2.0,No,A. Ekai
+15/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,59,42,2.0,No,P. Ewoi
+24/10/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,46,41,2.0,No,P. Ewoi
+26/10/2026,Lokichar HC,Turkana South,Measles-Rubella,outreach,79,74,3.0,No,M. Lokwang
+12/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,43,20,3.0,No,P. Ewoi
+09/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,45,24,2.0,No,P. Ewoi
+05/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,70,62,1.0,No,M. Lokwang
+25/09/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,40,31,2.0,No,S. Achuka
+09/10/2026,Lokichar HC,Turkana South,Measles-Rubella,outreach,47,13,2.0,Yes,P. Ewoi
+18/10/2026,Kakuma MD,Turkana West,Rotavirus,outreach,37,32,5.0,No,P. Ewoi
+24/10/2026,Kakuma MD,Turkana West,Rotavirus,fixed,21,10,2.0,No,P. Ewoi
+03/10/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,42,31,2.0,No,M. Lokwang
+28/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,29,20,,No,S. Achuka
+28/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,21,7,1.0,No,P. Ewoi
+24/09/2026,Kalokol HC,Turkana Central,Rotavirus,outreach,63,52,,No,M. Lokwang
+27/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,62,42,0.0,No,S. Achuka
+03/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,60,52,1.0,No,A. Ekai
+20/10/2026,Katilu HC,Turkana South,PCV,outreach,46,33,1.0,No,S. Achuka
+21/10/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,61,31,2.0,No,P. Ewoi
+12/10/2026,Lokichar HC,Turkana South,Pentavalent,fixed,54,35,3.0,No,M. Lokwang
+26/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,24,13,2.0,No,S. Achuka
+04/10/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,73,16,3.0,No,J. Nakiru
+10/10/2026,Lodwar CH,Turkana Central,PCV,fixed,49,11,1.0,Yes,J. Nakiru
+09/09/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,72,49,0.0,No,M. Lokwang
+14/09/2026,Kakuma MD,Turkana West,PCV,mobile,31,11,1.0,No,P. Ewoi
+02/10/2026,Lorugum HC,Turkana West,Pentavalent,fixed,66,51,3.0,No,S. Achuka
+02/09/2026,Kakuma MD,Turkana West,Rotavirus,mobile,47,29,3.0,No,P. Ewoi
+22/10/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,49,35,3.0,No,M. Lokwang
+12/09/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,67,58,1.0,No,M. Lokwang
+23/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,36,22,2.0,No,J. Nakiru
+29/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,64,43,2.0,No,A. Ekai
+04/09/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,46,11,1.0,Yes,M. Lokwang
+17/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,49,44,5.0,No,P. Ewoi
+30/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,54,50,2.0,No,S. Achuka
+25/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,41,33,5.0,No,S. Achuka
+05/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,57,49,4.0,No,J. Nakiru
+13/10/2026,Kakuma MD,Turkana West,Rotavirus,mobile,50,43,2.0,No,P. Ewoi
+01/10/2026,Lorugum HC,Turkana West,Pentavalent,outreach,46,21,0.0,No,J. Nakiru
+04/09/2026,Katilu HC,Turkana South,Rotavirus,fixed,30,27,2.0,No,S. Achuka
+04/10/2026,Katilu HC,Turkana South,Pentavalent,outreach,61,47,4.0,No,A. Ekai
+29/09/2026,Katilu HC,Turkana South,Measles-Rubella,outreach,76,44,1.0,No,J. Nakiru
+25/10/2026,Kalokol HC,Turkana Central,Pentavalent,mobile,38,19,4.0,No,M. Lokwang
+11/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,21,18,2.0,No,J. Nakiru
+06/10/2026,Katilu HC,Turkana South,Measles-Rubella,mobile,47,30,3.0,No,M. Lokwang
+20/09/2026,Lokichar HC,Turkana South,Pentavalent,outreach,43,33,0.0,No,A. Ekai
+04/10/2026,Lorugum HC,Turkana West,Pentavalent,fixed,45,40,4.0,No,A. Ekai
+15/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,mobile,77,54,2.0,No,P. Ewoi
+03/10/2026,Lokichar HC,Turkana South,PCV,mobile,33,19,1.0,No,A. Ekai
+30/10/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,73,17,3.0,Yes,J. Nakiru
+12/10/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,32,17,6.0,No,J. Nakiru
+08/10/2026,Lorugum HC,Turkana West,Pentavalent,mobile,34,29,2.0,No,P. Ewoi
+02/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,23,21,1.0,No,A. Ekai
+22/09/2026,Lokichar HC,Turkana South,PCV,fixed,50,15,3.0,Yes,S. Achuka
+10/10/2026,Kakuma MD,Turkana West,PCV,fixed,24,17,3.0,No,A. Ekai
+22/09/2026,Katilu HC,Turkana South,Measles-Rubella,fixed,39,30,1.0,No,M. Lokwang
+25/09/2026,Lodwar CH,Turkana Central,Rotavirus,outreach,36,32,0.0,No,J. Nakiru
+09/09/2026,Katilu HC,Turkana South,Polio (bOPV),outreach,41,11,1.0,Yes,P. Ewoi
+24/09/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,29,25,0.0,No,J. Nakiru
+08/10/2026,Lorugum HC,Turkana West,Pentavalent,fixed,69,56,1.0,No,P. Ewoi
+21/10/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,40,33,4.0,No,P. Ewoi
+29/10/2026,Katilu HC,Turkana South,Rotavirus,mobile,64,45,1.0,No,A. Ekai
+09/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,20,13,1.0,No,A. Ekai
+30/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,53,11,5.0,Yes,S. Achuka
+18/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,20,6,0.0,Yes,M. Lokwang
+20/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,39,20,2.0,No,J. Nakiru
+16/10/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,44,29,1.0,No,S. Achuka
+13/09/2026,Lodwar CH,Turkana Central,Rotavirus,mobile,72,50,3.0,No,P. Ewoi
+28/09/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,32,31,1.0,No,S. Achuka
+08/10/2026,Lokichar HC,Turkana South,Pentavalent,fixed,23,18,1.0,No,P. Ewoi
+04/10/2026,Lokichar HC,Turkana South,PCV,fixed,52,14,1.0,Yes,J. Nakiru
+05/10/2026,Lorugum HC,Turkana West,Rotavirus,fixed,65,45,1.0,No,P. Ewoi
+14/09/2026,Lokichar HC,Turkana South,Rotavirus,fixed,52,48,1.0,No,A. Ekai
+26/09/2026,Katilu HC,Turkana South,Pentavalent,outreach,57,32,0.0,No,M. Lokwang
+19/10/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,71,62,4.0,No,M. Lokwang
+06/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,37,30,5.0,No,P. Ewoi
+07/10/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,42,28,1.0,No,S. Achuka
+21/09/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,60,46,2.0,No,P. Ewoi
+10/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,43,41,0.0,No,M. Lokwang
+17/10/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,56,52,1.0,No,A. Ekai
+21/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,60,53,2.0,No,P. Ewoi
+29/09/2026,Katilu HC,Turkana South,Rotavirus,outreach,39,33,1.0,No,J. Nakiru
+27/09/2026,Kakuma MD,Turkana West,PCV,outreach,47,39,2.0,No,M. Lokwang
+26/09/2026,Lorugum HC,Turkana West,PCV,outreach,37,36,2.0,No,P. Ewoi
+21/10/2026,Lorugum HC,Turkana West,Rotavirus,mobile,64,44,1.0,No,J. Nakiru
+19/09/2026,Lorugum HC,Turkana West,Rotavirus,mobile,50,39,3.0,No,A. Ekai
+08/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,mobile,50,30,3.0,No,P. Ewoi
+22/09/2026,Lokichar HC,Turkana South,PCV,mobile,70,58,3.0,No,P. Ewoi
+07/10/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,61,54,0.0,No,A. Ekai
+27/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,mobile,31,27,1.0,No,S. Achuka
+25/10/2026,Lorugum HC,Turkana West,Pentavalent,mobile,22,17,2.0,No,P. Ewoi
+08/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,43,37,2.0,No,A. Ekai
+29/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,21,19,2.0,No,A. Ekai
+06/10/2026,Kalokol HC,Turkana Central,PCV,outreach,60,51,1.0,No,J. Nakiru
+21/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,outreach,39,22,2.0,No,S. Achuka
+18/09/2026,Kakuma MD,Turkana West,PCV,fixed,76,33,0.0,No,A. Ekai
+16/09/2026,Kalokol HC,Turkana Central,Rotavirus,outreach,59,43,0.0,No,P. Ewoi
+04/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,20,16,3.0,No,P. Ewoi
+28/09/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,60,51,2.0,No,J. Nakiru
+26/10/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,30,24,,No,P. Ewoi
+10/10/2026,Lokichar HC,Turkana South,Pentavalent,mobile,77,50,4.0,No,S. Achuka
+25/09/2026,Lorugum HC,Turkana West,PCV,outreach,59,48,1.0,No,A. Ekai
+03/09/2026,Katilu HC,Turkana South,Measles-Rubella,outreach,61,36,4.0,No,J. Nakiru
+27/09/2026,Kalokol HC,Turkana Central,PCV,mobile,37,30,1.0,No,A. Ekai
+21/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,41,22,1.0,No,M. Lokwang
+10/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,37,25,3.0,No,P. Ewoi
+09/09/2026,Kakuma MD,Turkana West,PCV,outreach,34,28,2.0,No,A. Ekai
+02/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,79,59,4.0,No,M. Lokwang
+29/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,37,24,,No,P. Ewoi
+24/09/2026,Lodwar CH,Turkana Central,PCV,fixed,63,45,1.0,No,S. Achuka
+13/09/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,48,44,2.0,No,P. Ewoi
+29/10/2026,Lorugum HC,Turkana West,PCV,fixed,27,24,0.0,No,S. Achuka
+23/10/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,30,28,0.0,No,J. Nakiru
+02/09/2026,Kalokol HC,Turkana Central,Rotavirus,outreach,53,30,3.0,No,M. Lokwang
+12/09/2026,Kakuma MD,Turkana West,Pentavalent,fixed,25,15,6.0,No,P. Ewoi
+28/10/2026,Kalokol HC,Turkana Central,PCV,fixed,32,28,1.0,No,S. Achuka
+04/09/2026,Kalokol HC,Turkana Central,Pentavalent,mobile,20,17,3.0,No,S. Achuka
+24/10/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,57,36,3.0,No,J. Nakiru
+15/10/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,38,21,2.0,No,S. Achuka
+20/09/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,38,37,2.0,No,M. Lokwang
+20/09/2026,Kalokol HC,Turkana Central,PCV,mobile,52,44,4.0,No,P. Ewoi
+14/09/2026,Katilu HC,Turkana South,PCV,outreach,68,43,6.0,No,S. Achuka
+24/09/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,36,28,1.0,No,M. Lokwang
+20/09/2026,Lodwar CH,Turkana Central,PCV,outreach,47,23,3.0,No,J. Nakiru
+28/09/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,32,23,2.0,No,P. Ewoi
+28/09/2026,Kalokol HC,Turkana Central,PCV,fixed,77,64,0.0,No,P. Ewoi
+06/09/2026,Kakuma MD,Turkana West,PCV,outreach,48,37,4.0,No,M. Lokwang
+09/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,29,25,3.0,No,A. Ekai
+14/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,58,44,0.0,No,A. Ekai
+18/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,42,8,2.0,Yes,J. Nakiru
+08/09/2026,Lokichar HC,Turkana South,Rotavirus,outreach,38,32,3.0,No,J. Nakiru
+21/09/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,40,26,1.0,No,P. Ewoi
+30/10/2026,Katilu HC,Turkana South,PCV,mobile,50,42,1.0,No,M. Lokwang
+26/10/2026,Kalokol HC,Turkana Central,PCV,outreach,61,43,2.0,No,J. Nakiru
+30/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,78,60,2.0,No,P. Ewoi
+23/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,27,23,2.0,No,A. Ekai
+30/09/2026,Lorugum HC,Turkana West,Pentavalent,mobile,41,28,1.0,No,J. Nakiru
+02/09/2026,Lokichar HC,Turkana South,Rotavirus,mobile,56,44,3.0,No,S. Achuka
+04/09/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,72,56,3.0,No,J. Nakiru
+21/09/2026,Katilu HC,Turkana South,Rotavirus,fixed,26,21,0.0,No,M. Lokwang
+20/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,60,56,1.0,No,M. Lokwang
+23/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,71,59,2.0,No,P. Ewoi
+21/09/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,30,19,0.0,No,P. Ewoi
+27/09/2026,Kalokol HC,Turkana Central,PCV,mobile,34,30,2.0,No,P. Ewoi
+20/09/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,35,32,3.0,No,J. Nakiru
+08/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,63,17,2.0,Yes,J. Nakiru
+21/09/2026,Kakuma MD,Turkana West,PCV,mobile,23,13,3.0,No,A. Ekai
+16/10/2026,Katilu HC,Turkana South,PCV,fixed,38,28,1.0,No,P. Ewoi
+28/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,41,31,2.0,No,P. Ewoi
+06/09/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,58,44,7.0,No,J. Nakiru
+23/10/2026,Lorugum HC,Turkana West,PCV,outreach,35,21,1.0,No,J. Nakiru
+19/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,outreach,66,62,2.0,No,J. Nakiru
+27/10/2026,Katilu HC,Turkana South,Measles-Rubella,mobile,50,36,1.0,No,M. Lokwang
+29/09/2026,Lorugum HC,Turkana West,PCV,mobile,43,38,2.0,No,S. Achuka
+19/09/2026,Katilu HC,Turkana South,Rotavirus,fixed,49,38,4.0,No,A. Ekai
+27/10/2026,Lodwar CH,Turkana Central,PCV,fixed,47,38,1.0,No,A. Ekai
+30/10/2026,Katilu HC,Turkana South,Rotavirus,fixed,57,51,0.0,No,J. Nakiru
+02/09/2026,Lokichar HC,Turkana South,Rotavirus,outreach,79,59,0.0,No,J. Nakiru
+24/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,26,19,3.0,No,P. Ewoi
+12/09/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,26,13,0.0,No,M. Lokwang
+01/10/2026,Lodwar CH,Turkana Central,PCV,outreach,37,25,2.0,No,S. Achuka
+25/10/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,20,15,1.0,No,A. Ekai
+27/10/2026,Kakuma MD,Turkana West,Pentavalent,outreach,32,23,2.0,No,P. Ewoi
+30/09/2026,Lodwar CH,Turkana Central,PCV,outreach,51,39,2.0,No,P. Ewoi
+18/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,36,35,4.0,No,P. Ewoi
+26/10/2026,Lokichar HC,Turkana South,Rotavirus,outreach,29,22,1.0,No,A. Ekai
+16/09/2026,Lorugum HC,Turkana West,Measles-Rubella,mobile,46,39,3.0,No,M. Lokwang
+27/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,73,55,2.0,No,J. Nakiru
+21/09/2026,Lokichar HC,Turkana South,PCV,outreach,25,20,4.0,No,S. Achuka
+22/09/2026,Kakuma MD,Turkana West,Pentavalent,outreach,34,28,0.0,No,M. Lokwang
+25/10/2026,Lokichar HC,Turkana South,PCV,outreach,42,36,1.0,No,J. Nakiru
+07/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,60,42,0.0,No,A. Ekai
+11/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,75,66,0.0,No,J. Nakiru
+11/09/2026,Kakuma MD,Turkana West,Pentavalent,outreach,59,52,0.0,No,P. Ewoi
+17/09/2026,Lokichar HC,Turkana South,Polio (bOPV),mobile,27,20,6.0,No,M. Lokwang
+05/09/2026,Katilu HC,Turkana South,Measles-Rubella,fixed,68,45,3.0,No,M. Lokwang
+16/09/2026,Lokichar HC,Turkana South,Pentavalent,outreach,37,34,3.0,No,P. Ewoi
+04/10/2026,Lorugum HC,Turkana West,Pentavalent,outreach,55,37,1.0,No,S. Achuka
+13/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,53,36,3.0,No,J. Nakiru
+17/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,48,41,2.0,No,J. Nakiru
+24/10/2026,Kakuma MD,Turkana West,Pentavalent,outreach,45,31,1.0,No,M. Lokwang
+13/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,52,44,0.0,No,S. Achuka
+22/09/2026,Katilu HC,Turkana South,PCV,fixed,61,51,2.0,No,M. Lokwang
+12/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,28,4,2.0,Yes,A. Ekai
+01/09/2026,Kakuma MD,Turkana West,PCV,fixed,33,30,1.0,No,M. Lokwang
+02/10/2026,Lodwar CH,Turkana Central,PCV,fixed,67,56,0.0,No,S. Achuka
+09/10/2026,Lokichar HC,Turkana South,Measles-Rubella,outreach,77,40,1.0,No,P. Ewoi
+14/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,40,34,2.0,No,P. Ewoi
+15/10/2026,Lokichar HC,Turkana South,Rotavirus,outreach,20,14,1.0,No,J. Nakiru
+26/09/2026,lodwar ch ,Turkana West,PCV,fixed,71,59,0.0,No,P. Ewoi
+30/10/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,56,39,3.0,No,M. Lokwang
+09/10/2026,Lorugum HC,Turkana West,PCV,fixed,71,52,1.0,No,M. Lokwang
+22/10/2026,Katilu HC,Turkana South,PCV,fixed,59,16,1.0,Yes,J. Nakiru
+11/09/2026,Kakuma MD,Turkana West,Pentavalent,outreach,54,10,1.0,Yes,J. Nakiru
+01/09/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,53,40,4.0,No,P. Ewoi
+12/09/2026,Katilu HC,Turkana South,PCV,outreach,25,19,4.0,No,P. Ewoi
+22/10/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,28,21,0.0,No,P. Ewoi
+16/09/2026,Lokichar HC,Turkana South,Rotavirus,mobile,45,31,6.0,No,P. Ewoi
+01/10/2026,Katilu HC,Turkana South,PCV,fixed,68,40,2.0,No,M. Lokwang
+14/09/2026,Katilu HC,Turkana South,Polio (bOPV),outreach,36,31,1.0,No,J. Nakiru
+01/09/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,36,32,1.0,No,M. Lokwang
+11/10/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,51,36,1.0,No,S. Achuka
+24/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,55,26,1.0,No,M. Lokwang
+29/10/2026,Lorugum HC,Turkana West,Pentavalent,fixed,25,21,3.0,No,M. Lokwang
+04/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,30,29,1.0,No,S. Achuka
+25/09/2026,Katilu HC,Turkana South,Polio (bOPV),outreach,58,48,4.0,No,S. Achuka
+06/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,21,19,6.0,No,P. Ewoi
+12/10/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,40,17,1.0,No,S. Achuka
+27/10/2026,Kakuma MD,Turkana West,PCV,fixed,73,16,0.0,Yes,S. Achuka
+20/10/2026,Kakuma MD,Turkana West,PCV,outreach,73,58,2.0,No,A. Ekai
+06/10/2026,Kakuma MD,Turkana West,Rotavirus,mobile,74,62,4.0,No,A. Ekai
+18/10/2026,Lokichar HC,Turkana South,Polio (bOPV),mobile,61,16,4.0,Yes,J. Nakiru
+20/09/2026,Kakuma MD,Turkana West,Pentavalent,outreach,37,19,2.0,No,S. Achuka
+26/09/2026,Lokichar HC,Turkana South,PCV,fixed,37,18,1.0,No,M. Lokwang
+22/09/2026,Lokichar HC,Turkana South,Pentavalent,outreach,69,59,0.0,No,M. Lokwang
+04/10/2026,Katilu HC,Turkana South,Rotavirus,fixed,76,65,2.0,No,M. Lokwang
+08/10/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,67,45,2.0,No,J. Nakiru
+25/09/2026,Lodwar CH,Turkana Central,PCV,outreach,35,23,2.0,No,P. Ewoi
+20/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,28,8,3.0,Yes,J. Nakiru
+18/10/2026,Lorugum HC,Turkana West,Pentavalent,outreach,60,55,,No,A. Ekai
+15/09/2026,Lorugum HC,Turkana West,Pentavalent,fixed,65,60,3.0,No,S. Achuka
+18/09/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,45,43,7.0,No,P. Ewoi
+23/10/2026,Lodwar CH,Turkana Central,Rotavirus,outreach,57,7,3.0,Yes,P. Ewoi
+23/10/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,53,51,2.0,No,S. Achuka
+21/09/2026,Lorugum HC,Turkana West,Pentavalent,fixed,37,10,1.0,Yes,P. Ewoi
+10/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,33,10,,Yes,P. Ewoi
+02/10/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,38,31,2.0,No,A. Ekai
+19/10/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,77,62,3.0,No,S. Achuka
+14/09/2026,Katilu HC,Turkana South,Rotavirus,outreach,78,62,1.0,No,M. Lokwang
+28/10/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,68,59,3.0,No,S. Achuka
+06/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,50,11,5.0,Yes,M. Lokwang
+09/09/2026,Lokichar HC,Turkana South,PCV,outreach,30,14,5.0,No,M. Lokwang
+28/09/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,50,34,1.0,No,J. Nakiru
+14/09/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,56,36,2.0,No,J. Nakiru
+04/09/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,47,36,2.0,No,S. Achuka
+16/09/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,26,20,1.0,No,J. Nakiru
+27/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,51,34,3.0,No,M. Lokwang
+25/09/2026,Lodwar CH,Turkana Central,PCV,mobile,46,40,6.0,No,M. Lokwang
+30/10/2026,Lokichar HC,Turkana South,Pentavalent,outreach,61,60,3.0,No,J. Nakiru
+17/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,55,31,2.0,No,S. Achuka
+02/10/2026,Katilu HC,Turkana South,Rotavirus,fixed,43,34,1.0,No,P. Ewoi
+08/10/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,23,20,2.0,No,M. Lokwang
+10/10/2026,Lorugum HC,Turkana West,Rotavirus,outreach,77,41,2.0,No,A. Ekai
+10/10/2026,Kakuma MD,Turkana West,Pentavalent,fixed,67,60,1.0,No,A. Ekai
+23/10/2026,Lodwar CH,Turkana Central,Pentavalent,mobile,30,14,3.0,No,A. Ekai
+05/10/2026,Lorugum HC,Turkana West,PCV,outreach,43,32,1.0,No,P. Ewoi
+22/10/2026,Katilu HC,Turkana South,Pentavalent,fixed,58,18,2.0,Yes,J. Nakiru
+02/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,58,38,2.0,No,A. Ekai
+02/10/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,53,19,0.0,No,M. Lokwang
+23/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,71,49,2.0,No,M. Lokwang
+13/10/2026,Lorugum HC,Turkana West,Measles-Rubella,mobile,36,33,6.0,No,P. Ewoi
+10/10/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,24,5,5.0,Yes,M. Lokwang
+06/09/2026,Kakuma MD,Turkana West,PCV,mobile,30,27,3.0,No,A. Ekai
+29/10/2026,Katilu HC,Turkana South,Rotavirus,fixed,28,27,,No,A. Ekai
+18/10/2026,Kalokol HC,Turkana Central,PCV,outreach,30,28,1.0,No,J. Nakiru
+06/10/2026,Lorugum HC,Turkana West,Rotavirus,mobile,50,43,3.0,No,S. Achuka
+24/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),mobile,72,66,2.0,No,J. Nakiru
+26/09/2026,Kakuma MD,Turkana West,Rotavirus,mobile,76,66,2.0,No,P. Ewoi
+11/10/2026,Kakuma MD,Turkana West,Pentavalent,mobile,58,15,5.0,Yes,P. Ewoi
+07/10/2026,Lokichar HC,Turkana South,Pentavalent,fixed,73,19,2.0,Yes,A. Ekai
+01/09/2026,Kakuma MD,Turkana West,PCV,outreach,68,65,1.0,No,J. Nakiru
+06/09/2026,Lodwar CH,Turkana Central,PCV,fixed,47,39,2.0,No,P. Ewoi
+06/10/2026,Kakuma MD,Turkana West,PCV,fixed,78,63,4.0,No,A. Ekai
+29/09/2026,Katilu HC,Turkana South,PCV,fixed,66,60,3.0,No,M. Lokwang
+22/10/2026,Kakuma MD,Turkana West,Pentavalent,outreach,39,24,2.0,No,P. Ewoi
+02/10/2026,Kalokol HC,Turkana Central,PCV,fixed,35,30,1.0,No,J. Nakiru
+13/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,73,41,0.0,No,P. Ewoi
+01/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,23,14,3.0,No,P. Ewoi
+11/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,45,36,1.0,No,P. Ewoi
+02/09/2026,Kakuma MD,Turkana West,PCV,fixed,28,23,1.0,No,A. Ekai
+14/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,26,6,2.0,Yes,J. Nakiru
+17/10/2026,Lokichar HC,Turkana South,Pentavalent,outreach,57,37,5.0,No,M. Lokwang
+06/09/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,48,40,4.0,No,S. Achuka
+23/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,38,37,1.0,No,P. Ewoi
+09/09/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,30,18,3.0,No,S. Achuka
+06/09/2026,Lokichar HC,Turkana South,PCV,fixed,75,15,2.0,Yes,S. Achuka
+10/10/2026,Lodwar CH,Turkana Central,Rotavirus,outreach,49,24,0.0,No,A. Ekai
+02/10/2026,Lokichar HC,Turkana South,Rotavirus,outreach,61,49,1.0,No,M. Lokwang
+29/10/2026,Kakuma MD,Turkana West,Pentavalent,outreach,38,34,3.0,No,S. Achuka
+06/09/2026,Kalokol HC,Turkana Central,Rotavirus,mobile,51,42,3.0,No,J. Nakiru
+07/10/2026,Lorugum HC,Turkana West,Rotavirus,outreach,67,19,1.0,Yes,S. Achuka
+09/09/2026,Katilu HC,Turkana South,Measles-Rubella,fixed,21,17,5.0,No,S. Achuka
+17/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,48,37,0.0,No,A. Ekai
+14/10/2026,Lodwar CH,Turkana Central,PCV,fixed,45,29,2.0,No,J. Nakiru
+21/09/2026,Kakuma MD,Turkana West,Pentavalent,mobile,76,43,2.0,No,S. Achuka
+09/09/2026,Katilu HC,Turkana South,Rotavirus,outreach,72,44,0.0,No,P. Ewoi
+23/10/2026,Katilu HC,Turkana South,Polio (bOPV),mobile,71,27,3.0,No,J. Nakiru
+15/09/2026,Kakuma MD,Turkana West,Measles-Rubella,outreach,40,22,2.0,No,P. Ewoi
+01/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,73,48,1.0,No,M. Lokwang
+21/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,24,21,3.0,No,M. Lokwang
+29/09/2026,Lorugum HC,Turkana West,PCV,mobile,28,24,4.0,No,S. Achuka
+22/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,68,53,0.0,No,P. Ewoi
+08/10/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,45,32,1.0,No,S. Achuka
+07/09/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,51,30,2.0,No,P. Ewoi
+14/10/2026,Lorugum HC,Turkana West,Polio (bOPV),mobile,67,64,4.0,No,S. Achuka
+30/09/2026,Katilu HC,Turkana South,Rotavirus,outreach,30,12,1.0,No,S. Achuka
+06/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,52,36,4.0,No,P. Ewoi
+14/09/2026,Lorugum HC,Turkana West,Pentavalent,outreach,62,13,1.0,Yes,P. Ewoi
+06/10/2026,Katilu HC,Turkana South,Polio (bOPV),outreach,56,48,7.0,No,M. Lokwang
+09/10/2026,Kakuma MD,Turkana West,Polio (bOPV),mobile,63,52,1.0,No,S. Achuka
+29/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,40,35,1.0,No,A. Ekai
+16/09/2026,Lokichar HC,Turkana South,PCV,fixed,41,15,1.0,No,P. Ewoi
+20/09/2026,Lokichar HC,Turkana South,Polio (bOPV),mobile,77,46,3.0,No,J. Nakiru
+18/10/2026,Katilu HC,Turkana South,Pentavalent,outreach,63,51,3.0,No,A. Ekai
+17/10/2026,Katilu HC,Turkana South,Pentavalent,fixed,25,16,2.0,No,J. Nakiru
+06/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,42,34,1.0,No,M. Lokwang
+28/09/2026,Katilu HC,Turkana South,Polio (bOPV),mobile,60,15,3.0,Yes,A. Ekai
+17/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,28,21,2.0,No,P. Ewoi
+20/10/2026,Lokichar HC,Turkana South,PCV,outreach,40,19,1.0,No,P. Ewoi
+08/10/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,48,9,3.0,Yes,A. Ekai
+23/10/2026,Katilu HC,Turkana South,Measles-Rubella,fixed,75,61,1.0,No,M. Lokwang
+11/10/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,57,39,5.0,No,A. Ekai
+15/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,58,48,1.0,No,A. Ekai
+30/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,44,38,0.0,No,P. Ewoi
+11/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,23,19,3.0,No,M. Lokwang
+22/10/2026,Lokichar HC,Turkana South,Pentavalent,fixed,40,36,4.0,No,A. Ekai
+03/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,43,20,0.0,No,P. Ewoi
+29/09/2026,Lokichar HC,Turkana South,Polio (bOPV),mobile,61,15,3.0,Yes,J. Nakiru
+22/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,29,27,1.0,No,M. Lokwang
+09/09/2026,Kakuma MD,Turkana West,Pentavalent,outreach,55,7,0.0,Yes,S. Achuka
+04/09/2026,Lorugum HC,Turkana West,Rotavirus,mobile,47,40,1.0,No,M. Lokwang
+16/09/2026,Katilu HC,Turkana South,Measles-Rubella,fixed,39,35,2.0,No,J. Nakiru
+29/10/2026,Kakuma MD,Turkana West,PCV,outreach,43,12,1.0,Yes,P. Ewoi
+01/10/2026,Lodwar CH,Turkana Central,PCV,fixed,27,14,1.0,No,P. Ewoi
+24/10/2026,Lorugum HC,Turkana West,Measles-Rubella,outreach,31,15,2.0,No,M. Lokwang
+29/10/2026,Lorugum HC,Turkana West,Rotavirus,fixed,38,10,1.0,Yes,P. Ewoi
+13/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,mobile,47,42,1.0,No,P. Ewoi
+08/10/2026,Lokichar HC,Turkana South,Pentavalent,fixed,56,26,3.0,No,J. Nakiru
+12/09/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,61,56,2.0,No,A. Ekai
+29/09/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,47,40,3.0,No,J. Nakiru
+13/09/2026,Katilu HC,Turkana South,Polio (bOPV),mobile,30,23,1.0,No,A. Ekai
+17/10/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,53,28,2.0,No,S. Achuka
+25/10/2026,Katilu HC,Turkana South,Measles-Rubella,mobile,46,12,1.0,Yes,P. Ewoi
+12/09/2026,Lorugum HC,Turkana West,PCV,fixed,21,16,1.0,No,J. Nakiru
+03/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,63,48,5.0,No,M. Lokwang
+08/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,61,42,2.0,No,S. Achuka
+25/09/2026,Lodwar CH,Turkana Central,PCV,fixed,25,21,3.0,No,P. Ewoi
+09/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,21,6,2.0,Yes,M. Lokwang
+12/09/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,55,48,2.0,No,A. Ekai
+12/10/2026,Katilu HC,Turkana South,Rotavirus,outreach,63,8,2.0,Yes,S. Achuka
+27/09/2026,Katilu HC,Turkana South,PCV,outreach,48,46,2.0,No,S. Achuka
+27/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,74,17,4.0,Yes,P. Ewoi
+10/09/2026,Kalokol HC,Turkana Central,PCV,mobile,46,32,1.0,No,S. Achuka
+03/10/2026,Kalokol HC,Turkana Central,PCV,fixed,33,14,1.0,No,J. Nakiru
+08/10/2026,Lodwar CH,Turkana Central,PCV,outreach,44,38,1.0,No,A. Ekai
+24/10/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,23,20,2.0,No,P. Ewoi
+11/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,28,16,1.0,No,J. Nakiru
+19/10/2026,Lorugum HC,Turkana West,PCV,mobile,63,52,2.0,No,J. Nakiru
+07/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,34,27,1.0,No,S. Achuka
+17/10/2026,Lokichar HC,Turkana South,PCV,fixed,68,37,3.0,No,M. Lokwang
+24/10/2026,Lokichar HC,Turkana South,Rotavirus,outreach,47,45,0.0,No,A. Ekai
+18/09/2026,Lokichar HC,Turkana South,Rotavirus,fixed,32,20,1.0,No,M. Lokwang
+08/09/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,31,26,2.0,No,P. Ewoi
+26/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,21,16,3.0,No,J. Nakiru
+27/10/2026,Lokichar HC,Turkana South,Pentavalent,mobile,46,38,1.0,No,J. Nakiru
+19/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,21,16,4.0,No,J. Nakiru
+13/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,46,33,2.0,No,J. Nakiru
+10/10/2026,Kakuma MD,Turkana West,Rotavirus,outreach,56,36,2.0,No,M. Lokwang
+22/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,outreach,25,21,3.0,No,S. Achuka
+19/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,40,19,1.0,No,M. Lokwang
+23/10/2026,Lorugum HC,Turkana West,PCV,fixed,51,46,1.0,No,A. Ekai
+21/10/2026,Katilu HC,Turkana South,Measles-Rubella,outreach,26,18,2.0,No,J. Nakiru
+29/09/2026,Kakuma MD,Turkana West,Rotavirus,outreach,40,15,1.0,No,A. Ekai
+15/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,56,55,0.0,No,A. Ekai
+26/09/2026,Lorugum HC,Turkana West,PCV,outreach,64,31,4.0,No,A. Ekai
+05/10/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,29,19,2.0,No,A. Ekai
+24/10/2026,Kakuma MD,Turkana West,Rotavirus,outreach,55,16,2.0,Yes,M. Lokwang
+26/09/2026,Kalokol HC,Turkana Central,PCV,outreach,77,47,5.0,No,S. Achuka
+11/10/2026,Lorugum HC,Turkana West,PCV,outreach,30,23,1.0,No,A. Ekai
+28/09/2026,Kakuma MD,Turkana West,PCV,outreach,50,41,3.0,No,J. Nakiru
+29/09/2026,Kakuma MD,Turkana West,Measles-Rubella,outreach,24,17,1.0,No,A. Ekai
+21/10/2026,Kakuma MD,Turkana West,Rotavirus,outreach,74,43,4.0,No,A. Ekai
+19/09/2026,Kakuma MD,Turkana West,Pentavalent,fixed,35,27,2.0,No,M. Lokwang
+10/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,59,46,1.0,No,P. Ewoi
+29/10/2026,Kakuma MD,Turkana West,PCV,fixed,38,29,3.0,No,M. Lokwang
+16/10/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,69,42,2.0,No,S. Achuka
+23/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,41,31,2.0,No,P. Ewoi
+23/10/2026,Lodwar CH,Turkana Central,PCV,mobile,40,12,2.0,Yes,M. Lokwang
+30/10/2026,Lorugum HC,Turkana West,Pentavalent,mobile,73,57,3.0,No,A. Ekai
+11/09/2026,Kalokol HC,Turkana Central,PCV,fixed,20,15,2.0,No,S. Achuka
+12/10/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,56,35,2.0,No,M. Lokwang
+27/10/2026,Lokichar HC,Turkana South,Measles-Rubella,outreach,40,31,1.0,No,J. Nakiru
+11/09/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,54,42,2.0,No,S. Achuka
+14/09/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,54,40,2.0,No,S. Achuka
+16/10/2026,Kakuma MD,Turkana West,Rotavirus,outreach,38,23,1.0,No,A. Ekai
+14/10/2026,Katilu HC,Turkana South,Polio (bOPV),mobile,63,50,0.0,No,M. Lokwang
+30/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,58,41,2.0,No,M. Lokwang
+26/10/2026,Kakuma MD,Turkana West,PCV,mobile,25,17,0.0,No,J. Nakiru
+13/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,67,23,6.0,No,J. Nakiru
+24/10/2026,Lodwar CH,Turkana Central,Rotavirus,outreach,26,23,0.0,No,A. Ekai
+23/09/2026,Kakuma MD,Turkana West,Pentavalent,mobile,77,50,1.0,No,M. Lokwang
+17/10/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,67,16,0.0,Yes,S. Achuka
+29/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,29,26,2.0,No,M. Lokwang
+05/09/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,41,27,1.0,No,J. Nakiru
+05/10/2026,Lodwar CH,Turkana Central,Rotavirus,outreach,70,18,6.0,Yes,P. Ewoi
+24/09/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,27,21,2.0,No,J. Nakiru
+30/09/2026,Kakuma MD,Turkana West,Pentavalent,outreach,45,35,0.0,No,A. Ekai
+21/10/2026,Lorugum HC,Turkana West,PCV,outreach,58,53,2.0,No,M. Lokwang
+28/09/2026,Katilu HC,Turkana South,PCV,outreach,43,12,3.0,Yes,S. Achuka
+28/10/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,53,52,2.0,No,J. Nakiru
+09/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,53,35,1.0,No,A. Ekai
+05/10/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,53,46,1.0,No,S. Achuka
+29/09/2026,Kalokol HC,Turkana Central,PCV,outreach,23,20,0.0,No,J. Nakiru
+02/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,69,56,3.0,No,P. Ewoi
+23/10/2026,Kakuma MD,Turkana West,PCV,fixed,29,21,2.0,No,M. Lokwang
+02/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,52,47,3.0,No,M. Lokwang
+30/10/2026,Kalokol HC,Turkana Central,Rotavirus,outreach,70,45,5.0,No,S. Achuka
+28/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,53,37,3.0,No,P. Ewoi
+02/10/2026,Katilu HC,Turkana South,PCV,fixed,53,38,1.0,No,J. Nakiru
+18/09/2026,Lodwar CH,Turkana Central,Rotavirus,outreach,43,39,1.0,No,A. Ekai
+28/09/2026,Lodwar CH,Turkana Central,PCV,outreach,23,17,2.0,No,A. Ekai
+29/10/2026,Lodwar CH,Turkana Central,PCV,fixed,43,26,2.0,No,A. Ekai
+05/10/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,47,35,1.0,No,M. Lokwang
+24/10/2026,Kakuma MD,Turkana West,Measles-Rubella,outreach,78,55,0.0,No,A. Ekai
+04/09/2026,Lorugum HC,Turkana West,Rotavirus,outreach,49,33,3.0,No,P. Ewoi
+21/09/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,64,60,2.0,No,A. Ekai
+18/09/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,61,48,2.0,No,M. Lokwang
+10/10/2026,lodwar ch ,Turkana South,Polio (bOPV),mobile,63,11,2.0,Yes,S. Achuka
+28/09/2026,Kakuma MD,Turkana West,Rotavirus,outreach,49,38,2.0,No,P. Ewoi
+06/09/2026,Kakuma MD,Turkana West,Polio (bOPV),mobile,55,39,5.0,No,P. Ewoi
+28/10/2026,Katilu HC,Turkana South,Pentavalent,fixed,60,52,3.0,No,M. Lokwang
+16/09/2026,Lorugum HC,Turkana West,Rotavirus,outreach,47,35,1.0,No,S. Achuka
+15/09/2026,Kakuma MD,Turkana West,Rotavirus,fixed,67,58,1.0,No,J. Nakiru
+26/09/2026,Lokichar HC,Turkana South,Pentavalent,outreach,51,10,4.0,Yes,M. Lokwang
+09/10/2026,Lokichar HC,Turkana South,Pentavalent,outreach,33,26,6.0,No,M. Lokwang
+14/10/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,39,36,1.0,No,S. Achuka
+12/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,37,21,4.0,No,A. Ekai
+12/09/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,57,36,0.0,No,J. Nakiru
+30/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,74,39,1.0,No,S. Achuka
+12/09/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,51,32,1.0,No,P. Ewoi
+06/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,34,24,2.0,No,A. Ekai
+12/09/2026,Kakuma MD,Turkana West,PCV,fixed,59,37,4.0,No,A. Ekai
+11/10/2026,Kalokol HC,Turkana Central,PCV,mobile,78,43,2.0,No,P. Ewoi
+25/10/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,57,49,2.0,No,A. Ekai
+21/10/2026,Lokichar HC,Turkana South,PCV,outreach,66,22,0.0,No,M. Lokwang
+13/09/2026,Kakuma MD,Turkana West,Rotavirus,fixed,28,20,3.0,No,J. Nakiru
+13/09/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,36,25,4.0,No,P. Ewoi
+21/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,50,33,2.0,No,J. Nakiru
+29/10/2026,Lorugum HC,Turkana West,Measles-Rubella,mobile,67,35,0.0,No,S. Achuka
+22/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,73,46,2.0,No,P. Ewoi
+29/10/2026,Katilu HC,Turkana South,PCV,fixed,59,40,3.0,No,P. Ewoi
+10/10/2026,Katilu HC,Turkana South,Measles-Rubella,fixed,61,32,6.0,No,P. Ewoi
+17/10/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,46,43,3.0,No,S. Achuka
+28/10/2026,Kakuma MD,Turkana West,Rotavirus,outreach,59,49,2.0,No,P. Ewoi
+28/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,63,48,3.0,No,M. Lokwang
+10/10/2026,Lokichar HC,Turkana South,PCV,outreach,32,27,0.0,No,M. Lokwang
+28/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,68,37,2.0,No,P. Ewoi
+28/10/2026,Kakuma MD,Turkana West,Pentavalent,mobile,48,31,2.0,No,A. Ekai
+22/09/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,46,31,3.0,No,A. Ekai
+26/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,71,53,1.0,No,M. Lokwang
+07/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,79,77,0.0,No,M. Lokwang
+15/09/2026,Katilu HC,Turkana South,Pentavalent,outreach,63,27,2.0,No,A. Ekai
+04/09/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,74,62,3.0,No,M. Lokwang
+09/09/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,72,31,5.0,No,S. Achuka
+30/09/2026,Lokichar HC,Turkana South,Measles-Rubella,outreach,77,68,0.0,No,P. Ewoi
+24/09/2026,Lorugum HC,Turkana West,Measles-Rubella,mobile,39,8,1.0,Yes,P. Ewoi
+28/09/2026,Katilu HC,Turkana South,PCV,outreach,21,15,1.0,No,A. Ekai
+03/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,74,58,4.0,No,J. Nakiru
+29/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,32,20,2.0,No,P. Ewoi
+16/09/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,67,55,1.0,No,A. Ekai
+07/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,72,70,2.0,No,A. Ekai
+12/09/2026,Katilu HC,Turkana South,Rotavirus,outreach,20,14,0.0,No,S. Achuka
+14/10/2026,Lokichar HC,Turkana South,PCV,outreach,51,37,1.0,No,J. Nakiru
+29/10/2026,Lokichar HC,Turkana South,PCV,mobile,67,60,3.0,No,M. Lokwang
+24/10/2026,Lorugum HC,Turkana West,Pentavalent,outreach,71,59,2.0,No,P. Ewoi
+15/10/2026,Katilu HC,Turkana South,Pentavalent,outreach,35,22,3.0,No,A. Ekai
+11/09/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,71,61,2.0,No,M. Lokwang
+08/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,71,50,0.0,No,J. Nakiru
+02/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,70,43,2.0,No,M. Lokwang
+22/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,39,35,1.0,No,A. Ekai
+13/10/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,52,40,3.0,No,J. Nakiru
+16/10/2026,Lokichar HC,Turkana South,PCV,mobile,25,16,3.0,No,P. Ewoi
+29/09/2026,Lorugum HC,Turkana West,Rotavirus,outreach,25,22,2.0,No,P. Ewoi
+19/10/2026,Lorugum HC,Turkana West,Pentavalent,outreach,26,23,1.0,No,J. Nakiru
+23/09/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,51,48,4.0,No,S. Achuka
+27/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,58,34,2.0,No,M. Lokwang
+27/10/2026,Katilu HC,Turkana South,PCV,outreach,51,23,3.0,No,M. Lokwang
+15/10/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,51,38,3.0,No,J. Nakiru
+10/10/2026,Lorugum HC,Turkana West,Rotavirus,fixed,48,10,2.0,Yes,A. Ekai
+24/09/2026,Lokichar HC,Turkana South,PCV,fixed,51,46,2.0,No,S. Achuka
+11/10/2026,Katilu HC,Turkana South,Polio (bOPV),outreach,75,71,2.0,No,J. Nakiru
+25/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,77,53,2.0,No,M. Lokwang
+22/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,23,7,2.0,No,P. Ewoi
+23/10/2026,Lorugum HC,Turkana West,Pentavalent,fixed,70,53,2.0,No,M. Lokwang
+23/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,49,46,3.0,No,J. Nakiru
+13/09/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,54,44,3.0,No,A. Ekai
+19/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,69,60,0.0,No,J. Nakiru
+18/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,25,22,3.0,No,P. Ewoi
+21/09/2026,Kalokol HC,Turkana Central,Pentavalent,mobile,43,34,3.0,No,A. Ekai
+21/10/2026,Kakuma MD,Turkana West,Pentavalent,fixed,54,51,1.0,No,S. Achuka
+08/10/2026,Lorugum HC,Turkana West,Measles-Rubella,mobile,31,20,2.0,No,J. Nakiru
+09/10/2026,Kakuma MD,Turkana West,PCV,fixed,31,27,3.0,No,J. Nakiru
+25/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,61,19,1.0,Yes,S. Achuka
+05/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,27,11,3.0,No,S. Achuka
+09/09/2026,Katilu HC,Turkana South,Rotavirus,fixed,53,48,2.0,No,P. Ewoi
+21/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,44,31,0.0,No,J. Nakiru
+05/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,36,10,4.0,Yes,M. Lokwang
+07/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),mobile,37,34,2.0,No,M. Lokwang
+16/10/2026,Katilu HC,Turkana South,PCV,outreach,31,9,2.0,Yes,P. Ewoi
+21/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),mobile,46,37,0.0,No,P. Ewoi
+26/09/2026,Lokichar HC,Turkana South,Rotavirus,fixed,33,22,2.0,No,A. Ekai
+02/09/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,43,24,0.0,No,P. Ewoi
+18/10/2026,lodwar ch ,Turkana Central,Pentavalent,outreach,46,31,2.0,No,P. Ewoi
+14/10/2026,Kalokol HC,Turkana Central,PCV,fixed,60,47,2.0,No,J. Nakiru
+10/09/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,33,31,1.0,No,M. Lokwang
+17/09/2026,Katilu HC,Turkana South,PCV,fixed,37,35,2.0,No,J. Nakiru
+12/10/2026,Katilu HC,Turkana South,PCV,mobile,79,20,1.0,Yes,J. Nakiru
+02/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,62,43,3.0,No,A. Ekai
+02/10/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,50,36,3.0,No,P. Ewoi
+21/10/2026,Lorugum HC,Turkana West,Pentavalent,outreach,62,49,3.0,No,P. Ewoi
+02/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,73,49,1.0,No,P. Ewoi
+02/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,64,52,1.0,No,S. Achuka
+16/09/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,30,27,2.0,No,S. Achuka
+02/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,79,63,3.0,No,S. Achuka
+17/10/2026,Lorugum HC,Turkana West,Rotavirus,fixed,42,34,3.0,No,P. Ewoi
+14/10/2026,Kakuma MD,Turkana West,Polio (bOPV),mobile,28,6,3.0,Yes,P. Ewoi
+15/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,49,41,2.0,No,A. Ekai
+14/10/2026,Katilu HC,Turkana South,Pentavalent,outreach,72,45,3.0,No,P. Ewoi
+02/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,65,49,3.0,No,A. Ekai
+18/10/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,79,54,4.0,No,S. Achuka
+24/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,26,20,4.0,No,J. Nakiru
+18/10/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,20,16,2.0,No,A. Ekai
+07/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,21,15,2.0,No,M. Lokwang
+18/09/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,78,58,2.0,No,J. Nakiru
+21/09/2026,Kalokol HC,Turkana Central,Pentavalent,mobile,40,17,0.0,No,M. Lokwang
+25/10/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,35,10,2.0,Yes,S. Achuka
+02/09/2026,Kalokol HC,Turkana Central,Rotavirus,mobile,45,31,2.0,No,S. Achuka
+20/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,24,16,1.0,No,M. Lokwang
+07/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,64,48,1.0,No,J. Nakiru
+09/09/2026,Lorugum HC,Turkana West,Pentavalent,fixed,70,46,2.0,No,P. Ewoi
+03/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,42,37,2.0,No,S. Achuka
+07/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,68,30,2.0,No,P. Ewoi
+16/10/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,43,37,2.0,No,A. Ekai
+14/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,60,56,1.0,No,P. Ewoi
+07/09/2026,Kakuma MD,Turkana West,Pentavalent,fixed,61,34,1.0,No,J. Nakiru
+03/10/2026,Katilu HC,Turkana South,Measles-Rubella,fixed,69,58,3.0,No,S. Achuka
+16/10/2026,Katilu HC,Turkana South,Rotavirus,fixed,27,8,3.0,Yes,A. Ekai
+10/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,62,56,5.0,No,A. Ekai
+16/10/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,33,24,2.0,No,S. Achuka
+25/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,51,46,0.0,No,A. Ekai
+29/09/2026,Katilu HC,Turkana South,Measles-Rubella,fixed,36,34,2.0,No,M. Lokwang
+11/09/2026,Lorugum HC,Turkana West,PCV,fixed,51,24,1.0,No,J. Nakiru
+14/10/2026,Lorugum HC,Turkana West,Pentavalent,fixed,44,33,2.0,No,J. Nakiru
+20/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,49,43,2.0,No,S. Achuka
+30/09/2026,Lokichar HC,Turkana South,Rotavirus,fixed,68,60,1.0,No,M. Lokwang
+18/10/2026,Lorugum HC,Turkana West,PCV,mobile,68,42,2.0,No,J. Nakiru
+13/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,35,29,2.0,No,A. Ekai
+01/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,31,8,2.0,Yes,J. Nakiru
+26/09/2026,Lokichar HC,Turkana South,Rotavirus,mobile,67,48,2.0,No,J. Nakiru
+08/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,53,32,1.0,No,M. Lokwang
+09/09/2026,Lokichar HC,Turkana South,Rotavirus,fixed,25,22,2.0,No,S. Achuka
+30/09/2026,Kakuma MD,Turkana West,Measles-Rubella,mobile,66,46,0.0,No,J. Nakiru
+04/10/2026,Lodwar CH,Turkana Central,Rotavirus,outreach,34,19,4.0,No,A. Ekai
+25/09/2026,Lorugum HC,Turkana West,Pentavalent,outreach,41,28,5.0,No,S. Achuka
+23/10/2026,Lorugum HC,Turkana West,Pentavalent,outreach,40,21,2.0,No,M. Lokwang
+17/09/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,50,40,1.0,No,J. Nakiru
+14/09/2026,Kakuma MD,Turkana West,Measles-Rubella,outreach,22,12,3.0,No,P. Ewoi
+19/09/2026,Lokichar HC,Turkana South,PCV,outreach,64,54,3.0,No,J. Nakiru
+17/10/2026,Katilu HC,Turkana South,PCV,mobile,49,41,1.0,No,M. Lokwang
+08/09/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,48,41,1.0,No,A. Ekai
+08/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,25,15,0.0,No,P. Ewoi
+27/10/2026,Lorugum HC,Turkana West,PCV,fixed,57,53,4.0,No,M. Lokwang
+04/09/2026,Katilu HC,Turkana South,Pentavalent,mobile,23,4,0.0,Yes,S. Achuka
+16/10/2026,Lokichar HC,Turkana South,Rotavirus,fixed,76,65,1.0,No,P. Ewoi
+28/10/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,78,64,1.0,No,M. Lokwang
+10/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,73,43,3.0,No,A. Ekai
+20/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,mobile,44,38,1.0,No,M. Lokwang
+04/09/2026,Kalokol HC,Turkana Central,PCV,outreach,39,31,2.0,No,M. Lokwang
+16/09/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,58,11,2.0,Yes,M. Lokwang
+14/09/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,68,60,2.0,No,S. Achuka
+04/10/2026,Katilu HC,Turkana South,Pentavalent,outreach,32,26,1.0,No,S. Achuka
+05/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,30,10,1.0,No,M. Lokwang
+07/10/2026,Kalokol HC,Turkana Central,PCV,fixed,43,39,2.0,No,M. Lokwang
+29/09/2026,Katilu HC,Turkana South,Rotavirus,outreach,71,64,4.0,No,P. Ewoi
+24/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,65,18,1.0,Yes,M. Lokwang
+12/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,40,28,1.0,No,M. Lokwang
+10/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,37,26,0.0,No,S. Achuka
+07/09/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,67,39,0.0,No,P. Ewoi
+26/10/2026,Lodwar CH,Turkana Central,PCV,outreach,32,22,0.0,No,J. Nakiru
+01/09/2026,Lokichar HC,Turkana South,PCV,outreach,50,13,3.0,Yes,S. Achuka
+04/09/2026,Katilu HC,Turkana South,Rotavirus,outreach,77,23,4.0,Yes,P. Ewoi
+03/09/2026,Lorugum HC,Turkana West,PCV,fixed,27,18,1.0,No,S. Achuka
+20/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,mobile,50,35,1.0,No,J. Nakiru
+18/09/2026,Lokichar HC,Turkana South,Polio (bOPV),mobile,45,34,2.0,No,A. Ekai
+11/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,73,17,1.0,Yes,S. Achuka
+01/10/2026,Katilu HC,Turkana South,Pentavalent,outreach,64,42,1.0,No,M. Lokwang
+22/10/2026,Katilu HC,Turkana South,PCV,fixed,35,33,2.0,No,J. Nakiru
+13/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,76,56,2.0,No,S. Achuka
+03/09/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,61,16,1.0,Yes,P. Ewoi
+27/10/2026,Katilu HC,Turkana South,Rotavirus,fixed,69,19,1.0,Yes,M. Lokwang
+22/10/2026,Katilu HC,Turkana South,Pentavalent,fixed,54,33,0.0,No,A. Ekai
+03/09/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,79,33,1.0,No,A. Ekai
+13/09/2026,Lokichar HC,Turkana South,Pentavalent,outreach,53,38,1.0,No,J. Nakiru
+03/10/2026,Lorugum HC,Turkana West,Rotavirus,fixed,34,25,3.0,No,P. Ewoi
+20/10/2026,Lorugum HC,Turkana West,Rotavirus,outreach,45,36,2.0,No,P. Ewoi
+28/09/2026,Kakuma MD,Turkana West,Measles-Rubella,outreach,78,76,5.0,No,S. Achuka
+11/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,25,19,5.0,No,P. Ewoi
+12/09/2026,Kalokol HC,Turkana Central,Pentavalent,mobile,21,12,1.0,No,A. Ekai
+21/10/2026,Kakuma MD,Turkana West,PCV,fixed,45,26,3.0,No,S. Achuka
+30/09/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,67,62,3.0,No,S. Achuka
+02/09/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,60,48,3.0,No,S. Achuka
+27/09/2026,Katilu HC,Turkana South,Rotavirus,outreach,26,12,2.0,No,A. Ekai
+09/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,33,31,1.0,No,P. Ewoi
+01/10/2026,Lorugum HC,Turkana West,Pentavalent,fixed,60,39,0.0,No,J. Nakiru
+13/09/2026,Lorugum HC,Turkana West,PCV,outreach,51,47,0.0,No,P. Ewoi
+01/10/2026,Kakuma MD,Turkana West,Rotavirus,fixed,55,45,5.0,No,S. Achuka
+02/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),mobile,27,20,2.0,No,S. Achuka
+23/09/2026,Lokichar HC,Turkana South,Rotavirus,fixed,38,28,1.0,No,J. Nakiru
+22/09/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,52,40,3.0,No,J. Nakiru
+20/09/2026,Kakuma MD,Turkana West,PCV,mobile,30,23,0.0,No,M. Lokwang
+28/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,33,28,0.0,No,J. Nakiru
+01/09/2026,Lorugum HC,Turkana West,Pentavalent,outreach,48,39,0.0,No,P. Ewoi
+28/09/2026,Kakuma MD,Turkana West,Measles-Rubella,outreach,65,37,4.0,No,A. Ekai
+06/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,70,48,1.0,No,S. Achuka
+07/10/2026,Katilu HC,Turkana South,Pentavalent,fixed,53,39,3.0,No,A. Ekai
+08/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,48,32,2.0,No,S. Achuka
+08/10/2026,Lokichar HC,Turkana South,Rotavirus,mobile,20,14,1.0,No,P. Ewoi
+11/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,32,21,1.0,No,M. Lokwang
+06/10/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,30,23,3.0,No,P. Ewoi
+14/09/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,42,34,3.0,No,A. Ekai
+01/09/2026,Kakuma MD,Turkana West,PCV,mobile,66,50,7.0,No,S. Achuka
+24/09/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,65,40,0.0,No,J. Nakiru
+19/10/2026,Lorugum HC,Turkana West,Measles-Rubella,outreach,38,24,4.0,No,J. Nakiru
+25/09/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,29,22,3.0,No,J. Nakiru
+29/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,25,19,1.0,No,P. Ewoi
+12/10/2026,Kakuma MD,Turkana West,PCV,outreach,56,35,6.0,No,P. Ewoi
+24/10/2026,Katilu HC,Turkana South,Rotavirus,mobile,37,26,3.0,No,M. Lokwang
+26/10/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,34,9,1.0,Yes,A. Ekai
+09/09/2026,lodwar ch ,Turkana South,Rotavirus,outreach,63,51,0.0,No,P. Ewoi
+16/10/2026,Kalokol HC,Turkana Central,PCV,outreach,47,11,2.0,Yes,A. Ekai
+17/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,22,17,2.0,No,P. Ewoi
+15/09/2026,Lodwar CH,Turkana Central,Rotavirus,outreach,65,24,2.0,No,S. Achuka
+03/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,34,24,1.0,No,J. Nakiru
+05/09/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,33,15,1.0,No,J. Nakiru
+18/10/2026,Kakuma MD,Turkana West,Measles-Rubella,outreach,24,10,6.0,No,A. Ekai
+03/09/2026,Kalokol HC,Turkana Central,Pentavalent,outreach,48,36,4.0,No,S. Achuka
+04/09/2026,Katilu HC,Turkana South,Measles-Rubella,fixed,76,63,0.0,No,A. Ekai
+29/10/2026,Kakuma MD,Turkana West,Pentavalent,fixed,40,25,3.0,No,J. Nakiru
+04/09/2026,Kalokol HC,Turkana Central,PCV,outreach,69,18,2.0,Yes,M. Lokwang
+04/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,52,41,1.0,No,P. Ewoi
+12/10/2026,Lokichar HC,Turkana South,Polio (bOPV),fixed,51,39,4.0,No,P. Ewoi
+15/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,35,32,5.0,No,S. Achuka
+19/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,74,60,1.0,No,M. Lokwang
+26/09/2026,Lokichar HC,Turkana South,PCV,outreach,27,24,1.0,No,M. Lokwang
+08/09/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,70,65,2.0,No,P. Ewoi
+13/10/2026,Katilu HC,Turkana South,Pentavalent,fixed,53,34,3.0,No,J. Nakiru
+22/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,44,26,2.0,No,J. Nakiru
+02/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),mobile,25,16,5.0,No,A. Ekai
+23/10/2026,lodwar ch ,Turkana West,Measles-Rubella,mobile,50,26,0.0,No,M. Lokwang
+17/09/2026,Lorugum HC,Turkana West,Rotavirus,outreach,64,55,,No,J. Nakiru
+29/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,35,30,1.0,No,P. Ewoi
+07/09/2026,Lokichar HC,Turkana South,PCV,fixed,60,40,0.0,No,A. Ekai
+27/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,outreach,27,20,0.0,No,M. Lokwang
+17/10/2026,lodwar ch ,Turkana South,Measles-Rubella,fixed,67,61,1.0,No,J. Nakiru
+02/09/2026,Lorugum HC,Turkana West,PCV,outreach,76,64,0.0,No,M. Lokwang
+27/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,75,66,0.0,No,M. Lokwang
+01/10/2026,Lorugum HC,Turkana West,Measles-Rubella,outreach,56,38,2.0,No,M. Lokwang
+30/09/2026,Lodwar CH,Turkana Central,PCV,fixed,66,34,3.0,No,S. Achuka
+13/09/2026,Kalokol HC,Turkana Central,Rotavirus,outreach,77,62,1.0,No,S. Achuka
+23/09/2026,Kalokol HC,Turkana Central,PCV,fixed,67,65,1.0,No,S. Achuka
+13/09/2026,Lorugum HC,Turkana West,PCV,outreach,62,45,4.0,No,A. Ekai
+03/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,75,38,1.0,No,P. Ewoi
+05/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),mobile,42,33,2.0,No,J. Nakiru
+30/10/2026,Lodwar CH,Turkana Central,PCV,fixed,65,47,4.0,No,S. Achuka
+29/09/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,23,13,3.0,No,M. Lokwang
+29/09/2026,Katilu HC,Turkana South,Pentavalent,outreach,41,32,3.0,No,M. Lokwang
+28/10/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,28,17,4.0,No,S. Achuka
+01/09/2026,Lorugum HC,Turkana West,PCV,fixed,78,49,4.0,No,S. Achuka
+13/09/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,57,36,2.0,No,M. Lokwang
+03/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,34,19,4.0,No,A. Ekai
+14/10/2026,lodwar ch ,Turkana West,Pentavalent,fixed,43,28,1.0,No,J. Nakiru
+17/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,74,72,4.0,No,P. Ewoi
+24/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,54,36,3.0,No,S. Achuka
+14/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,28,23,3.0,No,J. Nakiru
+26/10/2026,Lodwar CH,Turkana Central,Pentavalent,outreach,55,16,2.0,Yes,J. Nakiru
+26/10/2026,Katilu HC,Turkana South,Rotavirus,outreach,72,59,2.0,No,J. Nakiru
+03/09/2026,Lokichar HC,Turkana South,Rotavirus,fixed,69,14,2.0,Yes,M. Lokwang
+22/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,25,18,1.0,No,P. Ewoi
+02/10/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,29,20,1.0,No,J. Nakiru
+30/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,outreach,52,39,1.0,No,S. Achuka
+20/09/2026,Lodwar CH,Turkana Central,Polio (bOPV),outreach,74,55,3.0,No,A. Ekai
+28/09/2026,Lokichar HC,Turkana South,PCV,outreach,66,52,3.0,No,M. Lokwang
+02/09/2026,Lorugum HC,Turkana West,Pentavalent,fixed,51,36,1.0,No,P. Ewoi
+10/09/2026,Lokichar HC,Turkana South,Measles-Rubella,outreach,55,37,2.0,No,S. Achuka
+06/10/2026,Lokichar HC,Turkana South,PCV,fixed,70,42,3.0,No,J. Nakiru
+18/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,28,25,4.0,No,P. Ewoi
+16/10/2026,Lorugum HC,Turkana West,Rotavirus,fixed,69,20,2.0,Yes,M. Lokwang
+28/10/2026,Kakuma MD,Turkana West,Pentavalent,fixed,46,29,1.0,No,S. Achuka
+27/09/2026,lodwar ch ,Turkana Central,Polio (bOPV),outreach,51,39,4.0,No,S. Achuka
+27/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,32,18,2.0,No,S. Achuka
+16/09/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,57,29,3.0,No,S. Achuka
+19/09/2026,Lorugum HC,Turkana West,Rotavirus,outreach,69,56,1.0,No,S. Achuka
+12/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),mobile,32,8,3.0,Yes,P. Ewoi
+29/09/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,38,25,2.0,No,A. Ekai
+24/10/2026,Katilu HC,Turkana South,PCV,fixed,61,45,0.0,No,P. Ewoi
+20/10/2026,Katilu HC,Turkana South,PCV,fixed,64,15,1.0,Yes,S. Achuka
+27/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,outreach,62,54,1.0,No,A. Ekai
+24/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,76,34,3.0,No,S. Achuka
+26/09/2026,Katilu HC,Turkana South,Measles-Rubella,outreach,47,33,3.0,No,A. Ekai
+30/09/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,40,38,0.0,No,P. Ewoi
+14/09/2026,Lokichar HC,Turkana South,Measles-Rubella,fixed,27,22,2.0,No,S. Achuka
+02/10/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,21,15,3.0,No,J. Nakiru
+12/10/2026,Lodwar CH,Turkana Central,PCV,fixed,78,64,2.0,No,S. Achuka
+19/10/2026,Lorugum HC,Turkana West,PCV,outreach,43,38,2.0,No,S. Achuka
+06/09/2026,Katilu HC,Turkana South,Rotavirus,fixed,27,21,3.0,No,P. Ewoi
+11/09/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,62,43,4.0,No,A. Ekai
+14/09/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,57,49,2.0,No,P. Ewoi
+20/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,64,38,3.0,No,J. Nakiru
+23/09/2026,Kalokol HC,Turkana Central,PCV,outreach,49,14,1.0,Yes,S. Achuka
+30/10/2026,Kakuma MD,Turkana West,Rotavirus,fixed,36,27,3.0,No,P. Ewoi
+18/09/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,28,16,1.0,No,A. Ekai
+05/10/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,38,32,,No,A. Ekai
+01/09/2026,Kakuma MD,Turkana West,Measles-Rubella,mobile,77,51,3.0,No,P. Ewoi
+15/10/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,54,26,2.0,No,P. Ewoi
+07/10/2026,Lokichar HC,Turkana South,PCV,outreach,74,58,5.0,No,S. Achuka
+05/09/2026,Kakuma MD,Turkana West,Rotavirus,fixed,67,53,2.0,No,A. Ekai
+05/09/2026,Kalokol HC,Turkana Central,Pentavalent,fixed,78,46,1.0,No,S. Achuka
+21/10/2026,Lorugum HC,Turkana West,PCV,mobile,22,19,5.0,No,A. Ekai
+15/10/2026,Lokichar HC,Turkana South,Polio (bOPV),outreach,71,43,2.0,No,S. Achuka
+24/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,70,51,0.0,No,S. Achuka
+07/10/2026,Lodwar CH,Turkana Central,Rotavirus,fixed,41,29,2.0,No,A. Ekai
+23/10/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,52,28,3.0,No,S. Achuka
+09/10/2026,Lokichar HC,Turkana South,Polio (bOPV),mobile,34,31,,No,A. Ekai
+30/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),mobile,21,12,3.0,No,M. Lokwang
+17/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,59,48,2.0,No,S. Achuka
+01/09/2026,Katilu HC,Turkana South,PCV,outreach,29,9,0.0,Yes,S. Achuka
+21/10/2026,Lokichar HC,Turkana South,Rotavirus,mobile,68,55,1.0,No,M. Lokwang
+14/09/2026,Lodwar CH,Turkana Central,Pentavalent,fixed,51,35,1.0,No,S. Achuka
+27/10/2026,Kalokol HC,Turkana Central,PCV,outreach,66,54,4.0,No,A. Ekai
+29/10/2026,Lokichar HC,Turkana South,PCV,mobile,79,39,3.0,No,S. Achuka
+16/10/2026,Kakuma MD,Turkana West,Rotavirus,fixed,77,45,2.0,No,M. Lokwang
+18/09/2026,Kalokol HC,Turkana Central,Rotavirus,mobile,49,38,0.0,No,P. Ewoi
+10/10/2026,Lokichar HC,Turkana South,Pentavalent,outreach,54,48,0.0,No,M. Lokwang
+27/09/2026,Katilu HC,Turkana South,Rotavirus,fixed,65,12,3.0,Yes,A. Ekai
+25/09/2026,Lorugum HC,Turkana West,Rotavirus,outreach,61,55,4.0,No,A. Ekai
+23/10/2026,Kakuma MD,Turkana West,Rotavirus,outreach,62,50,3.0,No,A. Ekai
+21/10/2026,Lokichar HC,Turkana South,Pentavalent,mobile,68,49,2.0,No,M. Lokwang
+22/10/2026,Kalokol HC,Turkana Central,Rotavirus,fixed,21,19,2.0,No,M. Lokwang
+09/10/2026,Kakuma MD,Turkana West,Rotavirus,fixed,43,27,2.0,No,A. Ekai
+17/10/2026,Katilu HC,Turkana South,Polio (bOPV),fixed,29,19,1.0,No,S. Achuka
+07/10/2026,Lorugum HC,Turkana West,Pentavalent,fixed,74,47,1.0,No,M. Lokwang
+27/10/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,29,8,2.0,Yes,J. Nakiru
+02/09/2026,Katilu HC,Turkana South,PCV,mobile,25,21,1.0,No,S. Achuka
+15/09/2026,Lorugum HC,Turkana West,Pentavalent,outreach,72,51,2.0,No,S. Achuka
+29/10/2026,Lokichar HC,Turkana South,Pentavalent,fixed,79,55,2.0,No,M. Lokwang
+21/09/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,23,9,2.0,No,P. Ewoi
+16/09/2026,Kakuma MD,Turkana West,Pentavalent,mobile,77,67,0.0,No,P. Ewoi
+05/10/2026,Kakuma MD,Turkana West,Polio (bOPV),fixed,36,16,1.0,No,A. Ekai
+16/09/2026,Lokichar HC,Turkana South,Pentavalent,fixed,43,29,1.0,No,A. Ekai
+28/10/2026,Kakuma MD,Turkana West,Pentavalent,fixed,48,47,1.0,No,M. Lokwang
+18/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,56,53,3.0,No,J. Nakiru
+22/10/2026,Kakuma MD,Turkana West,Pentavalent,outreach,71,51,0.0,No,J. Nakiru
+28/09/2026,Lodwar CH,Turkana Central,Pentavalent,mobile,23,19,3.0,No,J. Nakiru
+03/09/2026,Lodwar CH,Turkana Central,PCV,fixed,43,36,3.0,No,M. Lokwang
+27/09/2026,Lokichar HC,Turkana South,Measles-Rubella,outreach,54,39,0.0,No,S. Achuka
+16/09/2026,Kakuma MD,Turkana West,Pentavalent,outreach,75,56,3.0,No,P. Ewoi
+10/09/2026,Lodwar CH,Turkana Central,PCV,fixed,79,58,0.0,No,A. Ekai
+27/09/2026,Lorugum HC,Turkana West,Measles-Rubella,fixed,48,40,2.0,No,A. Ekai
+23/10/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,29,5,3.0,Yes,M. Lokwang
+21/09/2026,Kalokol HC,Turkana Central,Rotavirus,mobile,54,11,5.0,Yes,P. Ewoi
+17/09/2026,Kalokol HC,Turkana Central,Rotavirus,mobile,26,5,3.0,Yes,S. Achuka
+07/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,57,48,2.0,No,P. Ewoi
+25/10/2026,Lodwar CH,Turkana Central,Polio (bOPV),fixed,25,5,1.0,Yes,M. Lokwang
+04/10/2026,Lorugum HC,Turkana West,Pentavalent,fixed,40,11,0.0,Yes,A. Ekai
+03/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,27,7,2.0,Yes,M. Lokwang
+11/10/2026,Kakuma MD,Turkana West,Measles-Rubella,outreach,53,35,2.0,No,M. Lokwang
+24/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,48,36,0.0,No,M. Lokwang
+02/09/2026,Katilu HC,Turkana South,Measles-Rubella,outreach,20,10,3.0,No,J. Nakiru
+10/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,58,38,2.0,No,J. Nakiru
+24/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,mobile,69,58,2.0,No,S. Achuka
+14/10/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,73,48,1.0,No,S. Achuka
+11/10/2026,Kalokol HC,Turkana Central,Measles-Rubella,fixed,45,24,3.0,No,J. Nakiru
+10/10/2026,Kakuma MD,Turkana West,Polio (bOPV),outreach,55,47,2.0,No,S. Achuka
+27/10/2026,Lokichar HC,Turkana South,Pentavalent,fixed,30,7,3.0,No,A. Ekai
+06/09/2026,Lokichar HC,Turkana South,PCV,outreach,40,12,1.0,Yes,J. Nakiru
+21/10/2026,Katilu HC,Turkana South,Measles-Rubella,fixed,74,49,0.0,No,A. Ekai
+17/10/2026,Lokichar HC,Turkana South,Measles-Rubella,mobile,30,25,1.0,No,J. Nakiru
+02/10/2026,Lorugum HC,Turkana West,Polio (bOPV),mobile,68,52,2.0,No,J. Nakiru
+14/09/2026,Kakuma MD,Turkana West,Measles-Rubella,fixed,79,18,2.0,Yes,J. Nakiru
+17/09/2026,Kakuma MD,Turkana West,Rotavirus,outreach,20,16,1.0,No,A. Ekai
+20/09/2026,Lokichar HC,Turkana South,Rotavirus,mobile,38,20,2.0,No,P. Ewoi
+13/09/2026,Kalokol HC,Turkana Central,Measles-Rubella,outreach,47,32,1.0,No,S. Achuka
+11/10/2026,Kakuma MD,Turkana West,Polio (bOPV),mobile,36,28,1.0,No,M. Lokwang
+18/09/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,56,36,3.0,No,S. Achuka
+28/10/2026,Kakuma MD,Turkana West,Pentavalent,outreach,52,39,3.0,No,S. Achuka
+03/09/2026,Kakuma MD,Turkana West,PCV,fixed,51,28,1.0,No,P. Ewoi
+18/09/2026,Lorugum HC,Turkana West,Polio (bOPV),fixed,56,42,4.0,No,M. Lokwang
+19/10/2026,Katilu HC,Turkana South,PCV,mobile,22,14,4.0,No,M. Lokwang
+28/09/2026,Lodwar CH,Turkana Central,Rotavirus,mobile,71,61,1.0,No,S. Achuka
+25/10/2026,Lorugum HC,Turkana West,PCV,outreach,57,13,2.0,Yes,S. Achuka
+09/10/2026,Kakuma MD,Turkana West,Pentavalent,outreach,32,15,1.0,No,P. Ewoi
+03/10/2026,Lorugum HC,Turkana West,Polio (bOPV),mobile,69,50,1.0,No,P. Ewoi
+27/10/2026,Katilu HC,Turkana South,PCV,fixed,52,46,2.0,No,A. Ekai
+11/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,29,8,5.0,Yes,P. Ewoi
+06/09/2026,Kakuma MD,Turkana West,Polio (bOPV),mobile,69,26,1.0,No,M. Lokwang
+27/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,75,64,1.0,No,S. Achuka
+15/09/2026,lodwar ch ,Turkana West,Measles-Rubella,fixed,49,43,3.0,No,P. Ewoi
+27/10/2026,Lokichar HC,Turkana South,Pentavalent,outreach,70,34,0.0,No,M. Lokwang
+12/09/2026,Katilu HC,Turkana South,Pentavalent,outreach,48,34,0.0,No,J. Nakiru
+19/09/2026,Lorugum HC,Turkana West,Polio (bOPV),mobile,48,33,1.0,No,S. Achuka
+17/09/2026,Katilu HC,Turkana South,Polio (bOPV),mobile,58,30,2.0,No,S. Achuka
+07/10/2026,Katilu HC,Turkana South,Measles-Rubella,outreach,25,18,1.0,No,J. Nakiru
+12/10/2026,Kalokol HC,Turkana Central,Polio (bOPV),outreach,69,45,1.0,No,S. Achuka
+07/09/2026,Lorugum HC,Turkana West,Rotavirus,fixed,34,32,2.0,No,M. Lokwang
+20/09/2026,Kakuma MD,Turkana West,Measles-Rubella,mobile,60,29,2.0,No,P. Ewoi
+20/10/2026,Katilu HC,Turkana South,Pentavalent,fixed,25,10,1.0,No,S. Achuka
+06/09/2026,Kalokol HC,Turkana Central,Rotavirus,outreach,46,31,2.0,No,J. Nakiru
+12/10/2026,Lorugum HC,Turkana West,Polio (bOPV),outreach,44,30,2.0,No,A. Ekai
+27/09/2026,Lodwar CH,Turkana Central,Measles-Rubella,fixed,51,34,3.0,No,M. Lokwang
+10/09/2026,Lokichar HC,Turkana South,Measles-Rubella,outreach,55,37,2.0,No,S. Achuka
+06/09/2026,Katilu HC,Turkana South,Pentavalent,fixed,37,30,5.0,No,P. Ewoi
+21/09/2026,Kakuma MD,Turkana West,Pentavalent,mobile,76,43,2.0,No,S. Achuka
+25/09/2026,Lorugum HC,Turkana West,Pentavalent,outreach,41,28,5.0,No,S. Achuka
+15/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,43,41,2.0,No,S. Achuka
+21/10/2026,Katilu HC,Turkana South,Measles-Rubella,outreach,26,18,2.0,No,J. Nakiru
+02/09/2026,Kalokol HC,Turkana Central,Polio (bOPV),fixed,62,43,3.0,No,A. Ekai

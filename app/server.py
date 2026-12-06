@@ -55,8 +55,30 @@ matplotlib.rcParams.update({
     "xtick.color": "#5d5d5d", "ytick.color": "#5d5d5d", "axes.spines.top": False, "axes.spines.right": False,
     "axes.prop_cycle": cycler(color=["#3c66bf", "#10a37f", "#e8710a", "#a142f4", "#d93025", "#8f8f8f", "#b6c8ee", "#0d0d0d"]),
     "grid.color": "#ececec", "legend.frameon": False, "font.size": 10,
-    "font.family": ["DejaVu Sans"],
+    "font.family": ["DejaVu Sans"], "date.converter": "concise",  # short date ticks that do not overlap
 })
+# the scripts save at 80 dpi; save at twice that and let the page show it at the same size
+import matplotlib.figure  # noqa: E402
+CHART_DPI = 160
+_savefig = matplotlib.figure.Figure.savefig
+def _sharp_savefig(self, *a, **kw):
+    kw["dpi"] = max(kw.get("dpi") or 0, CHART_DPI)
+    return _savefig(self, *a, **kw)
+matplotlib.figure.Figure.savefig = _sharp_savefig
+
+UNIT_WORDS = {"pct": "%", "ksh": "KSh", "usd": "USD", "kes": "KES", "id": "ID", "km": "km", "kg": "kg", "ha": "ha"}
+
+
+def readable_names(columns):
+    """{column: readable label} for the run only: total_ksh -> total KSh, fat_pct -> fat %. Skipped on any clash."""
+    out = {}
+    for c in columns:
+        words = [UNIT_WORDS.get(w.lower(), w) for w in re.split(r"[_]+", str(c)) if w]
+        out[c] = " ".join(words) if words else str(c)
+    labels = list(out.values())
+    if len(set(labels)) < len(labels):  # every column is renamed at once, so only labels can clash
+        return {c: c for c in columns}
+    return out
 lock = threading.Lock()
 t0 = time.perf_counter()
 mods = load_library(EDA / "scripts")
@@ -199,9 +221,11 @@ def table_json(t):
 def run_script(name, sid, params):
     df = files[name]["df"]; d = OUT / uuid.uuid4().hex[:12]; d.mkdir()
     os.environ["EDA_OUT"] = str(d)
+    nice = readable_names(df.columns)  # the text, chart and table say "fat %", the details keep fat_pct
+    rn = lambda v: nice.get(v, v) if isinstance(v, str) else [nice.get(x, x) if isinstance(x, str) else x for x in v] if isinstance(v, list) else v
     t = time.perf_counter()
     try:
-        out = mods[sid].run(df, **params); err = None
+        out = mods[sid].run(df.rename(columns=nice), **{k: rn(v) for k, v in params.items()}); err = None
     except ValueError as e:
         out, err = {}, str(e)
     except Exception as e:  # noqa: BLE001

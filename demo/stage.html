@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ask your data demo stage</title>
+<style>
+  /* the chat page's own tokens (eda/app/index.html, light theme) */
+  :root {
+    --bg: #fcfcfc; --rail: #f9f9f9; --surface: #ffffff; --hover: #ececec; --text: #0d0d0d; --text-2: #5d5d5d; --text-3: #8f8f8f;
+    --line-2: rgba(13,13,13,.05); --accent: #3c66bf; --code: #f4f4f4;
+    --composer-shadow: 0 0 0 1px rgba(0,0,0,.06), 0 2px 8px rgba(0,0,0,.04), 0 4px 80px 8px rgba(0,0,0,.024);
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1536px; height: 864px; overflow: hidden; background: var(--bg); color: var(--text);
+    font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  #app { position: absolute; left: 0; top: 0; width: 1152px; height: 864px; border: 0; }
+  #panel { position: absolute; left: 1152px; top: 0; width: 384px; height: 864px; background: var(--rail); border-left: 1px solid var(--line-2);
+    display: flex; flex-direction: column; padding: 0 16px 10px; }
+  .head { height: 56px; flex: none; display: flex; align-items: center; gap: 10px; padding: 0 4px; }
+  .head .ic { width: 32px; height: 32px; border-radius: 10px; background: var(--surface); box-shadow: var(--composer-shadow); display: grid; place-items: center; }
+  .head svg { width: 18px; height: 18px; fill: none; stroke: var(--text); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .head b { font-size: 14px; font-weight: 600; line-height: 18px; display: block; }
+  .head small { font-size: 12px; color: var(--text-3); line-height: 16px; }
+  .photo { flex: none; align-self: center; background: var(--surface); border-radius: 20px; box-shadow: var(--composer-shadow); padding: 8px; }
+  .photo img { display: block; width: 222px; height: auto; border-radius: 14px; }
+  .timer { flex: none; margin-top: 12px; background: var(--surface); border-radius: 24px; box-shadow: var(--composer-shadow); padding: 12px 18px 12px; }
+  .tlabel { display: flex; align-items: center; gap: 8px; font-size: 13px; line-height: 18px; color: var(--text-3); }
+  .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--text); display: none; animation: pulse 1s ease-in-out infinite; }
+  .timer.run .pulse { display: block; }
+  @keyframes pulse { 50% { transform: scale(.6); opacity: .5; } }
+  .tnum { font-size: 34px; line-height: 42px; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; margin-top: 2px; }
+  .tnum small { font-size: 18px; font-weight: 500; color: var(--text-2); margin-left: 4px; letter-spacing: 0; }
+  .timer.idle .tnum { color: var(--text-3); }
+  .parts { display: flex; flex-wrap: nowrap; gap: 5px; margin-top: 6px; min-height: 24px; }
+  .parts span { white-space: nowrap; flex: none; font-size: 12px; line-height: 16px; color: var(--text-2); background: var(--code); border-radius: 8px; padding: 4px 7px; font-variant-numeric: tabular-nums; }
+  .parts span b { font-weight: 600; color: var(--text); }
+  #steps { flex: none; margin-top: 12px; display: flex; flex-direction: column; gap: 2px; }
+  .step { display: flex; align-items: center; gap: 10px; min-height: 38px; padding: 0 10px; border-radius: 10px; font-size: 14px; color: var(--text-3); transition: background .3s, color .3s; }
+  .step i { flex: none; width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid currentColor; display: grid; place-items: center; font: 600 11px/1 inherit; font-style: normal; }
+  .step.on { background: var(--hover); color: var(--text); }
+  .step.on i { background: var(--text); border-color: var(--text); color: #fff; }
+  .step.done { color: var(--text-2); }
+  #note { flex: none; min-height: 40px; margin-top: 8px; padding: 0 10px; font-size: 14px; line-height: 20px; color: var(--text-2); opacity: 0; transition: opacity .3s; }
+  #foot { margin-top: auto; text-align: center; font-size: 12px; line-height: 16px; color: var(--text-3); }
+  #dot { position: absolute; left: 576px; top: 950px; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%;
+    background: rgba(60,102,191,.35); border: 2px solid rgba(60,102,191,.9); z-index: 10; pointer-events: none; transition: left .45s ease, top .45s ease, transform .15s; }
+</style>
+</head>
+<body>
+<iframe id="app" title="Ask your data"></iframe>
+<aside id="panel">
+  <div class="head">
+    <span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg></span>
+    <span><b>Coralboard SL</b><small>Synaptics SL2619 · NPU · offline</small></span>
+  </div>
+  <div class="photo"><img src="board.jpg" alt="Coralboard SL"></div>
+  <div class="timer idle" id="timer">
+    <div class="tlabel"><span class="pulse"></span><span id="tlabel">Time on the board</span></div>
+    <div class="tnum" id="tnum">0.00<small>s</small></div>
+    <div class="parts" id="parts"></div>
+  </div>
+  <div id="steps">
+    <div class="step" data-n="1"><i>1</i>Add a CSV or Excel file</div>
+    <div class="step" data-n="2"><i>2</i>Look at the rows</div>
+    <div class="step" data-n="3"><i>3</i>Ask in plain words</div>
+  </div>
+  <p id="note"></p>
+  <div id="foot"></div>
+</aside>
+<div id="dot"></div>
+<script>
+  const $ = id => document.getElementById(id);
+  let t0 = 0, raf = 0;
+  const show = ms => { $("tnum").innerHTML = `${(ms / 1000).toFixed(2)}<small>s</small>`; };
+  window.stage = {
+    step(n) { document.querySelectorAll(".step").forEach(s => { const k = +s.dataset.n; s.classList.toggle("on", k === n); s.classList.toggle("done", k < n); }); },
+    note(t) { $("note").style.opacity = t ? 1 : 0; if (t) $("note").textContent = t; },
+    point(x, y) { $("dot").style.left = x + "px"; $("dot").style.top = y + "px"; },
+    press() { $("dot").style.transform = "scale(.7)"; setTimeout(() => $("dot").style.transform = "", 160); },
+    // a live stopwatch, started the moment the click lands and stopped when the answer is on screen
+    timerStart(label) {
+      $("timer").className = "timer run"; $("tlabel").textContent = label; $("parts").replaceChildren(); t0 = performance.now();
+      const tick = () => { show(performance.now() - t0); raf = requestAnimationFrame(tick); }; tick();
+    },
+    timerStop(label, parts) {
+      cancelAnimationFrame(raf); show(performance.now() - t0); $("timer").className = "timer"; $("tlabel").textContent = label;
+      $("parts").replaceChildren(...parts.map(([k, ms]) => { const s = document.createElement("span"); s.innerHTML = `${k} <b>${typeof ms === "string" ? ms : ms >= 1000 ? (ms / 1000).toFixed(2) + " s" : Math.round(ms) + " ms"}</b>`; return s; }));
+    },
+  };
+  const q = new URLSearchParams(location.search);
+  $("foot").textContent = q.get("speed") && q.get("speed") !== "1" ? `Video at ${q.get("speed")}x speed. The times are real.` : "Real time.";
+  $("app").src = q.get("app");
+</script>
+</body>
+</html>

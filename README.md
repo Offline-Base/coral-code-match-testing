@@ -26,6 +26,37 @@ captions and the blue tap marker are added for the video only. In order, it show
 7. The raw rows, searched and sorted.
 8. Dark mode.
 
+The phone video predates the answer formatting described under Notes.
+
+### Laptop demos
+
+<p align="center"><img src="demo/laptop/poster.jpg" width="720" alt="Laptop demo: the chat on the left, the board and a timer on the right"></p>
+
+Four videos, recorded on 2026-12-06. Each is about 21 s at 1920x1080 and plays at 1.5x. Each one
+uploads a file, shows the rows, then asks one question. The right quarter shows the board, the
+steps and a timer. The timer counts in real time from the click to the answer on screen, then
+shows the board's own split. Because the video plays at 1.5x, the digits tick faster than real
+time, but the numbers are real.
+
+| Video | File | Question | Question to answer | Read, match, run |
+|---|---|---|---|---|
+| [`1-school.mp4`](demo/laptop/1-school.mp4) | `school_term3_results.xlsx` | Do school meals raise maths scores? | 1.57 s | 403 ms, 250 ms, 828 ms |
+| [`2-shop.mp4`](demo/laptop/2-shop.mp4) | `duka_sales_jul_nov.xlsx` | Monthly trend of total sales | 1.93 s | 406 ms, 304 ms, 1.20 s |
+| [`3-milk.mp4`](demo/laptop/3-milk.mp4) | `milk_cooperative_deliveries.csv` | Average fat percentage by breed | 1.79 s | 408 ms, 307 ms, 1.00 s |
+| [`4-vaccines.mp4`](demo/laptop/4-vaccines.mp4) | `vaccination_campaign_turkana.csv` | Are there problems in this data? | 1.17 s | 404 ms, 376 ms, 289 ms |
+
+- **Chosen questions:** these were tried first through the API. Plain first attempts on the
+  same files often went wrong on shares, rates and yes/no columns ("Share of broken water points
+  by type" ran a missing-values script).
+- **Sample files:** they are in `demo/samples/` and are synthetic, made by `make_samples.py`.
+  Each has a few blanks and duplicate rows, and some built-in links: meals and maths, distance
+  and attendance, breed and fat.
+- **Known bug:** the vaccination file's dates are written day first (28/09/2026), and the data
+  check reports 682 of them as unreadable.
+- **Recording it again:** `demo/record_panel.js` drives `demo/stage.html`, which frames the app
+  next to a side panel. The panel needs a `board.jpg` beside `stage.html`. It is not in this
+  repo because the image used includes Synaptics' marketing artwork.
+
 ## How it works
 
 1. The board embeds the question with EmbeddingGemma-2 on the NPU (about 0.41 s).
@@ -126,5 +157,10 @@ python i18n_eval.py vectors.npz i18n_vectors.npz > i18n.json
 - **The page:** it copies the look of the ChatGPT web chat, but not its name or logo. The icons
   are from Lucide (ISC, see `NOTICE`).
 - **One NPU job at a time:** the server holds a lock around each question.
+- **Answers:** while a script runs, columns get readable names ("total_ksh" becomes "total KSh",
+  "fat_pct" becomes "fat %"). The details line keeps the real column names. The page trims
+  numbers to three significant figures and shows the first sentence as a lead with the rest as
+  bullets. Charts are saved at 160 dpi, shown at their normal size, with short date labels. The
+  sharper charts add about 0.1 s per run.
 - **Uploads:** CSV (sniffed separator) or `.xlsx` up to 20 MB. Each sheet becomes a file, stored
   on the board as CSV.
