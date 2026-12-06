@@ -1,0 +1,2509 @@
+visit_date,patient_id,age,sex,district,diagnosis,temperature_c,weight_kg,systolic_bp,wait_minutes,referred,outcome
+2024-08-09,889,27,M,Kibera,Hypertension,36.7,40.4,159.0,32.0,yes,Referred
+2024-11-05,545,17,F,Mathare,Hypertension,36.2,11.0,172.0,16.0,no,Treated
+2025-01-05,138,57,F,Kisumu,Diabetes,37.4,49.8,135.0,52.0,no,Treated
+2024-10-08,382,29,F,Kibera,Malaria,38.1,40.2,125.0,23.0,no,Treated
+2024-10-21,937,32,F,Nakuru,Diarrhoea,37.0,26.6,129.0,43.0,no,Follow-up
+2025-01-08,753,73,F,Kisumu,Diabetes,37.1,88.9,164.0,5.0,no,Treated
+2025-08-18,913,13,F,Mathare,Antenatal check,36.3,26.4,124.0,2.0,yes,Treated
+2025-02-22,1412,8,M,Kisumu,Diarrhoea,36.5,26.9,135.0,42.0,no,Referred
+2025-05-10,1751,35,M,Kisumu,Respiratory infection,36.5,58.3,126.0,66.0,no,Follow-up
+2025-04-07,1077,9,F,Nakuru,Respiratory infection,36.8,6.7,128.0,18.0,no,Treated
+2024-04-01,1658,13,F,Mathare,Respiratory infection,37.5,24.6,138.0,31.0,no,Treated
+2024-04-03,1141,6,F,Kibera,Diabetes,37.1,6.7,125.0,12.0,no,Treated
+2024-03-25,257,67,F,Kisumu,Malaria,39.0,75.8,136.0,124.0,no,Treated
+2024-12-19,869,71,F,Nakuru,Hypertension,36.9,93.1,184.0,3.0,no,Treated
+2025-02-26,117,41,F,Kibera,Antenatal check,37.1,62.3,118.0,11.0,no,Treated
+2025-06-25,1266,20,F,Eldoret,Injury,37.1,33.3,127.0,19.0,no,Treated
+2024-12-13,1471,54,M,Mathare,Hypertension,37.5,57.8,156.0,38.0,no,Treated
+2025-04-24,128,6,M,Nakuru,Malaria,39.2,,91.0,11.0,no,Treated
+2025-01-07,281,32,F,Kibera,Diarrhoea,37.7,48.6,143.0,14.0,no,Treated
+2025-06-01,218,34,F,Mathare,Diarrhoea,37.6,51.0,,33.0,no,Treated
+2024-08-11,1378,42,F,Eldoret,Injury,,48.5,110.0,85.0,no,Treated
+2025-08-02,424,40,F,Nakuru,Respiratory infection,37.2,45.6,,45.0,no,Treated
+2024-07-22,663,9,F,Eldoret,Injury,37.5,3.7,140.0,27.0,no,Follow-up
+2024-10-03,1045,16,M,Mathare,Respiratory infection,37.0,20.5,131.0,16.0,no,Treated
+2025-04-23,563,9,M,Mathare,Respiratory infection,36.7,18.7,118.0,46.0,no,Treated
+2024-05-24,787,48,M,Kisumu,Injury,37.2,61.7,138.0,35.0,yes,Follow-up
+2025-06-02,1070,7,F,Mathare,Injury,37.9,2.0,119.0,9.0,yes,Treated
+2024-10-01,726,21,F,Kibera,Respiratory infection,36.7,26.5,127.0,39.0,no,Left before seen
+2025-04-07,1715,5,F,Mathare,Injury,36.5,16.5,136.0,42.0,no,Treated
+2024-09-26,1042,44,M,Kisumu,Diarrhoea,37.5,55.8,126.0,5.0,no,Treated
+2024-07-05,1424,11,F,Mathare,Injury,36.9,18.4,127.0,0.0,no,Treated
+2024-08-24,656,21,F,eldoret,Respiratory infection,35.9,23.2,138.0,48.0,no,Referred
+2024-07-29,193,9,M,Kibera,Diabetes,36.9,18.1,128.0,34.0,no,Treated
+2024-12-12,177,30,F,Eldoret,Diabetes,36.4,44.7,138.0,11.0,no,Treated
+2024-03-01,1771,36,F,Mathare,Injury,36.0,63.6,141.0,27.0,no,Treated
+2024-08-12,1108,66,M,Kisumu,Antenatal check,37.3,85.0,146.0,80.0,no,Treated
+2024-12-05,1616,16,M,Mathare,Antenatal check,,27.1,137.0,72.0,no,Referred
+2025-01-10,513,94,M,Mathare,Diabetes,37.3,97.2,167.0,47.0,yes,Left before seen
+2024-08-09,99,17,M,Nakuru,Injury,37.7,29.4,140.0,19.0,no,Treated
+2025-02-06,334,21,F,Eldoret,Respiratory infection,36.5,36.9,123.0,29.0,yes,Treated
+2024-11-19,177,17,F,Kisumu,Hypertension,36.4,23.3,152.0,23.0,no,Treated
+2024-04-09,911,23,F,Mathare,Malaria,39.1,32.4,131.0,30.0,no,Treated
+2024-09-22,1295,31,F,Kisumu,Antenatal check,36.5,37.4,156.0,172.0,no,Treated
+2024-08-05,927,21,M,Kisumu,Injury,37.4,36.0,128.0,14.0,no,Treated
+2024-07-26,811,26,M,Kibera,Diarrhoea,36.9,49.3,118.0,108.0,no,Treated
+2025-01-15,1226,11,F,Mathare,Diarrhoea,37.7,28.6,122.0,48.0,no,Treated
+2024-04-24,17,33,F,mathare,Malaria,40.0,51.5,141.0,118.0,no,Follow-up
+2024-07-16,1417,14,F,Mathare,Diabetes,36.6,16.7,118.0,11.0,no,Treated
+2024-12-14,1484,22,F,Nakuru,Diarrhoea,37.2,46.1,87.0,26.0,no,Treated
+2024-09-27,1456,18,F,kibera,Malaria,38.4,33.2,116.0,10.0,no,Referred
+2024-09-26,7,39,M,Nakuru,Injury,37.4,62.8,117.0,80.0,no,Follow-up
+2024-08-03,871,20,M,Kisumu,Diabetes,37.1,16.6,134.0,26.0,yes,Treated
+2025-07-17,696,9,M,Nakuru,Diarrhoea,37.1,21.9,116.0,6.0,no,Treated
+2024-10-03,635,16,M,Eldoret,Malaria,38.9,33.8,116.0,11.0,no,Treated
+2024-07-25,940,15,F,Kisumu,Respiratory infection,37.1,12.8,134.0,19.0,yes,Treated
+2025-05-17,1311,46,M,Mathare,Diarrhoea,37.4,63.9,148.0,110.0,no,Treated
+2024-03-04,221,8,F,Kisumu,Diarrhoea,37.1,22.0,123.0,4.0,no,Treated
+2025-07-30,276,79,M,Eldoret,Malaria,38.8,93.0,152.0,77.0,yes,Follow-up
+2024-11-28,428,67,F,Eldoret,Antenatal check,37.3,78.5,152.0,14.0,no,Treated
+2024-11-08,930,9,F,Nakuru,Hypertension,36.7,18.4,111.0,2.0,no,Left before seen
+2025-05-04,1232,8,F,Nakuru,Malaria,,21.2,,95.0,no,Treated
+2024-04-22,1751,18,F,Mathare,Diabetes,37.4,39.1,116.0,3.0,no,Treated
+2024-08-17,642,12,F,Kibera,Diarrhoea,36.7,10.7,135.0,10.0,no,Treated
+2024-06-13,1422,10,F,Eldoret,Respiratory infection,37.2,22.4,117.0,38.0,yes,Referred
+2025-02-16,1750,7,F,Nakuru,Malaria,38.6,14.8,116.0,23.0,no,Referred
+2025-01-14,709,15,F,Mathare,Diarrhoea,37.4,28.6,136.0,6.0,no,Referred
+2024-05-19,1519,13,F,Eldoret,Hypertension,36.5,10.4,142.0,18.0,yes,Treated
+2024-04-06,1451,55,F,Mathare,Malaria,39.6,50.0,146.0,14.0,no,Follow-up
+2025-05-21,584,7,F,Nakuru,Respiratory infection,37.2,10.9,103.0,9.0,no,Treated
+2025-04-06,1310,35,F,Kibera,Malaria,39.1,44.6,142.0,27.0,no,Treated
+2024-08-15,1323,70,F,Kibera,Malaria,38.9,80.2,151.0,15.0,no,Treated
+2024-06-17,744,28,F,Mathare,Malaria,38.5,34.7,135.0,7.0,no,Treated
+2025-03-15,1021,5,F,Kibera,Diarrhoea,36.9,,106.0,2.0,no,Treated
+2025-04-22,148,7,F,Nakuru,Respiratory infection,36.7,5.7,104.0,5.0,no,Treated
+2025-07-25,264,34,F,Mathare,Antenatal check,37.4,62.7,141.0,73.0,yes,Referred
+2025-02-02,78,52,F,Eldoret,Diarrhoea,37.4,51.8,155.0,7.0,no,Treated
+2024-08-12,505,9,M,Kisumu,Diarrhoea,36.7,23.3,129.0,61.0,no,Treated
+2025-05-31,918,19,F,Kisumu,Diabetes,37.7,20.1,136.0,,no,Treated
+2025-04-28,1707,20,F,Eldoret,Hypertension,37.0,33.0,156.0,1.0,no,Left before seen
+2024-12-26,1444,34,F,Kibera,Respiratory infection,36.8,50.8,128.0,,no,Treated
+2024-08-13,1108,10,F,eldoret,Antenatal check,37.2,2.3,91.0,114.0,no,Treated
+2024-07-26,1389,25,F,Eldoret,Respiratory infection,36.7,36.4,120.0,15.0,no,Treated
+2024-05-13,931,20,F,Kibera,Diarrhoea,37.0,32.7,135.0,174.0,no,Treated
+2024-08-05,1496,33,M,Kisumu,Hypertension,,66.5,152.0,24.0,yes,Treated
+2025-01-14,221,28,F,nakuru,Respiratory infection,37.2,41.2,125.0,59.0,no,Treated
+2025-07-26,1697,29,M,Nakuru,Respiratory infection,37.3,37.3,,55.0,no,Treated
+2024-04-25,1510,39,F,Kibera,Malaria,37.6,58.3,157.0,74.0,no,Treated
+2024-06-28,319,9,F,Nakuru,Respiratory infection,36.1,8.0,,50.0,no,Follow-up
+2025-01-13,882,2,M,Nakuru,Hypertension,36.6,15.7,138.0,64.0,yes,Left before seen
+2024-07-16,208,46,F,Mathare,Diabetes,36.5,63.2,107.0,95.0,no,Treated
+2024-03-31,1313,57,F,Mathare,Diarrhoea,36.5,67.6,113.0,208.0,no,Treated
+2024-07-15,776,35,M,Kibera,Injury,37.0,49.5,122.0,11.0,no,Follow-up
+2024-05-23,306,25,M,Mathare,Hypertension,37.3,33.7,160.0,88.0,no,Treated
+2025-01-01,183,71,F,Kisumu,Respiratory infection,36.8,93.5,149.0,43.0,no,Treated
+2025-01-09,620,29,M,Kibera,Respiratory infection,36.9,34.4,122.0,31.0,no,Referred
+2025-02-07,666,85,F,Eldoret,Malaria,39.0,103.8,136.0,77.0,no,Follow-up
+2025-04-22,1576,16,F,Eldoret,Respiratory infection,36.3,36.6,120.0,61.0,no,Treated
+2025-05-22,1439,30,F,Kibera,Injury,37.5,45.2,140.0,12.0,no,Treated
+2024-03-24,1045,8,F,Kisumu,Diabetes,37.4,16.4,119.0,33.0,no,Treated
+2025-02-11,942,15,M,Kisumu,Malaria,37.4,27.9,121.0,1.0,no,Treated
+2025-07-31,1635,61,F,Nakuru,Diabetes,37.7,74.7,151.0,32.0,no,Follow-up
+2025-05-12,1210,25,F,kisumu,Malaria,38.9,32.5,107.0,43.0,no,Treated
+2025-03-15,90,84,M,Kibera,Antenatal check,36.8,112.8,118.0,72.0,no,Treated
+2024-12-24,113,8,M,Kisumu,Hypertension,37.1,13.1,156.0,14.0,no,Treated
+2024-10-07,440,5,M,Kisumu,Respiratory infection,36.7,12.6,,81.0,no,Treated
+2025-05-16,1688,5,F,Eldoret,Injury,36.3,,105.0,14.0,no,Treated
+2024-07-07,336,2,M,Kibera,Malaria,39.0,13.2,106.0,36.0,no,Left before seen
+2024-07-11,1184,42,F,Mathare,Malaria,37.8,30.9,135.0,75.0,no,Treated
+2024-04-18,1614,17,F,Eldoret,Respiratory infection,37.8,32.0,111.0,36.0,no,Treated
+2024-09-25,1436,25,M,Mathare,Respiratory infection,37.0,53.8,126.0,15.0,yes,Treated
+2024-08-04,1372,66,F,Nakuru,Malaria,39.5,75.9,141.0,25.0,no,Treated
+2024-07-22,400,13,F,kibera,Hypertension,35.9,20.1,140.0,132.0,no,Follow-up
+2024-08-13,1294,12,F,Kibera,Respiratory infection,36.7,16.8,123.0,5.0,no,Treated
+2024-06-05,1669,56,F,Kisumu,Respiratory infection,36.3,53.4,131.0,13.0,no,Treated
+2024-11-01,1441,14,M,Eldoret,Diarrhoea,36.8,21.5,133.0,62.0,no,Treated
+2025-07-14,1508,19,F,Eldoret,Diabetes,37.7,38.1,138.0,1.0,yes,Treated
+2024-05-01,103,23,F,Eldoret,Hypertension,36.3,31.6,140.0,38.0,no,Referred
+2024-11-14,444,26,M,Kibera,Injury,37.6,36.1,145.0,45.0,no,Treated
+2025-08-12,9,22,F,Kibera,Malaria,37.6,24.8,147.0,9.0,no,Treated
+2024-12-10,1419,15,M,Kisumu,Malaria,39.0,33.6,130.0,51.0,no,Treated
+2025-04-12,339,39,F,Mathare,Injury,36.9,40.5,158.0,31.0,no,Treated
+2024-11-15,1200,19,F,Kibera,Diabetes,37.5,40.0,136.0,2.0,yes,Follow-up
+2024-10-17,1559,56,F,Eldoret,Malaria,39.2,69.5,146.0,147.0,no,Treated
+2024-07-13,853,65,F,Eldoret,Diarrhoea,36.2,99.7,156.0,15.0,no,Treated
+2025-02-24,1582,15,F,Nakuru,Diarrhoea,37.1,28.6,110.0,1.0,yes,Treated
+2025-06-13,1310,7,M,Mathare,Malaria,38.9,26.5,141.0,67.0,yes,Treated
+2024-09-25,404,7,F,eldoret,Injury,36.3,32.7,87.0,52.0,yes,Treated
+2025-01-23,1521,9,F,Kibera,Respiratory infection,36.9,17.2,113.0,15.0,no,Treated
+2025-07-03,1246,78,F,Nakuru,Diarrhoea,36.7,99.4,130.0,25.0,no,Treated
+2024-12-05,496,40,M,Kisumu,Diarrhoea,36.5,41.1,139.0,88.0,no,Follow-up
+2025-04-02,1221,31,M,Mathare,Injury,36.2,43.1,134.0,23.0,no,Treated
+2024-08-01,336,21,M,Mathare,Hypertension,36.8,27.5,142.0,28.0,no,Treated
+2024-10-08,1120,34,F,Kibera,Diarrhoea,37.4,47.8,123.0,118.0,no,Follow-up
+2025-01-31,1745,41,F,Mathare,Antenatal check,37.6,54.5,133.0,19.0,no,Treated
+2025-02-10,1321,7,F,Nakuru,Diarrhoea,37.7,12.7,94.0,45.0,no,Treated
+2024-12-26,622,46,F,Kibera,Hypertension,36.6,62.8,152.0,33.0,no,Treated
+2024-09-22,1225,6,F,Kibera,Diarrhoea,36.5,6.1,114.0,39.0,no,Referred
+2025-06-02,56,26,M,Nakuru,Malaria,38.9,38.2,135.0,21.0,no,Follow-up
+2025-02-03,1231,14,M,Mathare,Injury,36.7,,126.0,4.0,yes,Follow-up
+2024-03-06,1509,17,F,Nakuru,Malaria,38.6,27.1,130.0,55.0,no,Treated
+2024-12-26,770,14,F,Kisumu,Hypertension,35.8,26.7,145.0,23.0,no,Follow-up
+2025-01-28,19,12,F,Mathare,Antenatal check,36.8,20.4,134.0,2.0,no,Treated
+2024-05-03,468,23,M,Kisumu,Hypertension,37.3,29.2,157.0,7.0,no,Referred
+2024-05-31,687,50,F,Eldoret,Hypertension,36.1,67.4,156.0,17.0,no,Treated
+2025-01-05,933,14,F,Eldoret,Malaria,39.8,7.5,114.0,10.0,no,Treated
+2024-07-26,569,23,F,Kibera,Diarrhoea,37.0,32.7,145.0,7.0,no,Treated
+2024-08-05,253,13,F,Kibera,Malaria,38.2,30.0,120.0,37.0,no,Treated
+2025-04-28,1209,16,M,Nakuru,Hypertension,37.6,23.9,155.0,102.0,no,Treated
+2025-01-14,1688,16,F,Mathare,Diarrhoea,37.5,20.1,112.0,68.0,no,Treated
+2025-04-14,1612,47,M,Eldoret,Diabetes,36.7,65.6,139.0,33.0,no,Treated
+2024-10-20,1036,12,F,Kisumu,Respiratory infection,37.0,6.6,112.0,7.0,yes,Treated
+2024-05-20,278,7,F,Mathare,Injury,36.8,13.5,124.0,27.0,no,Left before seen
+2024-03-09,1551,10,F,Eldoret,Antenatal check,36.0,19.5,122.0,22.0,no,Follow-up
+2024-04-14,253,12,F,Kisumu,Respiratory infection,36.3,20.4,113.0,54.0,no,Treated
+2024-07-02,47,81,M,Mathare,Injury,37.6,105.0,130.0,14.0,no,Left before seen
+2025-07-04,5,11,M,Eldoret,Injury,37.3,10.9,109.0,82.0,no,Treated
+2024-07-22,1628,24,F,Kibera,Diarrhoea,36.0,22.4,125.0,64.0,no,Follow-up
+2025-07-19,1257,2,M,Mathare,Injury,37.1,14.0,111.0,20.0,no,Treated
+2024-05-01,423,22,F,kisumu,Injury,36.7,30.8,110.0,151.0,no,Follow-up
+2024-06-26,9,53,F,Nakuru,Diarrhoea,36.1,75.0,123.0,22.0,no,Treated
+2024-11-09,512,55,M,Kisumu,Respiratory infection,38.0,72.2,140.0,77.0,no,Treated
+2025-03-13,5,30,F,Kisumu,Malaria,39.1,29.6,127.0,0.0,no,Treated
+2024-08-13,1773,28,F,Kisumu,Malaria,38.2,24.8,133.0,97.0,no,Treated
+2024-05-20,578,95,F,Kibera,Respiratory infection,36.2,109.9,153.0,32.0,no,Treated
+2024-07-21,810,57,F,mathare,Respiratory infection,38.2,80.0,,3.0,yes,Follow-up
+2025-02-10,1565,32,M,Kisumu,Diabetes,36.4,31.8,117.0,17.0,no,Treated
+2025-05-17,952,18,F,Eldoret,Respiratory infection,37.3,26.7,105.0,16.0,no,Treated
+2024-11-20,255,15,M,Kisumu,Respiratory infection,36.8,35.9,111.0,46.0,no,Referred
+2024-03-08,4,20,F,Mathare,Respiratory infection,35.8,24.2,126.0,20.0,no,Referred
+2025-03-05,761,21,F,Nakuru,Hypertension,37.3,44.1,147.0,2.0,no,Left before seen
+2025-02-05,37,15,M,Mathare,Malaria,40.1,6.8,115.0,37.0,no,Treated
+2024-07-08,1605,21,M,Nakuru,Malaria,39.4,32.4,122.0,95.0,no,Treated
+2024-08-09,1785,10,M,Kisumu,Diarrhoea,37.0,14.3,109.0,22.0,no,Treated
+2025-01-11,818,24,M,Nakuru,Diabetes,36.6,46.1,131.0,7.0,yes,Treated
+2025-03-14,230,11,F,Mathare,Respiratory infection,37.6,30.3,99.0,,no,Follow-up
+2025-06-07,1331,39,F,Nakuru,Malaria,38.5,52.0,125.0,11.0,no,Treated
+2024-09-08,891,32,F,eldoret,Diarrhoea,37.4,38.9,128.0,122.0,no,Treated
+2024-12-05,415,37,F,Kisumu,Malaria,38.5,43.4,149.0,7.0,no,Treated
+2024-03-17,1338,50,M,Nakuru,Injury,37.3,68.4,136.0,16.0,no,Treated
+2025-06-30,1687,35,F,Eldoret,Diarrhoea,37.0,44.6,120.0,108.0,no,Treated
+2024-07-04,177,17,F,Mathare,Diarrhoea,36.7,24.3,,35.0,no,Referred
+2025-01-27,1056,31,M,Mathare,Diarrhoea,37.4,41.8,127.0,1.0,no,Treated
+2025-04-03,839,11,F,Eldoret,Hypertension,37.0,,127.0,40.0,yes,Treated
+2024-10-03,1095,16,M,Mathare,Hypertension,36.7,31.7,148.0,10.0,yes,Treated
+2024-03-18,1449,59,F,Kisumu,Injury,37.5,64.5,109.0,5.0,no,Follow-up
+2024-03-01,1578,8,F,Kisumu,Antenatal check,36.6,4.6,132.0,20.0,no,Treated
+2024-03-13,1439,8,M,Mathare,Malaria,38.4,20.6,120.0,4.0,yes,Treated
+2025-03-18,438,25,F,Eldoret,Malaria,39.0,33.6,106.0,1.0,yes,Treated
+2025-05-29,375,33,M,Eldoret,Malaria,38.7,50.5,136.0,19.0,no,Follow-up
+2024-05-12,548,12,F,Eldoret,Injury,36.6,17.7,128.0,6.0,no,Treated
+2025-07-24,1062,31,F,Kibera,Respiratory infection,37.1,33.8,132.0,92.0,no,Treated
+2024-09-18,1249,95,M,Eldoret,Respiratory infection,36.6,105.8,132.0,117.0,no,Follow-up
+2024-03-16,1790,11,F,Eldoret,Diarrhoea,37.6,27.1,121.0,,no,Referred
+2024-05-19,1271,11,M,Mathare,Respiratory infection,37.5,27.4,118.0,107.0,no,Left before seen
+2024-07-15,472,24,F,Kibera,Malaria,39.4,24.8,114.0,18.0,no,Left before seen
+2025-05-31,1550,20,F,Nakuru,Injury,36.2,22.8,121.0,6.0,no,Treated
+2024-12-31,1785,1,M,Kibera,Injury,37.9,10.4,103.0,74.0,yes,Treated
+2024-09-22,1314,22,F,Kisumu,Antenatal check,37.1,20.0,123.0,,no,Treated
+2024-11-21,1463,4,M,Kibera,Hypertension,37.0,28.3,135.0,11.0,no,Treated
+2024-06-30,1313,53,F,Mathare,Diarrhoea,37.3,60.5,147.0,12.0,no,Treated
+2025-05-12,1773,32,F,Kisumu,Injury,36.2,36.7,103.0,158.0,no,Follow-up
+2024-10-23,811,68,F,Eldoret,Diarrhoea,36.5,88.9,139.0,,no,Treated
+2025-02-27,1488,37,M,Eldoret,Antenatal check,37.0,48.6,148.0,2.0,no,Referred
+2024-03-27,106,27,F,Eldoret,Injury,37.2,36.9,134.0,55.0,no,Treated
+2024-06-21,1233,8,M,Kisumu,Respiratory infection,37.2,18.2,119.0,29.0,no,Treated
+2024-11-21,962,39,F,Kibera,Diabetes,36.6,62.1,140.0,14.0,no,Treated
+2024-12-05,117,11,M,Eldoret,Respiratory infection,36.8,24.5,116.0,34.0,no,Treated
+2024-09-27,1123,95,F,Nakuru,Injury,37.6,117.0,154.0,28.0,no,Treated
+2024-10-08,1461,61,M,Eldoret,Respiratory infection,37.5,76.0,139.0,78.0,yes,Follow-up
+2024-08-31,348,17,F,Mathare,Respiratory infection,36.6,30.8,118.0,127.0,no,Treated
+2024-08-09,1719,45,M,Eldoret,Malaria,39.1,61.0,147.0,49.0,no,Follow-up
+2024-11-14,1473,6,M,Eldoret,Respiratory infection,37.4,18.6,129.0,13.0,no,Treated
+2024-05-03,830,31,M,Kisumu,Hypertension,37.2,38.4,143.0,50.0,yes,Follow-up
+2024-10-16,1208,38,F,Kibera,Respiratory infection,36.2,51.0,119.0,29.0,no,Follow-up
+2025-04-19,988,13,M,Nakuru,Diarrhoea,36.2,43.2,112.0,70.0,no,Treated
+2024-09-24,1304,25,F,kibera,Hypertension,37.5,34.6,,18.0,no,Treated
+2025-07-02,1020,29,M,Mathare,Antenatal check,37.4,43.8,139.0,3.0,no,Treated
+2024-05-11,626,29,M,Eldoret,Malaria,38.1,40.5,124.0,73.0,no,Left before seen
+2024-06-05,85,69,F,Kisumu,Malaria,38.5,76.5,142.0,,no,Treated
+2025-07-10,485,34,M,Kisumu,Injury,36.6,29.4,,23.0,no,Treated
+2024-08-18,1317,16,M,Kisumu,Diarrhoea,37.5,25.9,118.0,18.0,no,Treated
+2024-03-05,1033,43,F,Kisumu,Malaria,38.2,58.1,144.0,8.0,no,Referred
+2024-08-31,1225,45,F,Mathare,Diabetes,36.0,50.7,133.0,71.0,no,Treated
+2025-06-06,448,43,F,Kibera,Injury,36.2,56.3,151.0,,no,Treated
+2024-06-20,1630,58,F,Kibera,Injury,35.7,62.1,130.0,94.0,no,Follow-up
+2025-06-13,858,56,M,Kibera,Respiratory infection,37.8,79.5,152.0,160.0,no,Referred
+2025-03-07,1061,25,F,Kisumu,Respiratory infection,36.8,48.9,117.0,34.0,no,Referred
+2025-06-06,1485,23,F,Nakuru,Respiratory infection,36.4,31.3,130.0,,no,Treated
+2025-08-02,1021,46,M,Kibera,Injury,36.8,56.5,137.0,63.0,no,Follow-up
+2025-02-13,1132,19,F,Kibera,Malaria,38.9,39.8,120.0,81.0,no,Treated
+2024-05-09,783,28,F,Eldoret,Malaria,38.9,44.4,132.0,1.0,no,Treated
+2024-06-21,1395,63,M,Mathare,Diarrhoea,36.7,81.2,132.0,72.0,no,Treated
+2024-08-13,205,5,M,Mathare,Diabetes,36.7,12.8,146.0,18.0,no,Treated
+2024-07-19,1732,40,M,Mathare,Antenatal check,37.2,59.9,145.0,30.0,no,Treated
+2024-08-25,1113,54,F,Kisumu,Respiratory infection,,67.6,120.0,109.0,no,Referred
+2025-03-24,462,32,M,Mathare,Malaria,38.5,43.7,118.0,149.0,no,Treated
+2025-04-15,366,40,F,Kisumu,Respiratory infection,37.1,,122.0,44.0,no,Referred
+2024-03-12,951,40,F,Kibera,Hypertension,37.7,63.9,,23.0,no,Treated
+2025-02-01,1578,42,F,Nakuru,Respiratory infection,36.6,58.4,137.0,10.0,no,Treated
+2025-03-06,992,58,F,Nakuru,Malaria,39.2,,123.0,3.0,no,Treated
+2024-12-22,166,4,M,Kibera,Antenatal check,36.4,21.6,132.0,56.0,yes,Treated
+2024-05-14,893,52,M,Kibera,Diarrhoea,37.6,61.4,132.0,37.0,yes,Treated
+2024-03-20,285,29,M,Kibera,Hypertension,36.0,37.7,165.0,34.0,no,Treated
+2024-03-17,1072,16,F,Kisumu,Hypertension,37.0,20.0,127.0,57.0,no,Treated
+2024-07-30,356,29,F,Eldoret,Respiratory infection,37.4,51.6,125.0,25.0,no,Treated
+2025-08-01,1764,45,M,Nakuru,Respiratory infection,36.5,,129.0,27.0,no,Treated
+2025-02-27,410,22,F,Eldoret,Hypertension,36.7,22.7,,29.0,yes,Treated
+2025-04-09,849,25,M,Kibera,Respiratory infection,36.1,38.9,126.0,7.0,no,Treated
+2025-06-03,298,13,M,Eldoret,Malaria,38.8,25.5,107.0,25.0,no,Treated
+2024-10-01,200,22,F,Kibera,Hypertension,37.3,35.1,147.0,51.0,no,Treated
+2024-12-15,223,41,F,Mathare,Hypertension,36.9,66.2,176.0,7.0,no,Follow-up
+2025-08-16,954,29,M,Mathare,Respiratory infection,36.8,53.5,136.0,6.0,no,Treated
+2024-11-12,1762,17,M,Kisumu,Malaria,39.1,19.7,138.0,32.0,no,Treated
+2024-04-10,1081,51,F,Mathare,Injury,37.0,61.0,139.0,9.0,no,Treated
+2024-04-30,658,73,F,Eldoret,Antenatal check,35.9,88.8,132.0,25.0,no,Treated
+2024-05-22,786,31,F,Kibera,Diabetes,36.2,34.3,140.0,26.0,no,Treated
+2024-11-16,640,16,M,Kibera,Diarrhoea,36.9,19.1,115.0,13.0,no,Treated
+2025-04-10,805,37,F,Mathare,Antenatal check,36.7,55.4,139.0,16.0,yes,Treated
+2024-11-15,1518,39,M,Kibera,Respiratory infection,,45.0,123.0,30.0,yes,Follow-up
+2024-07-09,1765,93,M,Mathare,Diabetes,37.4,113.5,144.0,37.0,no,Follow-up
+2024-04-18,808,22,F,Eldoret,Respiratory infection,37.3,37.9,139.0,18.0,no,Treated
+2024-09-06,305,16,F,Kisumu,Respiratory infection,36.7,26.8,,15.0,no,Treated
+2025-01-09,1522,12,M,mathare,Hypertension,,20.1,163.0,9.0,no,Follow-up
+2025-03-18,1230,35,M,Kisumu,Respiratory infection,36.6,35.0,131.0,23.0,no,Treated
+2024-03-03,1220,34,F,Mathare,Hypertension,37.1,60.4,129.0,28.0,no,Follow-up
+2024-10-25,65,50,F,Nakuru,Malaria,38.6,67.3,141.0,106.0,no,Referred
+2025-01-10,1761,21,M,Kisumu,Antenatal check,36.9,21.1,135.0,14.0,no,Follow-up
+2025-04-11,1480,13,F,Mathare,Respiratory infection,36.2,15.1,133.0,322.0,no,Treated
+2024-03-27,769,34,M,Kisumu,Respiratory infection,36.6,49.4,125.0,,no,Follow-up
+2024-03-09,37,12,F,Mathare,Hypertension,36.7,18.0,158.0,43.0,no,Referred
+2024-09-18,395,19,M,Kisumu,Respiratory infection,37.6,34.4,118.0,30.0,no,Treated
+2024-08-07,774,32,M,Nakuru,Diarrhoea,36.2,32.8,135.0,21.0,no,Treated
+2025-05-23,58,70,F,Eldoret,Hypertension,37.7,86.3,159.0,36.0,no,Treated
+2024-08-25,89,22,M,Mathare,Injury,36.8,39.1,,0.0,no,Left before seen
+2024-07-26,991,14,M,Nakuru,Hypertension,36.8,10.4,155.0,208.0,yes,Treated
+2024-09-13,1777,35,M,Kibera,Malaria,39.1,49.6,117.0,26.0,no,Referred
+2025-01-24,213,37,M,Mathare,Hypertension,36.4,60.8,144.0,28.0,no,Treated
+2025-08-13,418,31,M,Kisumu,Malaria,38.9,35.4,134.0,21.0,no,Treated
+2024-05-19,1002,26,M,Kibera,Antenatal check,37.2,30.6,135.0,35.0,no,Referred
+2025-05-02,555,6,M,Mathare,Diarrhoea,37.2,22.3,134.0,8.0,no,Treated
+2025-04-01,1569,16,M,Nakuru,Respiratory infection,37.5,20.5,124.0,14.0,no,Treated
+2024-03-06,368,34,F,Kibera,Respiratory infection,36.0,56.4,124.0,116.0,no,Treated
+2024-10-24,217,50,F,Kibera,Malaria,38.9,64.0,141.0,83.0,no,Treated
+2024-11-07,1736,49,M,Nakuru,Hypertension,36.6,43.0,160.0,36.0,no,Treated
+2024-08-08,592,37,F,Kibera,Malaria,38.7,48.2,153.0,4.0,no,Treated
+2024-06-05,709,32,F,Eldoret,Antenatal check,36.8,43.8,146.0,56.0,no,Treated
+2025-08-11,1159,16,M,mathare,Antenatal check,37.2,27.7,130.0,80.0,no,Follow-up
+2025-05-30,1777,15,F,Kibera,Malaria,38.4,22.7,101.0,25.0,no,Treated
+2025-01-29,1232,3,F,Eldoret,Malaria,38.6,15.2,113.0,55.0,no,Treated
+2025-03-19,1396,29,M,Mathare,Malaria,39.3,37.0,141.0,11.0,no,Referred
+2025-07-30,328,22,M,Kisumu,Antenatal check,36.5,37.7,112.0,15.0,no,Treated
+2024-10-21,82,31,F,Kibera,Antenatal check,37.2,29.4,159.0,9.0,no,Treated
+2024-11-30,1497,50,F,Eldoret,Diarrhoea,36.9,55.4,141.0,57.0,no,Follow-up
+2024-12-17,35,18,F,Kisumu,Malaria,38.7,27.1,133.0,2.0,no,Treated
+2024-07-20,1287,52,F,Nakuru,Diarrhoea,37.1,79.4,131.0,7.0,no,Treated
+2024-10-13,1748,48,M,Kibera,Injury,,67.5,140.0,15.0,no,Treated
+2024-07-19,1191,29,F,Kibera,Diabetes,37.5,41.8,138.0,5.0,yes,Treated
+2025-01-18,125,10,M,Mathare,Hypertension,37.2,23.0,141.0,32.0,no,Treated
+2025-07-10,52,22,F,Kisumu,Hypertension,37.2,26.3,157.0,41.0,no,Follow-up
+2025-01-06,938,44,M,Kisumu,Diarrhoea,36.4,60.3,136.0,56.0,no,Treated
+2025-05-19,1007,42,M,Kibera,Malaria,39.7,55.1,122.0,37.0,yes,Treated
+2024-12-01,295,54,M,Nakuru,Malaria,38.5,66.7,142.0,11.0,yes,Follow-up
+2025-06-09,1154,42,M,Mathare,Hypertension,36.7,58.7,152.0,45.0,no,Treated
+2025-06-19,723,3,F,Mathare,Diarrhoea,37.6,14.7,117.0,18.0,yes,Treated
+2025-01-11,146,44,F,Mathare,Hypertension,37.8,41.0,166.0,0.0,no,Treated
+2024-04-15,811,10,F,Mathare,Injury,37.0,19.5,116.0,39.0,no,Treated
+2025-07-14,223,39,M,Kisumu,Respiratory infection,37.7,52.9,140.0,153.0,yes,Follow-up
+2024-07-05,1207,24,M,Kisumu,Diabetes,36.2,35.9,137.0,2.0,no,Treated
+2024-03-14,331,43,F,Nakuru,Diabetes,36.7,44.7,138.0,15.0,no,Follow-up
+2025-02-25,1169,-1,F,Mathare,Respiratory infection,37.2,18.7,110.0,2.0,no,Follow-up
+2024-04-14,546,45,F,Eldoret,Diarrhoea,36.9,57.8,116.0,96.0,no,Treated
+2025-07-16,1001,43,M,Kibera,Hypertension,36.2,45.1,162.0,6.0,no,Referred
+2025-01-02,1301,13,F,Mathare,Respiratory infection,37.0,28.5,115.0,139.0,no,Treated
+2025-04-24,295,18,F,Kisumu,Injury,36.2,24.1,126.0,76.0,no,Referred
+2024-07-20,1597,20,F,Kibera,Malaria,39.2,26.1,117.0,102.0,no,Treated
+2024-09-04,71,25,F,Mathare,Malaria,38.2,39.9,119.0,201.0,no,Referred
+2025-05-31,1138,17,M,Kibera,Injury,36.0,38.9,128.0,99.0,no,Treated
+2024-07-01,306,35,F,Eldoret,Diabetes,36.2,57.8,139.0,,no,Referred
+2024-06-14,1786,69,F,Mathare,Malaria,39.1,77.0,151.0,21.0,no,Left before seen
+2024-09-13,1037,25,F,Kibera,Diabetes,36.6,37.7,124.0,20.0,no,Follow-up
+2024-08-30,1275,48,F,eldoret,Respiratory infection,37.0,49.8,144.0,48.0,no,Follow-up
+2025-08-11,518,38,M,Nakuru,Malaria,38.5,53.4,152.0,20.0,yes,Treated
+2024-06-07,1253,55,F,Kibera,Hypertension,36.8,80.2,161.0,7.0,no,Treated
+2025-01-27,1689,95,F,Nakuru,Malaria,38.6,107.6,163.0,16.0,no,Referred
+2025-05-10,592,29,M,Kisumu,Respiratory infection,37.2,42.7,141.0,54.0,no,Treated
+2024-07-19,936,34,M,Kisumu,Hypertension,37.3,43.4,127.0,17.0,no,Treated
+2024-05-12,569,34,M,Eldoret,Injury,37.1,38.1,131.0,31.0,no,Treated
+2024-11-02,413,11,M,Nakuru,Injury,36.6,14.7,111.0,140.0,no,Follow-up
+2024-09-17,557,61,M,eldoret,Diarrhoea,36.6,82.8,144.0,127.0,no,Treated
+2025-07-27,485,59,M,Kisumu,Injury,36.5,64.4,165.0,66.0,yes,Treated
+2025-02-20,1741,20,F,Nakuru,Diarrhoea,36.5,32.1,119.0,49.0,no,Treated
+2024-08-17,1484,25,M,Mathare,Respiratory infection,36.2,21.1,118.0,29.0,no,Treated
+2024-03-09,1291,9,M,Kibera,Diabetes,37.0,32.2,134.0,2.0,yes,Treated
+2024-09-13,706,6,F,Mathare,Respiratory infection,36.2,12.6,111.0,6.0,no,Treated
+2025-05-21,1027,58,M,Nakuru,Respiratory infection,36.6,72.5,157.0,55.0,no,Treated
+2025-01-29,1319,20,M,Mathare,Respiratory infection,37.6,27.7,121.0,1.0,no,Referred
+2024-08-24,1525,26,M,Nakuru,Diarrhoea,36.2,30.1,142.0,1.0,no,Referred
+2024-11-29,723,14,M,Nakuru,Respiratory infection,37.5,26.4,116.0,21.0,no,Treated
+2025-07-31,302,11,M,Kibera,Malaria,38.3,18.1,111.0,20.0,no,Treated
+2024-03-18,599,24,F,Kisumu,Malaria,39.1,22.8,127.0,9.0,yes,Referred
+2024-11-19,1339,18,F,Nakuru,Respiratory infection,36.7,35.2,132.0,12.0,no,Treated
+2025-06-27,552,12,M,Mathare,Hypertension,37.2,32.5,133.0,6.0,yes,Treated
+2024-05-09,1701,31,F,Eldoret,Malaria,38.0,30.8,151.0,112.0,no,Treated
+2025-02-19,486,45,M,Eldoret,Injury,36.1,60.2,142.0,19.0,no,Referred
+2024-04-02,909,22,F,Eldoret,Diarrhoea,36.3,28.9,140.0,24.0,yes,Treated
+2025-08-09,371,27,F,Kibera,Antenatal check,37.1,41.4,131.0,105.0,no,Treated
+2024-04-20,1714,8,F,Nakuru,Respiratory infection,36.8,21.4,116.0,64.0,yes,Follow-up
+2024-07-19,1302,8,F,Eldoret,Diarrhoea,36.7,11.1,97.0,13.0,no,Treated
+2025-03-26,1515,9,F,Mathare,Diabetes,36.2,17.3,140.0,7.0,no,Treated
+2025-06-16,1450,26,M,Eldoret,Respiratory infection,36.6,34.8,132.0,2.0,yes,Follow-up
+2025-02-06,412,66,M,Eldoret,Respiratory infection,37.6,92.2,135.0,72.0,no,Referred
+2025-08-08,1785,12,F,Mathare,Respiratory infection,37.1,15.3,128.0,118.0,no,Treated
+2025-05-26,578,23,M,Eldoret,Antenatal check,36.9,33.5,124.0,78.0,no,Treated
+2025-08-16,1514,30,M,Kibera,Malaria,38.8,34.1,141.0,69.0,yes,Treated
+2024-07-02,373,19,F,Nakuru,Antenatal check,37.2,34.9,137.0,55.0,no,Treated
+2025-03-23,11,30,F,Mathare,Injury,36.8,47.5,119.0,46.0,no,Follow-up
+2024-08-20,1065,7,M,Kibera,Antenatal check,36.6,15.2,114.0,5.0,no,Treated
+2024-09-08,1672,14,F,Kibera,Hypertension,37.6,27.2,149.0,40.0,yes,Treated
+2024-07-09,13,35,M,Kisumu,Hypertension,37.0,58.2,150.0,39.0,no,Follow-up
+2025-02-05,1537,32,F,Mathare,Diabetes,37.5,53.3,140.0,348.0,no,Referred
+2025-06-23,3,51,F,Mathare,Diarrhoea,36.1,,126.0,38.0,no,Treated
+2024-08-03,207,16,F,Nakuru,Diabetes,37.4,38.7,112.0,54.0,no,Follow-up
+2024-05-27,1699,17,M,Kibera,Malaria,38.5,32.5,140.0,86.0,yes,Treated
+2025-01-21,253,53,F,Mathare,Diabetes,37.3,62.2,131.0,77.0,yes,Treated
+2025-06-10,1376,9,F,Mathare,Antenatal check,37.1,25.4,124.0,28.0,no,Treated
+2024-08-19,1109,49,F,Kisumu,Diarrhoea,37.9,75.1,132.0,2.0,no,Treated
+2025-04-10,647,38,F,Nakuru,Respiratory infection,36.8,45.9,125.0,16.0,no,Treated
+2025-01-25,1706,33,F,Kibera,Respiratory infection,37.3,33.9,120.0,82.0,no,Treated
+2025-06-04,1643,17,F,Eldoret,Respiratory infection,36.7,32.5,112.0,29.0,no,Treated
+2025-03-03,1133,48,F,Nakuru,Hypertension,36.9,45.5,148.0,34.0,yes,Referred
+2025-07-15,904,6,F,Kisumu,Respiratory infection,36.5,17.4,127.0,5.0,no,Treated
+2025-06-18,315,36,F,Kibera,Diarrhoea,37.4,30.0,135.0,127.0,no,Treated
+2025-01-07,1000,38,F,Kibera,Respiratory infection,37.2,52.5,127.0,7.0,no,Treated
+2024-05-11,605,31,M,Eldoret,Antenatal check,37.5,41.4,123.0,116.0,yes,Left before seen
+2025-01-19,1516,18,M,Mathare,Antenatal check,37.0,54.1,126.0,39.0,no,Left before seen
+2024-07-06,1177,15,F,Mathare,Diarrhoea,37.3,15.9,109.0,5.0,no,Follow-up
+2024-06-30,2,15,F,Kisumu,Diabetes,36.7,21.1,136.0,11.0,no,Follow-up
+2025-07-21,57,20,M,Mathare,Respiratory infection,37.5,25.3,118.0,96.0,no,Treated
+2024-11-03,1485,11,F,Nakuru,Malaria,38.3,13.1,121.0,9.0,yes,Treated
+2024-11-18,1104,25,M,Eldoret,Diabetes,37.2,46.3,137.0,80.0,no,Referred
+2025-08-19,1395,26,F,Nakuru,Malaria,38.6,25.7,140.0,100.0,no,Treated
+2025-04-20,202,57,M,Kisumu,Diabetes,37.4,74.8,,29.0,no,Treated
+2024-10-16,1589,46,M,Kisumu,Antenatal check,37.1,57.8,137.0,60.0,yes,Treated
+2024-06-30,1220,30,F,Eldoret,Diarrhoea,36.9,30.2,133.0,49.0,no,Treated
+2024-03-11,1431,35,M,Nakuru,Malaria,37.9,45.1,153.0,25.0,no,Treated
+2025-04-05,1191,23,M,Mathare,Diarrhoea,38.2,33.3,131.0,134.0,no,Follow-up
+2025-04-10,1296,2,M,Nakuru,Antenatal check,36.2,12.2,121.0,36.0,no,Treated
+2024-11-16,1360,20,M,Kisumu,Malaria,38.1,,154.0,13.0,no,Referred
+2025-03-29,133,37,F,Kisumu,Hypertension,36.5,51.0,170.0,50.0,no,Treated
+2025-02-06,1369,15,F,Eldoret,Injury,37.1,21.0,153.0,134.0,no,Treated
+2025-04-03,323,24,M,Kibera,Diarrhoea,36.7,34.9,125.0,70.0,no,Treated
+2024-08-04,1694,15,M,Mathare,Malaria,37.9,21.6,119.0,6.0,no,Treated
+2025-02-04,550,18,F,Nakuru,Malaria,38.9,30.6,125.0,46.0,no,Treated
+2025-05-26,1407,26,M,Eldoret,Respiratory infection,36.4,27.6,135.0,18.0,no,Treated
+2025-04-13,486,73,F,Nakuru,Malaria,38.2,90.7,145.0,0.0,no,Treated
+2024-12-11,1220,33,F,Nakuru,Diabetes,37.6,53.6,138.0,28.0,no,Treated
+2024-09-30,826,31,M,Mathare,Respiratory infection,36.6,45.1,120.0,46.0,no,Treated
+2024-07-11,818,61,F,Mathare,Hypertension,36.4,76.6,168.0,17.0,yes,Left before seen
+2024-09-15,384,28,F,Eldoret,Diarrhoea,36.7,37.8,131.0,11.0,no,Treated
+2025-06-11,144,37,M,Kisumu,Injury,37.1,56.6,128.0,9.0,no,Treated
+2024-11-10,1204,32,F,Eldoret,Hypertension,36.5,61.9,,50.0,no,Treated
+2024-05-04,1349,52,M,Eldoret,Malaria,39.2,61.5,140.0,82.0,no,Treated
+2024-09-12,1622,32,F,Mathare,Malaria,37.4,36.9,120.0,87.0,no,Treated
+2024-03-21,724,21,F,Nakuru,Diarrhoea,37.1,18.7,119.0,52.0,no,Treated
+2024-09-28,762,32,F,Nakuru,Diarrhoea,37.6,44.9,121.0,20.0,no,Treated
+2024-09-10,1311,56,M,Eldoret,Respiratory infection,36.6,65.2,154.0,90.0,no,Treated
+2024-05-09,304,47,F,Mathare,Respiratory infection,,59.7,150.0,155.0,no,Treated
+2024-06-29,839,13,F,Mathare,Malaria,39.0,34.7,122.0,61.0,no,Treated
+2025-05-22,702,8,M,Eldoret,Diarrhoea,37.3,17.1,138.0,25.0,no,Left before seen
+2024-07-02,117,6,M,Kisumu,Hypertension,36.1,7.1,157.0,26.0,no,Treated
+2024-08-01,583,21,F,Eldoret,Injury,36.9,29.1,130.0,20.0,no,Treated
+2024-03-23,953,43,M,Kibera,Hypertension,37.4,42.6,163.0,,no,Treated
+2024-10-01,391,50,M,Nakuru,Diarrhoea,37.4,55.2,156.0,,no,Referred
+2024-03-11,223,56,M,Kisumu,Diarrhoea,36.5,87.4,143.0,35.0,no,Follow-up
+2024-12-16,1686,15,M,Kisumu,Malaria,37.9,20.2,124.0,52.0,yes,Treated
+2024-09-26,1071,33,F,Kibera,Respiratory infection,35.5,49.8,128.0,44.0,no,Treated
+2025-03-25,582,25,M,Eldoret,Diarrhoea,37.6,32.0,129.0,18.0,no,Treated
+2024-11-27,1365,91,F,Nakuru,Hypertension,37.3,103.6,179.0,103.0,no,Treated
+2024-05-06,250,71,F,Mathare,Antenatal check,36.5,84.4,146.0,25.0,no,Follow-up
+2024-10-23,668,27,F,Nakuru,Diarrhoea,37.7,27.3,114.0,48.0,no,Treated
+2024-07-21,266,21,M,Nakuru,Diabetes,36.8,19.7,122.0,37.0,no,Treated
+2025-01-27,1489,16,M,Mathare,Injury,37.5,26.7,104.0,54.0,no,Treated
+2025-05-13,1266,33,F,Nakuru,Malaria,38.7,50.1,126.0,20.0,no,Treated
+2024-08-14,1234,27,F,Kibera,Respiratory infection,37.7,37.8,121.0,16.0,no,Referred
+2025-06-30,114,30,M,Kibera,Antenatal check,36.8,40.2,114.0,7.0,no,Treated
+2025-01-29,1667,75,M,Kibera,Injury,36.4,94.0,141.0,48.0,no,Follow-up
+2024-03-04,502,9,F,Mathare,Malaria,38.7,18.6,125.0,113.0,no,Treated
+2024-09-08,1436,14,M,Mathare,Diarrhoea,37.2,43.4,115.0,,no,Treated
+2024-11-03,422,7,F,Kibera,Hypertension,36.8,9.8,135.0,8.0,no,Treated
+2024-06-26,951,10,F,Kisumu,Malaria,38.2,9.8,131.0,16.0,yes,Treated
+2025-01-05,1091,47,M,Eldoret,Malaria,38.6,54.5,133.0,64.0,no,Left before seen
+2025-03-18,1510,41,F,Kibera,Diarrhoea,36.3,57.2,139.0,9.0,no,Referred
+2025-03-20,1422,30,F,Kisumu,Antenatal check,37.1,30.3,106.0,17.0,no,Treated
+2025-05-09,330,51,M,Mathare,Malaria,39.4,63.3,147.0,70.0,no,Treated
+2024-10-24,1242,65,F,kibera,Hypertension,,91.6,167.0,57.0,yes,Treated
+2024-11-22,1557,8,M,Nakuru,Diabetes,36.7,8.2,119.0,41.0,no,Referred
+2024-03-25,1599,24,F,Kibera,Antenatal check,36.4,42.3,138.0,103.0,no,Treated
+2024-08-29,1341,30,M,Eldoret,Malaria,38.7,51.5,,112.0,no,Referred
+2024-12-11,1648,6,F,Mathare,Injury,36.3,14.2,115.0,7.0,no,Treated
+2024-08-19,888,4,F,Eldoret,Antenatal check,36.6,13.9,121.0,22.0,no,Follow-up
+2025-03-02,1633,63,M,Mathare,Malaria,39.2,67.6,163.0,32.0,no,Treated
+2025-07-07,70,58,F,Mathare,Hypertension,36.3,76.0,154.0,41.0,no,Treated
+2025-01-22,1299,41,F,Mathare,Injury,36.6,57.5,138.0,30.0,no,Treated
+2024-07-27,1610,25,F,Eldoret,Respiratory infection,36.8,,119.0,12.0,no,Treated
+2024-12-14,1316,16,F,Mathare,Hypertension,36.5,25.1,137.0,67.0,no,Treated
+2025-07-04,1444,48,F,Kibera,Hypertension,36.9,49.9,177.0,21.0,yes,Treated
+2024-07-26,263,11,M,Mathare,Diabetes,36.5,35.7,93.0,10.0,no,Referred
+2024-08-29,909,32,F,Kisumu,Diarrhoea,36.2,57.2,123.0,145.0,no,Left before seen
+2024-07-08,108,55,F,Nakuru,Diarrhoea,36.0,71.4,128.0,69.0,no,Follow-up
+2025-02-26,1328,46,F,Kibera,Antenatal check,37.0,66.1,135.0,4.0,no,Treated
+2025-06-17,1270,71,M,Kisumu,Hypertension,36.9,89.7,178.0,1.0,no,Treated
+2024-12-30,1253,20,F,Kisumu,Malaria,38.5,38.5,124.0,42.0,no,Treated
+2025-06-18,1426,13,M,Kisumu,Diarrhoea,36.5,32.6,108.0,10.0,no,Treated
+2025-04-24,822,31,F,Kibera,Injury,37.0,48.0,127.0,125.0,no,Treated
+2025-05-09,177,29,F,Kibera,Malaria,39.5,44.2,124.0,37.0,no,Treated
+2024-11-19,933,8,M,Kisumu,Malaria,38.2,15.0,119.0,189.0,yes,Treated
+2025-06-11,550,19,F,Nakuru,Injury,37.3,27.2,122.0,94.0,no,Referred
+2025-01-19,923,62,F,Eldoret,Hypertension,35.9,79.2,154.0,19.0,no,Treated
+2024-05-08,1676,21,F,Eldoret,Hypertension,36.3,34.2,158.0,28.0,no,Treated
+2025-03-01,86,58,M,Kisumu,Diabetes,36.1,76.3,142.0,136.0,no,Treated
+2025-02-20,138,30,M,Kibera,Malaria,39.1,36.1,,78.0,no,Referred
+2025-04-20,969,68,F,Kibera,Respiratory infection,38.0,94.1,142.0,2.0,no,Follow-up
+2024-06-19,1708,8,M,Kibera,Diabetes,37.2,14.1,129.0,92.0,no,Treated
+2024-04-29,225,19,M,Kibera,Antenatal check,37.2,24.9,140.0,68.0,no,Follow-up
+2024-12-04,1782,44,M,Kibera,Diarrhoea,37.2,54.3,131.0,164.0,no,Treated
+2025-01-12,1185,1,M,Eldoret,Respiratory infection,37.6,3.2,115.0,30.0,no,Treated
+2025-01-01,892,94,F,kisumu,Hypertension,36.0,108.2,150.0,38.0,no,Treated
+2024-09-28,1709,30,F,Nakuru,Antenatal check,36.5,42.8,135.0,142.0,no,Treated
+2024-07-18,1115,3,M,Nakuru,Antenatal check,37.2,2.0,118.0,58.0,no,Follow-up
+2024-04-15,1266,12,F,Kibera,Respiratory infection,36.6,3.8,139.0,12.0,yes,Treated
+2025-02-11,804,95,M,Kibera,Respiratory infection,36.0,118.5,168.0,24.0,no,Referred
+2025-01-31,474,11,F,Eldoret,Hypertension,36.8,20.0,179.0,8.0,yes,Treated
+2024-07-07,1522,36,M,Nakuru,Injury,35.9,54.9,139.0,9.0,no,Treated
+2024-06-12,950,46,F,Mathare,Diarrhoea,36.4,64.1,146.0,11.0,no,Treated
+2024-04-06,1642,50,M,Nakuru,Antenatal check,37.4,47.7,151.0,47.0,no,Treated
+2024-04-21,608,36,F,Kisumu,Respiratory infection,36.8,44.7,139.0,82.0,no,Treated
+2024-10-16,1234,47,M,Mathare,Antenatal check,36.8,42.8,120.0,27.0,no,Treated
+2025-07-04,1557,15,M,Kibera,Respiratory infection,37.0,32.4,136.0,5.0,no,Treated
+2024-09-09,569,41,M,Mathare,Respiratory infection,36.9,41.2,116.0,13.0,yes,Treated
+2025-08-14,1336,55,F,Mathare,Hypertension,38.0,72.7,164.0,55.0,no,Treated
+2024-04-12,27,20,M,Nakuru,Respiratory infection,37.2,35.3,105.0,37.0,no,Treated
+2024-05-16,353,26,M,Mathare,Diabetes,36.8,39.5,123.0,44.0,yes,Treated
+2024-11-18,662,10,M,Mathare,Respiratory infection,36.9,20.3,120.0,25.0,no,Treated
+2025-03-17,916,29,M,Mathare,Hypertension,36.9,41.4,150.0,,yes,Referred
+2024-08-21,389,18,M,Eldoret,Antenatal check,36.5,40.1,111.0,81.0,no,Follow-up
+2024-08-23,1344,92,F,Kisumu,Injury,37.7,109.5,119.0,3.0,yes,Follow-up
+2024-05-09,57,10,F,Eldoret,Diarrhoea,36.6,7.6,120.0,8.0,no,Referred
+2025-04-15,181,39,F,Kisumu,Respiratory infection,36.4,58.8,130.0,25.0,no,Referred
+2025-05-14,622,20,F,Mathare,Respiratory infection,37.1,11.0,137.0,6.0,no,Treated
+2025-02-01,1137,24,F,Nakuru,Diarrhoea,36.6,43.9,152.0,10.0,no,Follow-up
+2024-05-26,1715,28,M,Kibera,Respiratory infection,36.5,43.0,94.0,33.0,no,Treated
+2024-12-11,1239,49,M,Kibera,Diarrhoea,36.1,59.1,148.0,17.0,yes,Treated
+2024-08-03,127,66,F,kibera,Respiratory infection,36.4,73.3,117.0,16.0,no,Treated
+2024-03-05,1511,45,F,eldoret,Malaria,38.0,61.8,134.0,61.0,no,Treated
+2024-10-01,680,86,F,Mathare,Antenatal check,36.8,100.6,135.0,5.0,no,Referred
+2024-08-04,1767,42,M,Kibera,Diarrhoea,36.7,43.7,127.0,64.0,yes,Follow-up
+2024-12-05,669,76,M,kisumu,Malaria,38.4,89.7,132.0,75.0,no,Treated
+2025-05-10,829,11,M,Eldoret,Malaria,37.6,20.5,120.0,18.0,no,Follow-up
+2024-04-11,1329,14,F,Kibera,Respiratory infection,37.0,15.7,133.0,105.0,no,Left before seen
+2024-08-19,1406,7,F,Nakuru,Malaria,38.8,17.0,129.0,2.0,no,Follow-up
+2024-08-03,873,44,F,Nakuru,Respiratory infection,37.3,63.0,124.0,43.0,no,Follow-up
+2025-07-06,370,36,F,Kisumu,Respiratory infection,36.8,43.1,,16.0,yes,Treated
+2024-06-23,787,71,M,Kibera,Hypertension,37.2,87.0,158.0,18.0,no,Treated
+2025-07-31,319,13,F,Nakuru,Diabetes,37.0,22.1,135.0,1.0,no,Treated
+2024-04-13,1580,32,F,Nakuru,Diarrhoea,35.8,44.0,123.0,5.0,no,Treated
+2025-02-22,1617,22,F,Kisumu,Diarrhoea,37.9,32.2,109.0,35.0,no,Treated
+2025-03-10,886,31,M,Mathare,Injury,36.5,46.1,138.0,11.0,no,Treated
+2025-03-22,589,13,M,Eldoret,Diarrhoea,36.1,21.0,109.0,137.0,no,Treated
+2025-02-22,1631,3,F,Nakuru,Respiratory infection,36.8,13.0,122.0,5.0,no,Treated
+2024-12-02,1444,3,M,Kibera,Diabetes,37.0,13.7,142.0,19.0,no,Treated
+2024-06-17,1555,95,M,Kibera,Diarrhoea,36.9,112.1,152.0,4.0,no,Referred
+2025-07-23,1700,15,M,Mathare,Antenatal check,36.6,22.0,124.0,47.0,yes,Follow-up
+2025-02-05,1376,14,F,Kisumu,Respiratory infection,36.5,15.7,124.0,31.0,no,Treated
+2025-07-08,1222,6,F,Kisumu,Malaria,38.4,26.5,93.0,78.0,yes,Follow-up
+2024-04-22,1019,45,F,Kisumu,Diarrhoea,37.9,57.4,112.0,41.0,no,Treated
+2025-02-01,1635,8,F,Kisumu,Malaria,38.8,2.0,121.0,8.0,no,Left before seen
+2025-04-21,399,33,F,Kisumu,Malaria,37.6,34.1,133.0,5.0,no,Treated
+2024-11-15,437,23,M,Eldoret,Malaria,38.5,37.4,137.0,45.0,no,Follow-up
+2025-04-23,700,33,F,Kisumu,Injury,36.3,42.9,147.0,56.0,no,Treated
+2024-05-17,1385,41,F,eldoret,Diarrhoea,36.0,43.5,128.0,1.0,no,Treated
+2025-06-27,443,27,M,eldoret,Malaria,39.2,37.6,129.0,86.0,no,Treated
+2025-07-04,1797,8,F,Eldoret,Diabetes,37.3,22.1,110.0,100.0,no,Treated
+2025-01-22,780,17,M,Nakuru,Respiratory infection,37.3,7.1,119.0,24.0,no,Treated
+2024-12-14,1217,17,M,Kibera,Hypertension,38.1,36.8,173.0,20.0,no,Referred
+2024-10-17,1083,9,F,Eldoret,Diarrhoea,36.7,16.5,155.0,42.0,yes,Treated
+2025-01-11,1235,30,F,Mathare,Antenatal check,36.8,36.1,137.0,21.0,yes,Referred
+2025-01-30,1225,20,M,Kisumu,Diabetes,36.6,43.5,126.0,42.0,no,Treated
+2024-12-30,73,17,M,Eldoret,Antenatal check,36.6,26.5,129.0,19.0,no,Treated
+2024-06-28,516,26,F,Mathare,Antenatal check,36.5,46.4,120.0,3.0,no,Treated
+2024-09-07,704,0,F,Nakuru,Diabetes,37.6,11.0,111.0,4.0,no,Treated
+2025-01-19,1161,23,F,Kisumu,Injury,37.2,34.5,131.0,78.0,no,Treated
+2025-01-10,327,2,M,Kisumu,Hypertension,36.7,4.5,136.0,5.0,no,Treated
+2025-08-08,1490,5,M,Nakuru,Malaria,37.7,19.5,123.0,36.0,no,Treated
+2025-04-06,1604,15,F,Kisumu,Hypertension,36.9,31.4,168.0,83.0,no,Referred
+2024-04-13,1332,35,F,Mathare,Diarrhoea,36.4,45.4,133.0,33.0,yes,Follow-up
+2025-05-15,530,30,F,Kisumu,Diarrhoea,37.0,40.0,132.0,40.0,no,Treated
+2024-03-25,1168,91,F,Kisumu,Malaria,38.0,114.8,144.0,44.0,no,Treated
+2024-04-09,473,34,F,Nakuru,Hypertension,37.4,40.1,162.0,55.0,yes,Treated
+2024-04-28,485,68,M,Nakuru,Malaria,40.1,79.6,133.0,30.0,no,Treated
+2025-05-30,957,29,M,Eldoret,Hypertension,36.4,,169.0,61.0,no,Follow-up
+2025-01-26,1701,4,M,Eldoret,Malaria,38.8,19.2,124.0,16.0,no,Treated
+2024-04-28,97,33,M,nakuru,Malaria,38.7,51.2,133.0,1.0,no,Treated
+2024-04-21,1490,10,M,Kibera,Respiratory infection,36.6,18.0,139.0,1.0,no,Referred
+2024-07-05,624,8,M,Kibera,Antenatal check,,17.2,113.0,1.0,yes,Treated
+2024-12-28,746,39,F,Mathare,Diarrhoea,37.5,45.1,104.0,43.0,no,Treated
+2024-10-09,701,14,M,Nakuru,Malaria,37.5,14.7,112.0,46.0,no,Treated
+2025-08-09,1285,48,M,Kisumu,Respiratory infection,37.3,54.6,119.0,16.0,no,Treated
+2024-06-16,268,39,F,Eldoret,Respiratory infection,37.2,53.6,114.0,37.0,no,Follow-up
+2025-05-15,277,26,F,Eldoret,Respiratory infection,37.9,30.9,127.0,1.0,no,Follow-up
+2024-03-17,1113,45,M,Mathare,Diarrhoea,37.1,57.9,127.0,61.0,no,Treated
+2024-04-26,118,61,F,Nakuru,Injury,,80.0,140.0,102.0,no,Treated
+2024-04-15,1634,15,M,Kibera,Hypertension,36.4,17.8,165.0,2.0,no,Treated
+2024-10-28,341,7,M,Nakuru,Malaria,38.0,26.0,109.0,195.0,no,Referred
+2024-06-26,795,18,F,Mathare,Respiratory infection,36.9,29.5,113.0,47.0,no,Treated
+2025-07-26,222,66,F,Kisumu,Diabetes,36.7,75.6,132.0,5.0,no,Treated
+2024-04-09,679,55,F,Nakuru,Malaria,39.1,66.8,127.0,15.0,no,Treated
+2024-03-07,1715,22,F,Nakuru,Diabetes,36.8,34.6,114.0,62.0,no,Follow-up
+2025-05-18,1642,31,M,Kibera,Malaria,38.2,56.6,134.0,42.0,no,Treated
+2024-04-23,554,32,M,Mathare,Respiratory infection,36.9,43.7,140.0,45.0,no,Treated
+2025-05-28,46,12,M,Kibera,Injury,37.5,29.2,105.0,87.0,no,Treated
+2025-06-24,29,20,F,Eldoret,Injury,36.6,21.1,128.0,26.0,no,Treated
+2025-04-05,1392,34,F,Eldoret,Respiratory infection,37.1,56.3,120.0,57.0,no,Treated
+2025-01-03,1677,30,M,Kibera,Malaria,39.2,32.8,131.0,41.0,no,Treated
+2025-01-07,673,87,M,Kisumu,Respiratory infection,37.3,90.5,154.0,51.0,no,Referred
+2024-08-06,224,55,F,Nakuru,Hypertension,38.1,72.7,170.0,6.0,no,Treated
+2025-08-15,945,38,F,kibera,Diarrhoea,36.8,68.7,142.0,2.0,no,Follow-up
+2024-08-31,103,12,F,Nakuru,Hypertension,36.7,15.9,144.0,,no,Treated
+2024-05-19,1259,16,M,Nakuru,Hypertension,37.1,33.1,151.0,110.0,no,Follow-up
+2024-11-07,1120,29,M,Eldoret,Diarrhoea,36.0,31.0,137.0,10.0,no,Treated
+2024-09-09,1530,12,M,Nakuru,Hypertension,35.8,18.3,128.0,27.0,no,Treated
+2024-03-06,546,45,M,Kisumu,Malaria,38.3,69.8,132.0,40.0,no,Treated
+2024-04-26,1658,10,M,Mathare,Respiratory infection,36.6,16.5,132.0,15.0,yes,Treated
+2025-07-12,820,8,M,Nakuru,Malaria,38.4,21.9,108.0,20.0,no,Treated
+2024-12-12,1371,89,F,Mathare,Malaria,38.7,100.3,148.0,38.0,no,Treated
+2025-06-13,5,21,M,Mathare,Diarrhoea,36.3,42.1,121.0,0.0,no,Treated
+2025-05-10,1654,23,F,Mathare,Hypertension,37.1,29.9,174.0,26.0,no,Referred
+2024-07-27,1722,8,M,kibera,Malaria,38.9,8.5,150.0,31.0,no,Treated
+2024-08-17,1562,33,F,Nakuru,Respiratory infection,37.7,38.1,128.0,71.0,no,Treated
+2024-06-29,511,19,M,Nakuru,Injury,36.6,26.6,131.0,18.0,yes,Treated
+2024-04-06,419,25,F,Mathare,Diabetes,36.9,29.8,136.0,12.0,no,Treated
+2025-05-18,1728,50,F,Kibera,Antenatal check,36.9,75.1,143.0,18.0,no,Treated
+2024-03-22,447,33,M,Kibera,Diabetes,36.6,35.3,123.0,58.0,yes,Treated
+2025-03-14,46,4,M,Eldoret,Malaria,37.4,26.4,115.0,2.0,no,Follow-up
+2025-03-15,160,34,F,Mathare,Malaria,38.6,38.8,134.0,24.0,no,Treated
+2025-07-04,721,61,F,Kisumu,Injury,37.1,67.7,144.0,15.0,no,Treated
+2024-08-25,1704,20,M,Nakuru,Antenatal check,36.2,45.1,131.0,29.0,no,Left before seen
+2025-06-25,1769,7,M,Eldoret,Injury,37.1,18.3,134.0,46.0,no,Follow-up
+2024-06-24,652,35,M,Kisumu,Respiratory infection,37.6,52.0,115.0,14.0,no,Treated
+2025-03-06,1592,6,F,Kibera,Injury,35.8,29.2,122.0,11.0,yes,Referred
+2025-07-04,1267,34,F,Eldoret,Malaria,39.6,37.0,116.0,19.0,no,Treated
+2024-11-03,750,5,F,Kibera,Malaria,38.6,6.4,120.0,18.0,no,Treated
+2024-04-17,1422,26,M,Kibera,Malaria,38.8,51.5,116.0,57.0,yes,Treated
+2025-03-03,1462,55,F,Kibera,Malaria,38.6,73.6,132.0,8.0,no,Follow-up
+2024-12-13,444,1,M,Kibera,Antenatal check,37.6,2.0,119.0,8.0,no,Treated
+2025-06-10,931,38,M,Mathare,Respiratory infection,37.2,60.0,120.0,8.0,no,Treated
+2024-03-21,90,51,F,Kisumu,Injury,37.7,65.4,133.0,35.0,no,Referred
+2024-12-07,1232,21,F,Mathare,Hypertension,36.2,33.1,138.0,8.0,no,Treated
+2024-04-10,864,33,F,Kibera,Antenatal check,37.8,48.8,145.0,83.0,yes,Treated
+2024-05-09,689,24,F,Kisumu,Diarrhoea,37.8,42.1,146.0,24.0,no,Treated
+2025-04-12,1459,42,F,Nakuru,Hypertension,36.1,64.4,134.0,12.0,no,Treated
+2024-05-18,290,57,F,Kibera,Hypertension,36.4,68.9,159.0,48.0,no,Treated
+2024-10-04,927,0,M,Mathare,Antenatal check,36.8,7.2,124.0,21.0,no,Follow-up
+2025-03-20,1253,56,M,Nakuru,Respiratory infection,35.8,65.3,118.0,6.0,no,Treated
+2024-09-01,1192,46,F,Nakuru,Diabetes,37.4,64.7,132.0,59.0,no,Treated
+2024-10-09,1300,17,F,Mathare,Diarrhoea,36.9,26.2,137.0,14.0,no,Treated
+2024-07-17,409,25,F,Eldoret,Diabetes,36.6,34.2,129.0,78.0,no,Follow-up
+2024-08-07,1797,49,F,Kibera,Malaria,38.0,60.3,141.0,51.0,no,Follow-up
+2025-03-09,1484,34,F,Nakuru,Malaria,38.0,54.2,126.0,31.0,no,Treated
+2024-07-22,107,18,F,Nakuru,Injury,36.3,34.0,124.0,111.0,no,Treated
+2024-06-12,298,12,F,Kibera,Malaria,38.3,5.0,138.0,37.0,no,Left before seen
+2024-06-28,1634,31,F,Eldoret,Hypertension,36.0,32.8,158.0,216.0,no,Treated
+2025-05-29,49,40,F,Nakuru,Respiratory infection,37.2,42.0,144.0,89.0,no,Treated
+2024-09-17,1692,48,F,Kisumu,Hypertension,36.4,73.7,145.0,57.0,no,Treated
+2025-05-02,1610,38,F,Nakuru,Hypertension,37.4,45.7,163.0,110.0,no,Left before seen
+2024-08-31,633,25,M,Kibera,Malaria,38.7,38.5,131.0,50.0,no,Treated
+2024-07-30,34,18,F,Nakuru,Diarrhoea,36.2,31.9,137.0,5.0,no,Follow-up
+2024-11-09,1570,16,M,Eldoret,Antenatal check,36.6,23.0,129.0,37.0,no,Referred
+2025-02-14,389,23,F,Eldoret,Malaria,37.5,37.2,141.0,54.0,no,Referred
+2025-08-17,1723,16,M,Kisumu,Injury,36.9,27.2,119.0,16.0,yes,Treated
+2024-09-16,660,41,M,Nakuru,Respiratory infection,37.1,51.1,124.0,198.0,no,Treated
+2025-02-22,171,17,M,Mathare,Malaria,38.5,23.3,117.0,15.0,no,Treated
+2025-05-23,625,31,M,Kisumu,Respiratory infection,37.6,50.9,159.0,68.0,no,Treated
+2024-04-21,746,11,M,Kibera,Malaria,38.2,12.7,127.0,41.0,no,Treated
+2024-11-05,20,28,F,Kisumu,Hypertension,36.6,29.3,155.0,9.0,no,Treated
+2024-04-25,632,17,F,Kisumu,Hypertension,37.4,23.6,151.0,6.0,no,Treated
+2025-02-09,1514,8,M,Kisumu,Respiratory infection,37.3,6.0,,87.0,yes,Follow-up
+2025-08-12,1084,36,F,Kibera,Malaria,39.2,44.5,116.0,68.0,no,Treated
+2024-04-18,734,26,F,Nakuru,Injury,36.7,40.5,121.0,71.0,no,Treated
+2024-12-30,1725,17,M,Mathare,Respiratory infection,37.2,28.4,,28.0,yes,Referred
+2025-08-07,1681,17,F,Kisumu,Respiratory infection,35.6,34.9,127.0,24.0,yes,Referred
+2025-02-22,1285,45,F,Eldoret,Malaria,38.8,56.4,135.0,32.0,no,Treated
+2024-08-31,1562,10,F,Nakuru,Hypertension,36.6,21.4,147.0,69.0,no,Treated
+2024-08-23,1110,42,F,Mathare,Injury,,59.4,150.0,40.0,no,Treated
+2024-03-05,301,43,F,Mathare,Diarrhoea,37.1,71.9,128.0,31.0,no,Treated
+2024-06-27,618,40,F,Eldoret,Malaria,38.2,50.5,141.0,69.0,yes,Treated
+2024-09-23,1356,19,M,Eldoret,Diabetes,37.9,24.7,129.0,57.0,yes,Follow-up
+2025-06-13,1646,23,F,Eldoret,Malaria,39.5,38.2,118.0,59.0,no,Treated
+2024-10-17,447,7,F,Mathare,Diarrhoea,,5.2,122.0,55.0,no,Treated
+2025-01-14,222,28,F,Nakuru,Diarrhoea,37.2,34.8,138.0,11.0,no,Treated
+2024-05-27,367,2,M,mathare,Antenatal check,36.0,2.0,137.0,77.0,no,Treated
+2024-04-30,1249,29,F,Mathare,Hypertension,36.7,33.9,157.0,8.0,no,Referred
+2024-03-18,1325,28,F,Mathare,Respiratory infection,36.5,43.5,125.0,37.0,no,Treated
+2025-04-22,108,32,F,Kibera,Injury,37.1,52.5,140.0,105.0,no,Follow-up
+2024-07-09,1405,41,M,Kibera,Respiratory infection,37.3,46.1,127.0,72.0,no,Treated
+2024-12-06,822,47,F,Kibera,Diarrhoea,36.9,51.4,138.0,67.0,no,Treated
+2024-04-13,187,35,F,Kisumu,Hypertension,37.1,47.7,142.0,4.0,no,Treated
+2025-07-30,1055,50,M,Mathare,Diabetes,37.6,65.5,118.0,119.0,no,Left before seen
+2025-02-12,176,39,F,Eldoret,Injury,37.2,59.4,143.0,8.0,yes,Treated
+2024-09-03,309,41,M,Eldoret,Antenatal check,36.7,61.0,136.0,68.0,no,Referred
+2025-05-29,381,12,M,Mathare,Injury,36.7,23.1,121.0,21.0,no,Treated
+2025-02-10,630,49,F,Kisumu,Malaria,39.0,56.1,151.0,7.0,no,Treated
+2025-05-20,283,47,M,Nakuru,Diarrhoea,37.6,60.0,123.0,7.0,no,Treated
+2025-07-05,1473,41,F,Eldoret,Diabetes,36.9,57.8,147.0,53.0,no,Treated
+2025-06-21,604,26,F,Kisumu,Injury,36.6,60.8,143.0,354.0,yes,Follow-up
+2024-03-01,509,25,M,Nakuru,Malaria,39.4,25.6,137.0,4.0,no,Treated
+2025-05-22,1627,8,M,Eldoret,Malaria,38.3,10.6,120.0,31.0,no,Treated
+2024-12-10,294,13,F,Nakuru,Injury,36.8,31.4,105.0,37.0,no,Treated
+2025-03-22,272,1,F,Nakuru,Diarrhoea,36.9,22.9,121.0,,no,Treated
+2025-03-28,1066,49,F,Mathare,Hypertension,36.4,66.5,143.0,3.0,no,Treated
+2025-02-13,1524,47,F,Mathare,Diabetes,36.4,75.9,144.0,12.0,no,Left before seen
+2025-03-15,1610,36,F,Nakuru,Injury,,52.4,140.0,22.0,no,Follow-up
+2025-03-08,210,9,M,Kibera,Diarrhoea,36.5,23.6,123.0,13.0,no,Follow-up
+2024-08-08,1641,8,F,Mathare,Respiratory infection,37.3,15.8,118.0,56.0,no,Follow-up
+2025-04-18,1334,20,M,Kisumu,Diarrhoea,36.5,16.3,128.0,0.0,no,Treated
+2024-09-14,377,34,F,Mathare,Diarrhoea,37.4,54.7,109.0,20.0,no,Treated
+2024-06-02,1682,25,F,Nakuru,Respiratory infection,37.2,42.1,136.0,190.0,no,Treated
+2024-03-10,22,25,F,kisumu,Antenatal check,37.4,35.2,133.0,10.0,no,Treated
+2024-12-30,43,49,F,Nakuru,Hypertension,36.1,68.5,160.0,2.0,no,Referred
+2024-04-28,256,24,M,Nakuru,Antenatal check,36.2,56.0,135.0,,no,Treated
+2025-08-06,138,38,F,Kisumu,Respiratory infection,37.5,57.6,141.0,140.0,no,Follow-up
+2025-02-13,1373,11,F,Kisumu,Hypertension,,34.5,158.0,66.0,no,Referred
+2025-08-02,540,46,F,Nakuru,Malaria,38.0,62.0,150.0,34.0,no,Referred
+2024-10-13,172,24,F,nakuru,Diarrhoea,,33.5,138.0,8.0,no,Treated
+2024-07-28,1530,40,M,Kibera,Hypertension,36.0,53.0,143.0,38.0,no,Treated
+2025-02-26,440,17,M,Kisumu,Respiratory infection,37.5,34.1,,31.0,no,Treated
+2024-04-06,950,36,F,Nakuru,Respiratory infection,36.8,45.6,126.0,16.0,no,Treated
+2024-09-28,1272,50,F,Nakuru,Malaria,37.9,59.4,123.0,48.0,no,Referred
+2025-03-01,754,32,F,Eldoret,Injury,36.1,39.2,106.0,217.0,no,Left before seen
+2024-09-10,175,22,F,Mathare,Respiratory infection,36.5,46.0,112.0,160.0,no,Treated
+2024-09-07,1748,24,F,Eldoret,Diarrhoea,37.8,34.2,157.0,50.0,no,Referred
+2025-06-02,51,34,M,Mathare,Diarrhoea,36.9,46.5,126.0,139.0,no,Treated
+2024-03-20,552,3,M,Kisumu,Respiratory infection,36.2,20.5,131.0,10.0,yes,Treated
+2024-03-26,1696,21,F,Mathare,Diarrhoea,36.6,28.9,135.0,33.0,no,Treated
+2025-02-23,1161,14,F,Nakuru,Hypertension,36.9,23.8,157.0,113.0,no,Referred
+2024-12-15,724,9,F,Mathare,Hypertension,37.2,24.8,145.0,72.0,no,Treated
+2025-05-18,1768,18,F,Eldoret,Hypertension,37.0,35.0,147.0,3.0,no,Referred
+2025-05-30,1381,18,M,Mathare,Diarrhoea,37.3,47.6,113.0,71.0,no,Treated
+2025-06-18,22,10,M,Kibera,Hypertension,37.1,10.1,136.0,5.0,no,Treated
+2024-10-12,646,1,M,Nakuru,Diarrhoea,36.2,,119.0,9.0,no,Treated
+2024-08-17,338,25,M,Kisumu,Malaria,39.4,40.4,120.0,65.0,no,Follow-up
+2024-08-12,1343,78,F,Kibera,Malaria,38.1,84.7,143.0,46.0,no,Referred
+2024-03-12,268,8,M,Nakuru,Diarrhoea,37.1,19.5,107.0,5.0,yes,Treated
+2024-08-23,1237,7,F,Mathare,Malaria,38.9,7.6,126.0,114.0,no,Treated
+2025-07-13,1139,39,M,Eldoret,Injury,36.8,44.0,,39.0,no,Treated
+2025-01-20,27,11,F,Eldoret,Diabetes,36.5,28.6,140.0,46.0,yes,Treated
+2024-04-27,44,14,F,Kibera,Malaria,39.0,48.7,138.0,57.0,no,Left before seen
+2024-04-04,338,13,M,Nakuru,Respiratory infection,36.8,2.0,122.0,3.0,no,Treated
+2025-05-12,841,28,F,Mathare,Antenatal check,37.9,33.8,138.0,33.0,no,Follow-up
+2025-03-19,1023,61,F,Mathare,Malaria,39.0,90.8,155.0,31.0,no,Treated
+2025-02-27,196,30,F,Nakuru,Diabetes,36.3,35.4,130.0,24.0,no,Treated
+2024-08-15,1697,7,F,Mathare,Hypertension,,19.6,135.0,144.0,no,Treated
+2024-11-28,777,49,F,Eldoret,Hypertension,37.0,68.8,147.0,91.0,no,Treated
+2024-03-22,380,25,F,Mathare,Hypertension,37.0,38.5,161.0,183.0,no,Treated
+2025-01-10,48,36,F,Eldoret,Antenatal check,37.3,55.9,128.0,40.0,no,Treated
+2024-07-04,1640,95,M,Nakuru,Malaria,38.6,120.0,165.0,4.0,no,Treated
+2024-05-20,1060,35,M,Mathare,Diabetes,37.2,44.7,142.0,11.0,no,Treated
+2025-04-16,1250,17,M,Nakuru,Malaria,39.2,24.3,125.0,,no,Follow-up
+2024-06-28,1350,38,F,Eldoret,Diarrhoea,36.5,54.5,123.0,68.0,yes,Treated
+2025-01-01,547,26,M,Kisumu,Respiratory infection,36.9,33.4,137.0,76.0,no,Referred
+2024-09-02,358,55,F,Mathare,Respiratory infection,36.8,72.4,141.0,161.0,no,Treated
+2025-06-04,743,9,F,Eldoret,Malaria,38.3,22.1,119.0,79.0,no,Treated
+2024-07-03,477,30,F,Kibera,Malaria,39.0,36.5,113.0,25.0,no,Treated
+2025-03-31,1414,21,M,Mathare,Hypertension,37.1,20.8,153.0,1.0,no,Treated
+2025-06-13,895,32,F,Nakuru,Diabetes,36.9,40.8,137.0,40.0,no,Treated
+2024-11-09,967,67,M,Eldoret,Diarrhoea,36.7,77.0,127.0,47.0,no,Treated
+2024-03-12,916,27,F,kisumu,Diarrhoea,36.7,47.2,139.0,23.0,no,Treated
+2025-07-16,1365,27,M,Kibera,Respiratory infection,36.9,39.4,128.0,56.0,no,Treated
+2024-10-16,1208,25,M,Kibera,Hypertension,37.0,30.8,139.0,72.0,no,Treated
+2025-02-18,816,9,F,Nakuru,Malaria,38.7,25.1,138.0,67.0,no,Treated
+2024-12-19,1385,10,F,Eldoret,Malaria,38.8,11.9,127.0,9.0,no,Treated
+2025-04-19,1766,16,F,Kisumu,Malaria,38.9,29.0,103.0,72.0,no,Treated
+2025-03-30,78,18,F,Eldoret,Malaria,39.0,27.5,118.0,98.0,yes,Follow-up
+2025-01-17,306,94,F,Mathare,Antenatal check,37.4,120.0,152.0,27.0,no,Treated
+2025-07-08,1657,4,M,Nakuru,Hypertension,36.1,2.0,155.0,40.0,no,Treated
+2024-07-30,239,54,F,Kibera,Respiratory infection,36.8,49.6,141.0,7.0,no,Follow-up
+2024-04-22,1391,27,F,Kibera,Antenatal check,37.1,32.8,148.0,35.0,no,Treated
+2025-06-19,1575,6,F,Eldoret,Respiratory infection,36.4,,136.0,42.0,no,Treated
+2024-04-29,1139,15,M,Mathare,Respiratory infection,36.7,47.0,117.0,45.0,no,Follow-up
+2024-07-26,1036,12,M,Kibera,Hypertension,37.0,28.0,147.0,108.0,no,Treated
+2025-06-12,364,49,M,Kisumu,Diarrhoea,37.3,61.8,132.0,47.0,no,Left before seen
+2024-07-13,688,46,F,Kibera,Respiratory infection,36.8,63.7,130.0,21.0,no,Treated
+2024-04-26,1767,21,M,Eldoret,Hypertension,37.1,25.8,145.0,10.0,no,Treated
+2025-04-21,1000,45,M,Kibera,Antenatal check,37.1,55.4,128.0,6.0,no,Follow-up
+2025-06-04,508,20,M,Eldoret,Injury,36.7,23.3,125.0,65.0,no,Follow-up
+2025-03-09,1383,46,F,Mathare,Malaria,38.5,73.1,161.0,,no,Treated
+2024-07-28,475,12,M,Kisumu,Hypertension,37.2,21.2,137.0,24.0,no,Treated
+2024-11-01,1243,31,M,Mathare,Hypertension,37.8,,136.0,33.0,no,Treated
+2025-02-11,1607,13,M,Kibera,Malaria,38.6,18.5,110.0,52.0,no,Referred
+2025-08-01,901,64,M,Nakuru,Malaria,39.3,77.1,167.0,5.0,no,Treated
+2025-05-31,1257,59,F,Nakuru,Respiratory infection,37.5,64.3,151.0,31.0,no,Follow-up
+2025-05-02,1781,14,M,Nakuru,Injury,35.7,25.0,120.0,84.0,no,Treated
+2025-07-11,763,24,F,Mathare,Diabetes,37.8,36.6,130.0,50.0,no,Treated
+2024-10-31,928,61,M,Nakuru,Diarrhoea,36.6,87.3,131.0,49.0,no,Treated
+2024-08-19,641,15,M,Eldoret,Diarrhoea,37.5,21.3,136.0,21.0,yes,Treated
+2024-07-05,772,38,F,Nakuru,Diarrhoea,37.5,39.7,98.0,117.0,yes,Treated
+2025-03-11,29,21,M,Eldoret,Hypertension,36.9,42.1,164.0,16.0,no,Treated
+2024-04-06,1236,18,F,Kibera,Antenatal check,36.8,30.7,115.0,,no,Referred
+2024-04-11,1005,22,F,Kibera,Malaria,39.0,25.7,129.0,17.0,no,Follow-up
+2024-10-07,479,40,F,Eldoret,Hypertension,37.4,54.3,160.0,5.0,no,Referred
+2025-07-10,1304,47,M,Eldoret,Malaria,38.2,50.0,139.0,13.0,no,Treated
+2024-07-01,385,68,F,Eldoret,Diabetes,36.5,91.1,143.0,40.0,no,Referred
+2025-05-24,1057,39,F,Kibera,Hypertension,36.7,53.2,162.0,63.0,no,Treated
+2024-09-16,850,9,M,Kibera,Diabetes,36.5,19.5,109.0,12.0,no,Referred
+2025-07-17,483,11,M,Eldoret,Diarrhoea,37.7,36.6,125.0,11.0,no,Treated
+2024-07-29,771,95,M,eldoret,Injury,37.0,119.6,157.0,12.0,no,Treated
+2024-12-02,1093,72,F,Kisumu,Diabetes,36.7,77.2,137.0,168.0,no,Left before seen
+2025-01-08,1222,32,M,Kisumu,Antenatal check,37.0,58.5,116.0,37.0,no,Treated
+2024-08-03,1622,34,M,Kisumu,Malaria,39.0,24.7,125.0,14.0,no,Treated
+2025-03-28,1074,42,F,Mathare,Hypertension,37.0,51.8,166.0,59.0,yes,Treated
+2025-03-11,1177,28,M,Kisumu,Malaria,39.1,23.2,150.0,0.0,no,Treated
+2025-02-18,510,95,M,kisumu,Hypertension,36.1,109.4,178.0,6.0,no,Referred
+2025-06-18,1484,40,F,Kibera,Diabetes,37.3,63.0,122.0,91.0,no,Follow-up
+2025-06-20,74,14,M,Eldoret,Malaria,39.6,14.7,131.0,3.0,yes,Treated
+2025-03-25,1469,2,M,Kisumu,Diarrhoea,37.7,6.7,123.0,15.0,no,Follow-up
+2024-03-13,817,23,M,Mathare,Injury,36.8,29.3,121.0,54.0,no,Treated
+2024-12-08,1606,30,M,Eldoret,Diabetes,37.0,44.0,114.0,47.0,no,Follow-up
+2025-03-30,976,29,F,Nakuru,Antenatal check,36.9,45.9,134.0,123.0,no,Treated
+2024-03-16,1189,17,M,Kisumu,Antenatal check,37.3,9.3,139.0,93.0,no,Treated
+2025-03-10,59,6,M,Kibera,Malaria,39.3,22.2,118.0,26.0,no,Treated
+2024-03-23,1370,30,M,Eldoret,Hypertension,37.3,49.2,147.0,130.0,no,Treated
+2024-06-23,787,21,M,Kisumu,Diabetes,37.5,23.4,116.0,9.0,no,Treated
+2025-08-09,1624,35,M,Nakuru,Injury,37.1,56.2,121.0,41.0,no,Treated
+2024-08-16,1026,16,M,Mathare,Diabetes,36.9,13.9,142.0,5.0,no,Treated
+2024-03-17,781,49,F,Kibera,Hypertension,37.0,64.3,169.0,36.0,no,Referred
+2024-12-04,873,19,F,Nakuru,Hypertension,37.3,37.1,140.0,46.0,yes,Treated
+2024-06-08,332,40,F,Mathare,Diarrhoea,36.1,,114.0,80.0,no,Treated
+2025-06-02,1607,46,F,Eldoret,Diarrhoea,37.8,71.0,129.0,43.0,no,Follow-up
+2024-06-02,1271,60,F,Eldoret,Hypertension,37.2,76.4,147.0,10.0,no,Treated
+2025-06-20,1428,16,M,Mathare,Malaria,39.3,25.7,107.0,29.0,no,Treated
+2025-01-16,331,19,F,Eldoret,Respiratory infection,36.2,30.3,120.0,319.0,no,Treated
+2024-09-25,111,40,M,Eldoret,Antenatal check,36.9,49.3,140.0,1.0,no,Treated
+2025-01-17,489,64,F,Nakuru,Antenatal check,36.8,82.0,125.0,17.0,no,Treated
+2024-04-17,447,15,M,Kibera,Respiratory infection,37.1,38.0,111.0,18.0,no,Follow-up
+2025-03-14,1116,23,F,Nakuru,Diabetes,36.8,45.4,121.0,80.0,no,Treated
+2024-10-07,235,12,F,Kibera,Malaria,38.7,17.8,107.0,143.0,no,Treated
+2024-10-30,369,37,M,eldoret,Respiratory infection,37.2,59.2,129.0,14.0,no,Treated
+2024-08-27,1297,26,F,Eldoret,Diarrhoea,36.5,45.5,143.0,16.0,no,Treated
+2024-09-29,809,8,M,Kibera,Diarrhoea,36.9,32.1,122.0,75.0,yes,Treated
+2025-08-05,674,24,M,Eldoret,Malaria,39.2,17.3,135.0,25.0,no,Treated
+2025-08-16,1566,4,F,Mathare,Respiratory infection,36.3,20.6,122.0,69.0,no,Left before seen
+2024-06-10,263,42,F,Kisumu,Injury,37.6,52.7,117.0,105.0,no,Treated
+2024-09-04,1692,6,M,Mathare,Antenatal check,36.7,5.2,138.0,132.0,yes,Treated
+2024-12-06,1634,28,M,Kibera,Diarrhoea,36.6,,128.0,49.0,yes,Left before seen
+2024-05-15,34,12,F,Nakuru,Malaria,37.2,24.8,114.0,150.0,no,Treated
+2024-08-03,1340,16,F,Nakuru,Injury,37.3,19.7,140.0,27.0,no,Treated
+2024-10-23,636,25,F,Kisumu,Malaria,37.6,42.6,105.0,35.0,no,Treated
+2025-01-23,45,8,F,Kibera,Respiratory infection,36.9,20.1,139.0,91.0,yes,Treated
+2024-10-09,788,61,M,Nakuru,Malaria,39.2,83.1,136.0,17.0,yes,Left before seen
+2025-01-08,1221,25,F,Mathare,Antenatal check,36.7,26.0,151.0,66.0,no,Treated
+2024-09-03,150,37,F,Kibera,Diarrhoea,37.0,38.1,122.0,130.0,yes,Treated
+2024-10-03,1408,80,M,Kibera,Diabetes,36.9,88.2,130.0,5.0,yes,Treated
+2025-03-28,1448,53,F,Mathare,Diabetes,37.4,69.8,137.0,23.0,no,Treated
+2025-07-25,1247,11,M,Mathare,Antenatal check,36.7,14.2,128.0,16.0,no,Treated
+2024-07-26,1107,30,M,Nakuru,Malaria,38.0,39.7,140.0,150.0,no,Follow-up
+2025-03-18,1674,16,F,mathare,Malaria,38.8,30.5,126.0,17.0,no,Treated
+2025-01-27,1121,39,M,Nakuru,Hypertension,37.6,61.5,142.0,131.0,no,Treated
+2025-04-02,1767,5,F,Kibera,Diarrhoea,36.2,16.7,132.0,15.0,no,Treated
+2024-08-11,845,40,F,Nakuru,Antenatal check,36.9,28.4,129.0,32.0,no,Treated
+2025-01-13,237,23,F,Kisumu,Malaria,39.5,37.1,123.0,,yes,Treated
+2024-04-22,1438,6,M,Eldoret,Antenatal check,36.6,,137.0,12.0,no,Treated
+2024-10-06,682,45,F,Eldoret,Malaria,39.3,51.0,141.0,63.0,no,Treated
+2024-09-03,1602,14,F,Eldoret,Malaria,38.9,22.7,132.0,4.0,no,Treated
+2024-10-28,1730,21,F,Mathare,Respiratory infection,36.9,22.6,104.0,151.0,no,Treated
+2025-02-26,609,40,M,Nakuru,Malaria,39.3,52.4,113.0,5.0,no,Treated
+2025-06-24,232,22,F,Nakuru,Antenatal check,37.5,26.0,139.0,12.0,yes,Treated
+2025-01-24,1470,39,M,Eldoret,Diarrhoea,37.1,54.1,133.0,79.0,no,Treated
+2024-12-03,843,27,F,Nakuru,Respiratory infection,37.1,32.9,125.0,63.0,no,Treated
+2025-01-29,635,19,F,Kisumu,Respiratory infection,36.9,26.1,115.0,20.0,no,Referred
+2025-04-02,232,42,F,Kibera,Malaria,38.2,58.5,117.0,127.0,no,Treated
+2024-12-27,1731,28,F,Kibera,Malaria,37.0,30.5,124.0,109.0,no,Follow-up
+2025-05-13,1452,18,F,Nakuru,Antenatal check,36.6,25.3,147.0,25.0,no,Follow-up
+2024-06-12,264,68,M,Kibera,Respiratory infection,36.8,93.7,141.0,35.0,no,Treated
+2024-10-31,161,7,M,Mathare,Respiratory infection,38.1,14.0,111.0,36.0,no,Treated
+2024-10-25,1207,18,F,Eldoret,Diarrhoea,36.9,31.4,133.0,6.0,no,Treated
+2025-07-17,1304,19,M,Mathare,Respiratory infection,36.8,22.9,128.0,8.0,no,Referred
+2024-06-14,690,86,M,Kibera,Injury,36.9,95.0,164.0,11.0,no,Treated
+2025-06-03,333,23,M,Kisumu,Diarrhoea,36.6,30.9,153.0,26.0,no,Treated
+2024-05-02,475,15,F,Kibera,Hypertension,36.8,21.6,142.0,17.0,no,Follow-up
+2024-06-21,964,27,F,kisumu,Malaria,38.0,33.5,113.0,18.0,no,Referred
+2024-06-15,691,-1,M,Nakuru,Malaria,38.3,11.8,100.0,25.0,no,Treated
+2024-03-11,301,17,F,Mathare,Hypertension,37.3,14.4,167.0,82.0,no,Follow-up
+2024-03-11,1494,5,M,Kisumu,Injury,36.5,13.7,,56.0,no,Treated
+2025-06-22,760,60,F,Eldoret,Diabetes,36.2,72.6,151.0,1.0,no,Treated
+2025-05-21,44,42,M,Kibera,Injury,37.4,48.3,133.0,145.0,no,Treated
+2025-01-04,506,20,M,Mathare,Diabetes,37.3,22.3,116.0,16.0,yes,Follow-up
+2025-01-10,1222,23,M,Kibera,Antenatal check,37.4,42.0,94.0,20.0,no,Treated
+2024-11-08,1529,54,F,Kisumu,Antenatal check,36.9,84.8,147.0,73.0,no,Treated
+2024-05-30,841,51,M,Kisumu,Injury,36.0,68.9,146.0,2.0,no,Referred
+2024-10-31,1636,50,M,Kibera,Diarrhoea,36.6,72.1,129.0,71.0,no,Treated
+2025-06-29,1094,47,F,Mathare,Respiratory infection,36.1,57.5,134.0,29.0,no,Treated
+2025-04-17,1249,35,M,Kibera,Diabetes,36.5,44.8,105.0,26.0,no,Referred
+2024-12-09,724,39,F,Kibera,Diarrhoea,35.8,51.3,149.0,3.0,no,Treated
+2025-07-23,806,15,F,Kisumu,Diabetes,37.3,17.9,108.0,25.0,yes,Treated
+2024-06-08,1526,34,M,Kibera,Respiratory infection,36.3,41.0,125.0,12.0,yes,Treated
+2025-05-08,591,45,F,Nakuru,Respiratory infection,36.9,53.8,126.0,12.0,no,Follow-up
+2024-07-15,598,29,F,Mathare,Diabetes,37.0,42.1,130.0,39.0,no,Left before seen
+2025-03-25,130,20,M,Eldoret,Hypertension,36.4,25.3,167.0,111.0,no,Treated
+2025-03-15,988,49,F,Nakuru,Malaria,38.5,56.2,138.0,38.0,yes,Treated
+2024-11-29,1784,68,M,Eldoret,Malaria,37.8,82.5,153.0,52.0,no,Treated
+2025-06-02,29,73,F,Mathare,Malaria,39.7,92.1,146.0,148.0,no,Treated
+2024-06-28,367,89,F,Nakuru,Antenatal check,36.4,115.7,168.0,36.0,no,Follow-up
+2025-01-15,1145,9,M,Eldoret,Diarrhoea,37.4,5.2,117.0,,no,Referred
+2024-05-08,833,63,F,Mathare,Diabetes,37.3,69.2,138.0,35.0,no,Treated
+2025-07-28,1076,32,F,Nakuru,Respiratory infection,36.6,39.1,122.0,33.0,no,Left before seen
+2025-03-16,1476,21,F,Nakuru,Antenatal check,36.0,35.3,115.0,0.0,no,Referred
+2024-12-20,851,25,F,Eldoret,Malaria,39.0,19.3,122.0,21.0,no,Follow-up
+2024-08-23,932,23,F,Mathare,Malaria,38.4,30.3,140.0,17.0,yes,Treated
+2024-08-24,144,24,F,Kisumu,Respiratory infection,36.8,47.7,125.0,28.0,no,Follow-up
+2025-03-31,421,61,M,Eldoret,Diarrhoea,37.0,68.5,149.0,64.0,no,Treated
+2024-06-28,595,33,F,Kibera,Antenatal check,36.4,40.2,116.0,82.0,no,Treated
+2024-10-02,834,51,F,Mathare,Malaria,38.5,64.0,135.0,51.0,yes,Treated
+2025-01-16,241,43,F,Kibera,Diarrhoea,36.7,56.5,130.0,47.0,yes,Treated
+2025-01-14,1488,17,F,Mathare,Injury,37.2,47.4,112.0,50.0,no,Treated
+2024-08-18,1767,19,M,Eldoret,Hypertension,37.2,31.0,145.0,48.0,yes,Treated
+2024-12-27,923,19,F,Kisumu,Diarrhoea,36.3,32.6,129.0,5.0,no,Treated
+2025-05-19,873,28,F,Mathare,Malaria,38.5,42.8,121.0,69.0,no,Treated
+2025-03-13,1639,13,F,Kisumu,Malaria,,36.7,113.0,13.0,no,Treated
+2024-05-14,379,9,F,Nakuru,Respiratory infection,37.3,14.9,86.0,49.0,no,Treated
+2024-11-24,742,52,F,Mathare,Malaria,38.5,76.8,120.0,,yes,Treated
+2025-04-18,1190,4,F,Kibera,Hypertension,36.2,3.0,153.0,26.0,no,Treated
+2024-10-08,904,13,F,Kisumu,Antenatal check,36.9,12.0,136.0,8.0,no,Treated
+2024-08-03,251,16,F,Eldoret,Antenatal check,36.5,,121.0,46.0,no,Follow-up
+2025-06-19,1259,37,M,Mathare,Injury,36.4,45.1,145.0,162.0,no,Referred
+2024-11-14,788,89,F,Kisumu,Diabetes,35.7,107.5,150.0,18.0,yes,Follow-up
+2024-06-02,535,41,M,Kibera,Respiratory infection,36.0,52.9,138.0,152.0,no,Treated
+2024-03-05,945,13,F,Nakuru,Respiratory infection,36.9,37.1,136.0,52.0,no,Treated
+2025-04-14,38,32,F,Eldoret,Diarrhoea,36.5,42.1,123.0,39.0,no,Treated
+2025-03-11,110,59,M,Kibera,Hypertension,37.3,59.0,147.0,2.0,no,Left before seen
+2025-07-10,184,38,F,Kisumu,Diarrhoea,37.1,29.9,131.0,56.0,no,Treated
+2025-07-03,1236,5,M,Kibera,Hypertension,36.6,,149.0,17.0,no,Treated
+2025-06-27,652,23,F,Mathare,Diabetes,36.7,29.8,114.0,20.0,no,Referred
+2024-08-26,11,35,F,Eldoret,Malaria,38.2,42.7,117.0,19.0,no,Treated
+2025-07-16,1563,45,F,Eldoret,Malaria,38.9,62.0,127.0,29.0,no,Treated
+2025-05-06,462,19,F,Mathare,Injury,36.7,21.4,115.0,103.0,no,Follow-up
+2025-07-12,693,39,F,Mathare,Antenatal check,37.3,61.0,126.0,26.0,yes,Treated
+2024-10-21,1326,52,F,Kisumu,Malaria,38.8,64.0,140.0,8.0,no,Treated
+2025-07-10,296,27,M,Kibera,Injury,37.6,37.3,121.0,19.0,no,Follow-up
+2025-03-11,240,8,F,Kibera,Respiratory infection,37.2,13.7,134.0,11.0,yes,Treated
+2025-06-24,1261,5,F,Mathare,Hypertension,37.3,22.5,124.0,12.0,no,Referred
+2024-04-23,601,35,F,Kibera,Malaria,39.2,57.8,142.0,21.0,no,Treated
+2024-06-13,911,9,F,Mathare,Respiratory infection,36.8,21.4,126.0,29.0,no,Treated
+2024-03-23,776,41,M,Kisumu,Malaria,38.7,41.7,139.0,12.0,no,Treated
+2024-08-24,1145,92,M,Eldoret,Respiratory infection,37.2,108.1,161.0,7.0,no,Treated
+2024-04-01,1416,30,M,Mathare,Malaria,38.8,42.7,131.0,33.0,no,Treated
+2025-02-04,835,15,M,Kisumu,Antenatal check,,25.4,102.0,19.0,no,Treated
+2024-03-09,871,30,F,Mathare,Hypertension,36.8,47.7,158.0,58.0,no,Referred
+2025-03-29,1450,32,F,Kisumu,Malaria,37.6,18.4,111.0,23.0,no,Treated
+2024-11-18,1477,13,F,Kisumu,Respiratory infection,36.6,19.6,117.0,53.0,no,Treated
+2024-08-26,1039,46,M,Mathare,Malaria,38.9,63.1,146.0,95.0,no,Follow-up
+2025-08-01,1328,49,M,Kisumu,Hypertension,36.3,71.7,151.0,92.0,no,Treated
+2024-11-03,728,-1,M,Kibera,Diarrhoea,37.5,6.6,137.0,,yes,Treated
+2025-03-30,962,95,F,Mathare,Malaria,38.5,108.3,139.0,33.0,yes,Treated
+2024-08-19,199,2,M,Eldoret,Malaria,38.6,2.0,129.0,99.0,no,Follow-up
+2025-01-11,1687,30,F,Mathare,Diarrhoea,37.0,34.4,136.0,7.0,no,Referred
+2024-09-29,1409,32,M,Eldoret,Diarrhoea,37.2,33.7,132.0,13.0,no,Treated
+2024-06-21,684,28,F,kisumu,Respiratory infection,36.4,43.6,136.0,83.0,yes,Referred
+2024-12-16,109,17,M,Nakuru,Malaria,39.2,42.9,113.0,18.0,no,Treated
+2025-08-10,22,26,M,Kisumu,Injury,37.0,34.8,123.0,51.0,yes,Follow-up
+2025-04-06,983,86,F,Eldoret,Hypertension,36.5,101.0,179.0,60.0,no,Follow-up
+2024-06-18,444,18,M,Kisumu,Diarrhoea,36.4,27.1,136.0,23.0,yes,Referred
+2024-03-02,1676,25,M,Mathare,Hypertension,37.6,33.6,160.0,145.0,no,Treated
+2024-04-16,837,58,F,Mathare,Diarrhoea,36.3,76.7,122.0,2.0,no,Treated
+2025-03-03,1552,50,F,Eldoret,Hypertension,37.5,76.1,156.0,13.0,no,Referred
+2024-03-12,43,3,F,Eldoret,Respiratory infection,36.9,17.1,117.0,9.0,no,Treated
+2024-03-14,307,9,F,Kibera,Diabetes,36.8,12.8,117.0,88.0,no,Left before seen
+2025-04-04,1052,52,F,Kisumu,Malaria,39.6,72.9,138.0,18.0,no,Treated
+2025-02-08,1059,22,M,Mathare,Respiratory infection,37.5,34.7,132.0,3.0,no,Treated
+2025-02-12,1626,38,F,eldoret,Injury,36.9,43.5,140.0,141.0,no,Follow-up
+2024-06-10,1712,8,M,Mathare,Diarrhoea,36.8,5.4,126.0,2.0,no,Treated
+2025-03-19,1329,45,F,Kisumu,Malaria,39.7,57.9,121.0,96.0,no,Treated
+2025-04-10,1289,28,M,nakuru,Malaria,38.1,41.6,125.0,20.0,no,Treated
+2024-10-10,1169,46,F,Kisumu,Antenatal check,36.9,55.2,143.0,63.0,no,Treated
+2025-07-07,310,19,F,Kibera,Diabetes,35.8,34.1,112.0,6.0,no,Treated
+2024-03-09,1664,8,F,Mathare,Malaria,37.3,21.3,,12.0,yes,Treated
+2024-03-04,1201,14,F,Nakuru,Diabetes,36.4,30.4,149.0,38.0,no,Treated
+2025-02-21,1620,22,F,Eldoret,Respiratory infection,37.5,25.7,121.0,32.0,no,Treated
+2024-12-13,152,6,M,Kibera,Diarrhoea,36.5,6.4,134.0,111.0,no,Treated
+2024-08-28,683,26,F,Kisumu,Hypertension,37.3,29.3,117.0,20.0,no,Treated
+2024-11-10,216,24,F,Kibera,Diarrhoea,38.1,43.9,119.0,8.0,no,Treated
+2025-01-28,1526,4,F,Kibera,Diarrhoea,37.4,2.0,120.0,25.0,no,Left before seen
+2024-09-15,1703,12,M,Kibera,Antenatal check,37.9,19.4,120.0,32.0,no,Treated
+2024-04-20,1579,61,F,Kisumu,Malaria,38.8,73.7,132.0,50.0,no,Treated
+2025-04-01,692,50,M,Kisumu,Injury,37.0,64.5,129.0,71.0,no,Left before seen
+2025-06-29,443,69,F,Kisumu,Respiratory infection,35.9,67.4,134.0,91.0,no,Treated
+2024-05-06,48,10,M,Nakuru,Diarrhoea,36.2,16.7,133.0,20.0,yes,Follow-up
+2024-10-18,1212,18,F,Kibera,Respiratory infection,37.3,32.6,131.0,75.0,no,Follow-up
+2024-07-21,472,18,F,Kisumu,Respiratory infection,37.2,37.2,121.0,8.0,no,Treated
+2024-10-25,1512,21,M,Nakuru,Diabetes,36.5,31.0,119.0,9.0,no,Follow-up
+2024-11-30,749,25,M,Kibera,Hypertension,37.6,51.1,155.0,9.0,no,Treated
+2024-03-29,595,17,M,Mathare,Malaria,38.8,17.2,134.0,13.0,no,Treated
+2024-03-26,121,6,M,Eldoret,Respiratory infection,37.5,7.1,104.0,25.0,yes,Treated
+2024-05-11,1560,10,F,Mathare,Antenatal check,36.3,23.3,129.0,103.0,no,Treated
+2024-08-25,1620,15,M,Nakuru,Diarrhoea,,28.8,133.0,142.0,no,Treated
+2025-04-21,1202,44,M,Eldoret,Hypertension,36.7,49.1,152.0,24.0,yes,Treated
+2025-01-05,1030,64,F,Kisumu,Malaria,39.3,85.6,156.0,32.0,yes,Treated
+2025-01-20,1518,32,M,Nakuru,Respiratory infection,,30.8,116.0,1.0,no,Referred
+2025-08-18,1418,5,F,Kibera,Respiratory infection,36.6,7.0,109.0,124.0,no,Referred
+2024-12-24,439,11,F,Mathare,Malaria,39.0,12.2,132.0,17.0,no,Follow-up
+2024-05-13,1595,31,M,Kibera,Antenatal check,37.0,45.0,118.0,33.0,no,Treated
+2024-03-31,1738,7,F,Mathare,Diarrhoea,36.5,8.5,126.0,33.0,no,Treated
+2025-06-25,1609,24,F,Kibera,Diarrhoea,36.5,24.8,,,no,Treated
+2025-03-13,364,12,F,Kibera,Injury,37.7,15.6,95.0,21.0,yes,Follow-up
+2025-06-26,107,48,F,Mathare,Respiratory infection,36.8,56.8,129.0,17.0,no,Treated
+2024-03-11,538,24,M,Nakuru,Respiratory infection,36.7,23.7,129.0,19.0,no,Treated
+2024-03-26,1048,11,F,Nakuru,Injury,36.2,12.4,125.0,53.0,no,Treated
+2025-06-24,1225,66,M,Kibera,Diarrhoea,37.6,93.0,145.0,40.0,no,Treated
+2024-08-19,934,48,M,Eldoret,Diabetes,36.9,55.8,135.0,59.0,no,Follow-up
+2025-07-14,1750,11,M,Mathare,Respiratory infection,37.8,26.9,135.0,13.0,no,Treated
+2024-08-15,1458,15,F,Eldoret,Diarrhoea,37.1,23.7,124.0,31.0,no,Referred
+2025-02-08,786,8,F,Eldoret,Diabetes,36.4,18.4,115.0,8.0,no,Treated
+2025-07-10,384,53,F,Nakuru,Diarrhoea,37.3,64.4,134.0,,no,Treated
+2025-03-06,1359,7,M,Kibera,Injury,37.3,20.0,93.0,11.0,yes,Treated
+2024-08-28,1054,20,M,Eldoret,Hypertension,36.9,27.9,144.0,39.0,no,Referred
+2024-08-14,45,49,M,Mathare,Diarrhoea,36.7,54.6,127.0,52.0,no,Left before seen
+2024-12-06,1155,44,M,Nakuru,Diabetes,36.9,37.6,125.0,,no,Treated
+2024-05-22,675,8,M,Nakuru,Injury,37.2,15.7,117.0,86.0,no,Treated
+2024-04-09,332,18,F,Eldoret,Malaria,38.4,40.4,135.0,12.0,no,Referred
+2024-04-16,530,43,F,Nakuru,Antenatal check,37.0,45.6,144.0,14.0,no,Treated
+2024-06-18,577,10,F,Eldoret,Injury,36.9,7.3,119.0,13.0,no,Left before seen
+2025-02-05,1263,19,M,Kisumu,Respiratory infection,,14.0,106.0,163.0,no,Treated
+2025-04-17,233,45,F,Nakuru,Respiratory infection,37.6,50.1,129.0,21.0,no,Treated
+2025-02-14,945,15,F,Kisumu,Respiratory infection,36.6,22.6,119.0,89.0,no,Left before seen
+2024-05-24,1526,95,M,Nakuru,Respiratory infection,36.7,115.8,146.0,95.0,no,Treated
+2024-11-28,1747,34,F,Kibera,Diabetes,37.0,39.8,116.0,11.0,no,Treated
+2024-12-24,440,34,M,Kibera,Antenatal check,37.5,45.9,123.0,55.0,no,Treated
+2025-04-03,936,30,F,Eldoret,Respiratory infection,36.5,38.5,156.0,67.0,no,Treated
+2024-09-13,1657,28,F,Kisumu,Malaria,38.7,26.1,118.0,39.0,no,Treated
+2025-05-14,733,32,M,Eldoret,Antenatal check,36.1,38.5,128.0,63.0,no,Follow-up
+2024-06-26,1236,1,M,Kisumu,Malaria,39.2,23.3,111.0,78.0,no,Treated
+2024-06-18,376,9,M,Kisumu,Diarrhoea,37.8,21.7,136.0,4.0,no,Treated
+2025-01-05,363,35,F,Kibera,Malaria,39.2,27.9,122.0,7.0,no,Treated
+2025-01-07,1257,1,F,Kibera,Injury,37.5,12.9,121.0,99.0,no,Follow-up
+2024-09-25,1710,40,F,Kisumu,Hypertension,35.9,54.0,148.0,0.0,no,Follow-up
+2024-06-25,145,27,F,Eldoret,Malaria,39.0,39.6,121.0,27.0,no,Referred
+2025-04-07,1036,44,F,Nakuru,Respiratory infection,36.4,59.0,136.0,122.0,no,Treated
+2024-06-29,1615,28,F,Kisumu,Diarrhoea,37.0,38.1,157.0,6.0,no,Referred
+2025-02-16,996,60,F,Mathare,Antenatal check,37.3,82.0,147.0,161.0,no,Follow-up
+2024-05-21,902,16,M,eldoret,Antenatal check,37.1,19.6,123.0,273.0,no,Left before seen
+2025-06-14,1790,38,M,Nakuru,Diarrhoea,36.4,49.9,133.0,103.0,no,Follow-up
+2024-09-05,1410,23,F,Eldoret,Hypertension,37.4,43.8,159.0,12.0,no,Referred
+2024-06-10,1018,51,M,Eldoret,Respiratory infection,37.7,52.4,131.0,10.0,no,Treated
+2024-06-28,704,16,F,Kisumu,Antenatal check,37.2,,120.0,21.0,no,Referred
+2025-03-24,623,12,M,Nakuru,Diabetes,37.3,14.3,130.0,110.0,no,Left before seen
+2025-06-04,1021,51,M,Eldoret,Injury,35.8,60.1,129.0,,no,Treated
+2025-08-21,1329,12,M,Kibera,Malaria,38.2,25.7,127.0,0.0,no,Treated
+2024-08-13,203,27,M,Nakuru,Malaria,39.3,23.8,,1.0,no,Treated
+2024-07-27,1512,42,M,Kibera,Malaria,38.7,54.4,135.0,27.0,no,Follow-up
+2024-10-21,1379,16,M,Eldoret,Hypertension,35.8,27.1,160.0,171.0,no,Referred
+2025-01-08,1026,15,M,Eldoret,Injury,37.1,25.5,119.0,101.0,yes,Follow-up
+2024-10-16,277,50,F,Mathare,Respiratory infection,36.9,65.1,125.0,27.0,no,Treated
+2024-03-13,1284,3,F,Kibera,Respiratory infection,37.4,24.1,110.0,27.0,no,Treated
+2024-03-18,18,6,M,kisumu,Antenatal check,36.6,10.6,144.0,107.0,no,Referred
+2024-11-23,896,20,F,Eldoret,Respiratory infection,36.6,26.0,113.0,13.0,yes,Treated
+2024-07-06,1499,57,F,Nakuru,Malaria,38.2,70.7,145.0,2.0,no,Treated
+2025-01-14,1375,24,M,Kibera,Malaria,37.4,37.2,135.0,93.0,no,Treated
+2025-01-16,1413,21,M,Kibera,Diabetes,36.1,32.4,119.0,32.0,no,Treated
+2024-10-11,1051,29,M,Kisumu,Injury,37.0,35.0,136.0,38.0,no,Referred
+2025-01-25,1774,17,M,Nakuru,Hypertension,36.3,26.8,134.0,10.0,yes,Treated
+2025-04-30,321,19,F,Nakuru,Malaria,39.3,25.1,121.0,107.0,no,Treated
+2025-08-13,331,24,F,Mathare,Diabetes,36.8,48.0,123.0,10.0,no,Treated
+2024-09-23,1342,23,F,Kisumu,Respiratory infection,36.4,40.1,121.0,3.0,no,Follow-up
+2025-05-19,1014,22,M,Mathare,Hypertension,35.8,25.9,154.0,13.0,no,Treated
+2024-03-24,1035,31,F,Kisumu,Malaria,38.6,42.2,153.0,10.0,no,Treated
+2025-03-23,1149,13,F,kisumu,Diabetes,37.5,14.3,123.0,11.0,no,Referred
+2025-06-27,1209,15,M,Kisumu,Antenatal check,37.3,35.1,116.0,33.0,no,Treated
+2025-04-26,960,11,M,Eldoret,Antenatal check,37.3,23.8,127.0,80.0,no,Treated
+2024-10-13,737,64,M,Mathare,Hypertension,37.1,82.1,160.0,2.0,no,Follow-up
+2024-07-19,783,39,F,Nakuru,Malaria,39.2,52.3,113.0,40.0,yes,Referred
+2025-05-12,1094,24,F,Kibera,Diabetes,36.5,55.4,108.0,79.0,no,Treated
+2024-03-10,789,43,M,Kisumu,Respiratory infection,36.5,51.4,141.0,2.0,no,Follow-up
+2024-08-01,196,32,F,Mathare,Diarrhoea,37.0,40.0,122.0,61.0,no,Left before seen
+2024-06-14,25,33,M,Kibera,Malaria,38.1,52.3,137.0,37.0,no,Treated
+2024-11-21,1010,39,F,Eldoret,Diarrhoea,36.6,51.0,132.0,29.0,no,Follow-up
+2024-03-21,505,6,M,Eldoret,Injury,36.2,14.9,116.0,66.0,yes,Treated
+2024-09-04,1234,17,F,Eldoret,Diarrhoea,36.3,25.0,113.0,59.0,no,Treated
+2024-11-17,688,24,M,Kibera,Diabetes,36.0,48.0,131.0,37.0,no,Referred
+2024-08-20,836,11,F,Eldoret,Injury,37.0,23.3,146.0,7.0,no,Treated
+2025-08-14,1444,64,F,Mathare,Diarrhoea,36.9,72.8,136.0,79.0,no,Treated
+2024-03-12,1705,52,F,Kibera,Diarrhoea,,81.6,137.0,134.0,no,Treated
+2024-03-17,1396,7,F,Eldoret,Injury,37.2,6.0,115.0,23.0,no,Treated
+2024-04-25,1295,8,M,Mathare,Malaria,38.1,12.2,102.0,27.0,no,Referred
+2025-05-08,1789,8,M,Kibera,Hypertension,,14.5,135.0,9.0,no,Treated
+2024-09-10,504,61,F,Mathare,Antenatal check,37.4,72.6,136.0,,no,Treated
+2025-07-06,1052,18,M,Kibera,Diarrhoea,36.7,28.0,116.0,118.0,no,Treated
+2024-09-06,37,95,F,Mathare,Diarrhoea,36.8,93.6,144.0,166.0,no,Treated
+2024-05-26,404,57,F,Kisumu,Diabetes,36.1,72.9,136.0,8.0,yes,Treated
+2024-06-25,829,38,F,Kisumu,Respiratory infection,36.4,54.8,125.0,112.0,no,Treated
+2024-06-20,1094,43,F,Eldoret,Diabetes,37.6,50.4,140.0,100.0,no,Treated
+2024-08-09,1797,9,F,Kisumu,Respiratory infection,37.7,15.8,108.0,169.0,yes,Treated
+2025-02-08,642,17,M,Eldoret,Diarrhoea,35.4,42.7,96.0,1.0,no,Treated
+2024-09-15,775,28,F,Kisumu,Respiratory infection,36.4,33.3,133.0,100.0,no,Treated
+2025-01-13,988,24,M,Nakuru,Diarrhoea,37.4,32.0,129.0,138.0,no,Treated
+2024-07-11,227,20,F,Eldoret,Malaria,38.8,37.6,142.0,31.0,yes,Treated
+2024-12-02,1050,26,F,Kibera,Hypertension,36.8,32.7,180.0,13.0,no,Treated
+2024-07-09,466,89,F,Kisumu,Antenatal check,36.4,107.8,135.0,76.0,yes,Referred
+2024-08-12,365,8,F,Nakuru,Injury,36.2,8.0,144.0,27.0,no,Treated
+2024-07-02,157,31,M,Nakuru,Diarrhoea,37.2,54.3,117.0,7.0,no,Treated
+2025-03-28,185,6,M,Eldoret,Respiratory infection,37.3,18.2,120.0,4.0,no,Left before seen
+2025-08-10,575,40,M,Kibera,Diarrhoea,37.2,52.6,120.0,109.0,no,Treated
+2025-08-17,1748,12,M,Eldoret,Diabetes,37.6,22.5,126.0,23.0,no,Treated
+2024-04-09,589,46,F,Kibera,Injury,36.9,59.5,116.0,40.0,no,Treated
+2025-04-30,863,8,M,Mathare,Diabetes,37.0,24.0,121.0,7.0,no,Left before seen
+2024-04-07,681,47,F,Kibera,Malaria,37.9,38.9,110.0,14.0,no,Treated
+2024-04-28,989,67,M,Kisumu,Malaria,37.6,82.3,158.0,7.0,yes,Treated
+2024-10-25,1402,37,M,Mathare,Injury,36.3,54.5,144.0,3.0,no,Treated
+2024-12-29,1784,84,F,Kisumu,Diarrhoea,36.1,101.0,137.0,8.0,no,Treated
+2025-04-08,1329,58,M,Kibera,Diarrhoea,36.7,78.3,142.0,77.0,no,Treated
+2024-06-23,470,34,F,Kibera,Diarrhoea,37.4,54.9,130.0,22.0,no,Treated
+2024-12-31,163,25,F,Mathare,Malaria,37.4,46.5,107.0,20.0,no,Referred
+2024-09-16,768,21,M,Eldoret,Respiratory infection,36.7,21.9,138.0,5.0,no,Follow-up
+2025-07-02,83,37,M,Mathare,Injury,37.5,55.8,126.0,17.0,no,Treated
+2024-10-08,377,29,F,Eldoret,Malaria,38.1,46.3,135.0,10.0,no,Treated
+2025-05-04,18,13,M,Nakuru,Respiratory infection,37.4,19.8,,17.0,no,Follow-up
+2025-01-02,1361,29,F,Kisumu,Respiratory infection,37.0,22.0,145.0,150.0,no,Treated
+2024-04-26,421,53,M,Kibera,Injury,37.0,79.3,126.0,40.0,no,Referred
+2024-04-30,420,13,F,Kisumu,Respiratory infection,37.0,10.1,118.0,21.0,no,Treated
+2025-03-04,903,77,M,Eldoret,Injury,37.4,91.2,,27.0,no,Treated
+2024-05-26,1524,33,F,Nakuru,Malaria,38.4,49.9,109.0,11.0,no,Referred
+2024-04-30,254,62,M,Kibera,Respiratory infection,,85.2,134.0,2.0,no,Treated
+2024-08-08,1294,15,F,Mathare,Malaria,38.1,23.9,114.0,79.0,no,Treated
+2024-06-11,1552,59,F,Nakuru,Hypertension,36.5,74.6,157.0,51.0,yes,Follow-up
+2025-06-08,863,10,F,Kibera,Hypertension,37.5,23.4,136.0,43.0,no,Treated
+2025-05-11,1594,5,M,Kisumu,Respiratory infection,37.1,22.7,104.0,24.0,no,Treated
+2024-10-06,1385,38,M,Eldoret,Antenatal check,36.7,52.5,139.0,49.0,no,Treated
+2024-03-10,666,20,F,Mathare,Injury,,47.1,128.0,21.0,no,Follow-up
+2024-11-14,878,21,F,kibera,Injury,36.7,18.0,117.0,32.0,no,Treated
+2025-05-30,1123,51,M,Kisumu,Respiratory infection,37.3,63.5,128.0,38.0,yes,Referred
+2025-02-18,1561,15,M,Kisumu,Diarrhoea,37.4,27.6,107.0,3.0,no,Treated
+2024-10-30,285,7,M,Nakuru,Respiratory infection,36.2,10.2,126.0,66.0,no,Treated
+2024-05-19,638,95,M,Kisumu,Diabetes,36.8,120.0,123.0,6.0,no,Follow-up
+2025-04-12,583,33,F,Eldoret,Diarrhoea,37.8,28.3,135.0,71.0,no,Treated
+2024-05-27,757,27,M,Kibera,Diarrhoea,36.7,47.5,144.0,56.0,no,Treated
+2025-01-22,1214,15,M,Mathare,Antenatal check,37.1,20.7,99.0,3.0,yes,Treated
+2024-08-11,1120,57,F,Kibera,Malaria,38.6,62.1,137.0,38.0,yes,Treated
+2025-02-23,358,32,M,Eldoret,Hypertension,36.5,38.4,129.0,21.0,yes,Left before seen
+2024-05-01,1097,29,F,Kibera,Respiratory infection,36.1,37.8,116.0,102.0,no,Treated
+2025-03-07,1237,10,F,Kisumu,Hypertension,36.0,13.5,124.0,,no,Treated
+2024-04-30,324,46,M,Mathare,Respiratory infection,36.9,59.4,121.0,70.0,no,Treated
+2025-07-28,1417,12,F,Kisumu,Respiratory infection,37.1,9.6,117.0,24.0,no,Treated
+2025-01-15,432,43,M,Kibera,Antenatal check,36.7,43.4,137.0,6.0,no,Treated
+2024-05-10,513,21,F,Kibera,Diarrhoea,36.4,28.7,129.0,11.0,no,Treated
+2024-06-13,546,39,F,Kisumu,Diabetes,37.7,,117.0,6.0,no,Treated
+2025-07-06,183,16,F,Kibera,Respiratory infection,36.8,23.0,110.0,91.0,yes,Treated
+2024-07-23,1699,13,M,Eldoret,Antenatal check,36.7,12.3,118.0,103.0,no,Treated
+2025-08-19,385,20,F,Kibera,Hypertension,36.2,36.8,,8.0,no,Treated
+2024-12-28,714,35,M,Kisumu,Diabetes,37.3,59.3,148.0,9.0,no,Treated
+2025-03-15,1641,6,M,Mathare,Hypertension,37.2,7.1,142.0,45.0,no,Follow-up
+2024-06-20,161,22,M,Mathare,Respiratory infection,36.9,37.8,108.0,64.0,no,Referred
+2025-05-16,1427,18,M,Kibera,Hypertension,37.1,22.8,168.0,5.0,no,Follow-up
+2024-10-11,858,47,M,Mathare,Diabetes,,50.6,127.0,8.0,no,Treated
+2024-09-18,76,21,M,Eldoret,Hypertension,37.0,32.1,134.0,20.0,no,Treated
+2024-09-26,149,17,F,Kisumu,Diarrhoea,37.3,10.5,107.0,39.0,yes,Treated
+2025-01-23,1522,38,F,Kibera,Injury,36.4,45.2,138.0,18.0,yes,Follow-up
+2024-08-31,1003,24,F,Nakuru,Antenatal check,36.4,37.5,122.0,11.0,no,Treated
+2025-02-04,1258,95,M,Eldoret,Respiratory infection,37.1,120.0,164.0,60.0,no,Treated
+2024-10-14,647,9,M,Eldoret,Malaria,38.4,12.4,128.0,13.0,no,Follow-up
+2025-03-13,791,18,F,Mathare,Respiratory infection,35.8,41.1,126.0,60.0,no,Referred
+2025-06-10,374,18,M,Kisumu,Malaria,38.3,17.0,90.0,5.0,no,Referred
+2025-05-21,111,15,F,Nakuru,Hypertension,37.3,40.1,152.0,84.0,no,Left before seen
+2024-06-15,1225,20,F,Kisumu,Injury,37.0,31.5,122.0,50.0,no,Treated
+2024-10-29,1237,18,F,Kibera,Malaria,39.6,22.0,139.0,,no,Treated
+2025-02-12,513,37,F,eldoret,Diabetes,36.9,34.0,145.0,40.0,no,Treated
+2024-04-15,1231,36,F,Kibera,Respiratory infection,35.9,58.3,156.0,92.0,no,Treated
+2025-05-04,1797,13,F,Kibera,Malaria,38.7,,120.0,157.0,no,Treated
+2024-04-06,1717,18,F,Kibera,Hypertension,36.6,26.7,137.0,78.0,yes,Left before seen
+2025-05-04,1271,38,F,Nakuru,Antenatal check,36.8,44.5,136.0,7.0,no,Left before seen
+2024-08-22,162,38,M,Mathare,Antenatal check,36.5,53.1,136.0,16.0,no,Follow-up
+2024-04-04,52,26,F,Kibera,Diabetes,37.3,28.7,143.0,6.0,no,Referred
+2024-04-15,936,13,M,Eldoret,Malaria,38.2,22.5,105.0,,no,Treated
+2024-03-21,1087,67,M,Mathare,Injury,37.1,75.8,141.0,58.0,yes,Treated
+2024-03-26,1023,36,M,Kisumu,Respiratory infection,37.3,50.8,122.0,205.0,yes,Follow-up
+2024-04-28,1331,44,F,Nakuru,Respiratory infection,36.9,58.7,,1.0,no,Treated
+2025-04-25,1336,38,F,Kibera,Diarrhoea,36.7,69.4,123.0,107.0,no,Referred
+2024-04-10,175,28,M,Mathare,Diabetes,36.0,31.9,119.0,91.0,no,Treated
+2025-05-07,1200,11,M,Kibera,Respiratory infection,36.6,19.1,120.0,75.0,no,Treated
+2025-02-23,973,21,F,Kisumu,Respiratory infection,37.3,30.2,116.0,17.0,no,Treated
+2024-07-23,1580,11,F,Eldoret,Malaria,37.6,22.7,111.0,148.0,no,Treated
+2024-09-27,1496,21,F,Eldoret,Malaria,38.9,43.3,113.0,,yes,Treated
+2024-03-23,1287,63,F,Kisumu,Diarrhoea,36.8,68.1,136.0,49.0,yes,Treated
+2024-08-03,1771,51,F,Kibera,Injury,37.0,63.8,160.0,,no,Left before seen
+2025-04-17,659,47,F,Eldoret,Diarrhoea,36.8,57.7,144.0,14.0,yes,Follow-up
+2024-06-06,552,60,F,Mathare,Malaria,39.3,71.8,129.0,22.0,no,Treated
+2024-11-16,1057,28,F,Nakuru,Diarrhoea,,40.2,,53.0,no,Treated
+2024-11-27,800,50,F,Nakuru,Respiratory infection,36.4,63.4,115.0,31.0,no,Treated
+2024-06-06,233,62,F,Kisumu,Hypertension,35.7,84.0,163.0,45.0,no,Treated
+2024-11-17,1487,34,M,Nakuru,Diabetes,36.4,51.0,137.0,135.0,no,Treated
+2025-01-30,66,53,M,Nakuru,Respiratory infection,36.9,57.1,116.0,44.0,no,Referred
+2024-11-22,1272,95,F,Kibera,Antenatal check,36.2,119.4,140.0,29.0,no,Referred
+2024-07-31,739,14,M,Eldoret,Diarrhoea,37.1,22.8,139.0,70.0,no,Treated
+2024-04-27,965,19,M,Mathare,Malaria,38.7,31.0,130.0,86.0,no,Treated
+2025-07-15,769,28,M,Nakuru,Injury,36.5,27.3,147.0,3.0,no,Treated
+2025-06-26,517,65,F,Kibera,Injury,35.7,85.7,128.0,19.0,no,Treated
+2024-04-10,1780,38,M,Kibera,Diabetes,37.0,57.7,137.0,7.0,no,Treated
+2024-10-12,1731,16,M,Eldoret,Respiratory infection,37.4,33.7,116.0,6.0,no,Left before seen
+2025-08-14,1665,37,F,Kisumu,Injury,37.2,42.9,118.0,70.0,no,Treated
+2025-01-16,829,39,M,Mathare,Diabetes,36.6,47.6,144.0,134.0,no,Treated
+2024-05-10,860,17,M,Nakuru,Diabetes,36.8,16.4,132.0,5.0,no,Treated
+2024-04-04,40,11,F,Kibera,Hypertension,36.4,34.9,137.0,13.0,no,Treated
+2025-05-20,1643,26,M,Kibera,Antenatal check,38.0,45.9,124.0,22.0,no,Follow-up
+2024-12-13,1000,2,F,Kibera,Injury,37.1,2.0,128.0,51.0,yes,Treated
+2025-04-13,707,39,M,Kibera,Hypertension,36.6,47.3,178.0,44.0,no,Treated
+2024-10-19,66,13,F,Kibera,Malaria,38.9,25.9,116.0,55.0,no,Treated
+2024-08-13,1158,27,F,Kisumu,Diarrhoea,36.7,44.9,121.0,95.0,no,Treated
+2024-09-28,490,43,M,Kisumu,Diarrhoea,36.6,54.9,142.0,20.0,no,Treated
+2024-10-30,789,31,F,Kisumu,Hypertension,36.9,60.9,140.0,46.0,no,Treated
+2025-05-19,515,15,F,Eldoret,Hypertension,36.4,25.7,152.0,35.0,no,Treated
+2024-12-29,1786,38,F,Eldoret,Diarrhoea,36.7,40.2,144.0,19.0,no,Treated
+2024-09-11,192,31,F,Mathare,Diabetes,36.9,37.4,153.0,76.0,no,Treated
+2024-12-11,1100,53,F,Eldoret,Respiratory infection,37.6,56.8,131.0,20.0,no,Treated
+2024-10-26,1571,12,F,Eldoret,Diarrhoea,37.5,22.0,124.0,100.0,yes,Treated
+2024-07-27,938,5,F,Kisumu,Diarrhoea,37.5,2.1,107.0,10.0,no,Treated
+2025-01-27,532,10,F,Kibera,Diarrhoea,38.0,11.3,114.0,1.0,no,Treated
+2024-08-28,111,15,M,Mathare,Injury,36.2,32.9,134.0,24.0,no,Follow-up
+2024-07-06,1240,27,F,Mathare,Antenatal check,37.2,43.7,133.0,8.0,yes,Referred
+2024-09-08,763,36,F,Kisumu,Hypertension,36.9,53.0,135.0,104.0,yes,Follow-up
+2024-08-31,138,26,M,Mathare,Diarrhoea,36.2,30.1,125.0,23.0,no,Treated
+2024-11-20,1750,31,M,Nakuru,Respiratory infection,37.1,42.0,105.0,30.0,yes,Treated
+2024-10-15,255,27,F,Mathare,Antenatal check,36.5,32.5,129.0,40.0,no,Referred
+2025-05-15,1694,67,F,Kibera,Antenatal check,37.0,71.4,135.0,42.0,no,Treated
+2025-03-21,761,14,M,Nakuru,Diarrhoea,36.4,19.0,136.0,35.0,no,Treated
+2024-12-01,472,37,F,Eldoret,Respiratory infection,36.6,43.5,109.0,52.0,no,Treated
+2025-04-05,300,35,F,Kisumu,Antenatal check,36.8,42.7,131.0,6.0,no,Follow-up
+2024-04-17,1222,5,M,Kisumu,Respiratory infection,36.7,20.2,145.0,139.0,yes,Treated
+2024-06-14,1091,76,F,Nakuru,Malaria,38.5,86.2,140.0,12.0,no,Referred
+2025-01-08,1589,6,F,Mathare,Respiratory infection,37.6,10.5,120.0,3.0,no,Follow-up
+2024-05-12,1663,70,M,Kisumu,Injury,,84.7,139.0,39.0,no,Treated
+2025-08-02,482,21,F,Nakuru,Respiratory infection,37.7,35.0,139.0,,no,Follow-up
+2024-07-06,1505,19,M,Kisumu,Respiratory infection,37.0,47.4,137.0,35.0,no,Follow-up
+2024-08-29,1396,46,M,Kibera,Diarrhoea,36.7,62.5,143.0,123.0,no,Treated
+2024-04-20,1594,4,F,Nakuru,Malaria,39.5,17.5,118.0,70.0,yes,Treated
+2025-02-16,187,15,M,Kisumu,Hypertension,36.5,17.2,128.0,21.0,yes,Treated
+2024-03-14,341,31,F,Mathare,Malaria,39.8,42.5,136.0,115.0,no,Treated
+2024-10-05,210,6,F,Eldoret,Respiratory infection,38.1,20.0,123.0,57.0,no,Treated
+2024-11-03,1752,38,F,Kibera,Injury,37.3,62.2,136.0,83.0,no,Treated
+2025-02-13,1793,18,M,Mathare,Malaria,38.2,18.1,111.0,24.0,no,Treated
+2024-04-04,399,51,M,Mathare,Injury,37.2,51.3,161.0,10.0,no,Follow-up
+2025-07-09,164,28,M,Mathare,Hypertension,36.1,41.1,135.0,10.0,no,Follow-up
+2025-02-17,972,9,F,Eldoret,Diabetes,37.7,18.3,119.0,78.0,no,Referred
+2024-07-13,1783,9,M,Kibera,Diarrhoea,37.2,7.7,117.0,43.0,no,Treated
+2024-05-08,665,15,F,Eldoret,Hypertension,36.6,17.1,154.0,112.0,no,Treated
+2024-09-25,954,12,M,Eldoret,Malaria,39.3,17.6,126.0,8.0,no,Referred
+2024-03-22,887,15,M,Kisumu,Malaria,39.2,27.2,121.0,15.0,no,Follow-up
+2025-03-28,211,43,F,Mathare,Respiratory infection,36.6,48.5,130.0,83.0,no,Treated
+2025-07-01,124,34,F,Kibera,Antenatal check,36.8,47.8,117.0,10.0,no,Treated
+2024-11-12,878,8,F,Kisumu,Diabetes,37.5,28.6,130.0,19.0,no,Treated
+2025-04-16,1049,8,F,Kibera,Respiratory infection,36.6,12.8,127.0,103.0,no,Treated
+2025-06-14,1399,6,M,Eldoret,Diabetes,37.5,12.6,125.0,47.0,no,Treated
+2024-11-19,1673,32,F,Kibera,Diabetes,37.0,34.3,127.0,96.0,no,Treated
+2025-01-07,214,37,F,Nakuru,Respiratory infection,36.9,47.2,123.0,67.0,no,Follow-up
+2024-06-14,466,16,F,Mathare,Malaria,39.9,34.3,135.0,18.0,no,Treated
+2025-03-20,817,16,M,Kisumu,Diarrhoea,37.1,38.7,131.0,4.0,no,Treated
+2025-08-01,70,10,F,Mathare,Diarrhoea,37.2,24.0,118.0,46.0,no,Referred
+2025-05-21,1540,34,F,Nakuru,Antenatal check,36.1,37.5,145.0,13.0,no,Left before seen
+2025-04-10,963,42,F,Kibera,Respiratory infection,37.5,52.4,115.0,32.0,no,Follow-up
+2025-06-12,721,55,F,Kisumu,Diarrhoea,37.7,47.4,130.0,95.0,no,Referred
+2025-03-04,1779,40,M,Kisumu,Diarrhoea,36.5,42.7,130.0,30.0,no,Treated
+2024-10-27,48,13,M,Mathare,Malaria,38.1,28.4,134.0,8.0,no,Treated
+2024-12-16,353,26,M,Nakuru,Hypertension,36.6,24.6,145.0,63.0,no,Treated
+2024-06-12,468,60,M,Kisumu,Injury,,62.4,136.0,46.0,no,Treated
+2025-03-11,1759,39,F,Mathare,Hypertension,37.4,49.8,160.0,45.0,no,Treated
+2024-03-21,1625,19,M,Mathare,Diarrhoea,37.6,9.1,119.0,,no,Treated
+2024-07-05,417,45,F,Mathare,Diabetes,,46.0,162.0,57.0,yes,Treated
+2024-12-13,1136,52,F,Kibera,Diabetes,36.4,66.3,155.0,123.0,no,Left before seen
+2024-05-02,1335,28,F,Nakuru,Antenatal check,37.2,40.0,137.0,92.0,no,Treated
+2025-03-29,814,39,F,Kibera,Malaria,38.2,46.3,148.0,3.0,no,Treated
+2024-11-21,521,19,M,Eldoret,Diarrhoea,36.3,26.3,130.0,3.0,no,Treated
+2025-08-11,1398,24,M,Nakuru,Injury,36.3,30.7,135.0,115.0,no,Treated
+2025-07-24,986,10,F,Mathare,Injury,37.2,18.5,152.0,30.0,no,Treated
+2024-08-11,132,12,M,Nakuru,Diarrhoea,37.2,22.8,124.0,26.0,no,Treated
+2024-04-05,916,10,M,Kisumu,Diarrhoea,36.9,23.6,130.0,20.0,no,Treated
+2024-08-28,460,19,F,Mathare,Malaria,38.8,28.3,115.0,25.0,no,Treated
+2024-08-17,130,33,M,Eldoret,Malaria,38.4,43.6,143.0,6.0,no,Treated
+2024-09-15,1320,9,F,Kibera,Respiratory infection,36.7,18.9,132.0,77.0,yes,Treated
+2024-10-07,512,17,F,Kibera,Diarrhoea,35.6,33.5,125.0,5.0,no,Treated
+2024-11-23,662,36,F,Nakuru,Respiratory infection,37.4,47.7,126.0,7.0,no,Follow-up
+2025-08-02,982,46,M,Kisumu,Injury,36.9,51.9,138.0,96.0,yes,Follow-up
+2024-09-11,362,17,F,Kibera,Respiratory infection,37.3,30.2,122.0,,no,Treated
+2024-09-04,268,16,M,Nakuru,Diabetes,36.5,13.6,112.0,135.0,yes,Referred
+2025-04-14,1497,16,F,Kisumu,Diarrhoea,36.7,17.5,130.0,29.0,no,Left before seen
+2024-07-26,1385,16,F,Nakuru,Antenatal check,36.2,17.0,121.0,166.0,no,Referred
+2024-09-21,263,38,F,Kibera,Hypertension,37.5,51.7,,59.0,no,Treated
+2024-09-18,1160,41,M,Mathare,Respiratory infection,36.6,54.6,130.0,16.0,no,Follow-up
+2024-03-23,909,25,M,Kibera,Respiratory infection,37.3,21.7,138.0,3.0,yes,Treated
+2025-05-08,913,50,F,Nakuru,Hypertension,36.9,60.2,176.0,36.0,yes,Treated
+2024-05-03,485,24,M,Eldoret,Hypertension,37.1,36.0,164.0,16.0,yes,Treated
+2025-05-11,1675,88,M,Kibera,Respiratory infection,37.5,92.5,,31.0,no,Left before seen
+2024-03-24,585,47,F,Kibera,Respiratory infection,36.1,56.2,146.0,31.0,no,Follow-up
+2025-07-14,715,25,M,Kibera,Antenatal check,36.8,41.4,,,no,Treated
+2024-09-06,809,45,M,Eldoret,Antenatal check,37.4,47.8,131.0,4.0,no,Treated
+2024-04-12,1449,38,F,Kibera,Malaria,37.7,52.9,125.0,18.0,no,Treated
+2024-12-25,946,29,F,Kisumu,Diarrhoea,37.2,53.0,135.0,44.0,no,Follow-up
+2024-12-13,370,41,M,Kibera,Antenatal check,37.4,60.7,117.0,32.0,no,Treated
+2024-04-06,1151,18,M,Kibera,Malaria,38.1,19.3,106.0,1.0,no,Treated
+2025-04-26,1278,38,F,Mathare,Respiratory infection,36.9,41.8,127.0,44.0,no,Treated
+2025-03-26,1171,17,M,Eldoret,Respiratory infection,38.1,24.4,100.0,14.0,no,Treated
+2025-07-14,1405,23,M,Kibera,Malaria,38.7,34.0,116.0,18.0,no,Treated
+2024-12-20,589,9,M,Eldoret,Respiratory infection,36.5,16.6,123.0,32.0,yes,Follow-up
+2025-01-24,1611,25,F,Kisumu,Respiratory infection,37.6,30.7,113.0,38.0,no,Treated
+2025-07-24,1544,72,M,Kisumu,Malaria,38.9,90.8,159.0,,no,Treated
+2025-03-08,1282,30,F,Kisumu,Respiratory infection,36.4,19.2,126.0,4.0,no,Treated
+2024-12-06,1177,39,F,Kisumu,Diarrhoea,37.0,52.2,129.0,7.0,no,Follow-up
+2024-06-10,777,15,F,Mathare,Malaria,37.6,14.4,129.0,48.0,no,Treated
+2024-10-02,1348,30,M,Mathare,Diarrhoea,37.4,52.7,151.0,2.0,yes,Treated
+2025-06-19,595,50,F,Mathare,Hypertension,36.6,74.9,164.0,6.0,no,Follow-up
+2025-01-10,1260,95,M,Kisumu,Respiratory infection,37.0,108.7,153.0,14.0,no,Treated
+2025-06-11,770,51,F,Kisumu,Respiratory infection,37.6,69.8,131.0,18.0,yes,Left before seen
+2024-11-10,431,18,M,Kibera,Injury,37.3,20.7,128.0,8.0,no,Treated
+2024-05-13,1281,25,F,Eldoret,Antenatal check,37.0,43.5,141.0,7.0,no,Treated
+2025-07-09,128,1,M,Nakuru,Diarrhoea,37.1,8.1,117.0,2.0,no,Treated
+2024-12-08,1055,29,M,Nakuru,Diabetes,37.0,41.0,126.0,34.0,no,Referred
+2024-09-02,226,76,M,Kisumu,Antenatal check,36.6,81.9,138.0,10.0,no,Follow-up
+2025-01-24,1709,13,F,Nakuru,Injury,,28.3,106.0,3.0,no,Treated
+2024-11-03,1394,43,F,kibera,Malaria,38.5,49.8,151.0,62.0,no,Treated
+2025-04-18,467,13,F,Mathare,Antenatal check,37.2,4.4,115.0,73.0,yes,Treated
+2024-11-03,649,35,M,Nakuru,Malaria,38.4,66.7,146.0,47.0,yes,Treated
+2024-12-20,1569,26,F,Kibera,Respiratory infection,36.7,35.7,110.0,75.0,no,Treated
+2025-06-01,187,27,M,Nakuru,Hypertension,35.6,45.2,170.0,83.0,no,Treated
+2025-07-28,1208,57,F,Eldoret,Malaria,38.8,70.4,123.0,6.0,yes,Treated
+2025-01-02,921,31,M,Eldoret,Diarrhoea,36.5,45.6,111.0,49.0,no,Treated
+2025-05-08,1725,2,F,Nakuru,Malaria,38.0,11.0,115.0,185.0,no,Treated
+2024-05-21,639,13,M,Eldoret,Antenatal check,,16.7,96.0,15.0,no,Treated
+2025-05-15,1757,14,M,Eldoret,Malaria,37.8,25.4,134.0,15.0,no,Referred
+2024-06-07,219,9,F,Kibera,Hypertension,36.6,34.8,,3.0,no,Left before seen
+2024-05-10,1048,20,F,Nakuru,Malaria,38.8,13.6,136.0,23.0,no,Treated
+2025-04-17,1329,44,F,Nakuru,Respiratory infection,37.9,64.2,142.0,65.0,no,Treated
+2024-04-11,322,78,M,Eldoret,Malaria,38.5,100.0,153.0,55.0,no,Treated
+2024-07-12,36,43,F,Eldoret,Diabetes,36.5,47.8,123.0,102.0,no,Left before seen
+2025-08-19,1154,51,M,Eldoret,Antenatal check,37.5,57.7,151.0,3.0,no,Left before seen
+2024-08-15,1111,10,M,Mathare,Antenatal check,36.5,22.8,135.0,,no,Follow-up
+2024-11-22,543,39,M,Kisumu,Diarrhoea,36.2,48.7,,24.0,no,Treated
+2025-06-06,1194,30,M,Kibera,Hypertension,36.6,46.3,143.0,3.0,no,Treated
+2025-08-05,463,22,M,Kisumu,Diarrhoea,36.7,14.5,141.0,14.0,no,Left before seen
+2024-03-05,1112,10,F,Mathare,Malaria,38.9,8.4,117.0,29.0,no,Treated
+2025-05-02,897,22,M,Kisumu,Malaria,38.8,32.0,129.0,31.0,no,Follow-up
+2025-01-12,1355,33,M,Eldoret,Diarrhoea,36.7,34.7,125.0,36.0,no,Treated
+2025-07-19,472,51,F,Kisumu,Respiratory infection,36.5,63.4,130.0,74.0,no,Treated
+2025-01-26,1056,18,F,Kibera,Hypertension,36.9,33.9,138.0,29.0,no,Treated
+2024-04-11,1349,20,F,Kibera,Malaria,37.9,21.0,138.0,6.0,no,Treated
+2024-10-20,1126,92,F,Kibera,Respiratory infection,37.2,107.1,128.0,0.0,no,Left before seen
+2024-11-02,1154,55,F,Kibera,Hypertension,37.6,71.5,169.0,6.0,no,Treated
+2025-01-17,379,39,M,Nakuru,Antenatal check,37.2,46.8,134.0,33.0,no,Treated
+2024-04-22,563,84,F,Mathare,Respiratory infection,37.7,94.5,147.0,62.0,no,Treated
+2024-09-05,1786,51,F,Nakuru,Hypertension,37.1,59.1,150.0,168.0,no,Treated
+2024-07-11,489,28,F,Kibera,Respiratory infection,37.0,27.2,122.0,121.0,yes,Referred
+2024-07-31,907,50,M,Kibera,Hypertension,36.2,70.8,139.0,156.0,no,Treated
+2024-04-08,722,35,M,Nakuru,Malaria,,50.2,111.0,95.0,no,Treated
+2024-12-08,607,31,F,Kibera,Malaria,39.4,39.6,140.0,11.0,yes,Treated
+2025-01-22,1669,33,F,Eldoret,Malaria,37.7,46.0,142.0,3.0,no,Treated
+2024-06-10,1090,30,F,Kibera,Respiratory infection,37.0,54.1,117.0,59.0,no,Treated
+2024-06-19,474,16,F,Nakuru,Diabetes,37.3,28.4,121.0,16.0,no,Treated
+2024-11-01,1282,16,F,Mathare,Respiratory infection,37.0,27.3,124.0,74.0,no,Referred
+2024-10-01,645,7,M,Eldoret,Malaria,39.3,9.9,135.0,8.0,yes,Treated
+2024-03-09,669,37,F,Nakuru,Antenatal check,37.2,35.4,136.0,21.0,yes,Treated
+2024-09-05,179,7,F,Nakuru,Respiratory infection,37.3,20.8,85.0,50.0,no,Treated
+2025-03-27,628,19,F,Kisumu,Diabetes,36.9,23.3,138.0,6.0,no,Treated
+2024-06-28,1742,54,M,Eldoret,Diarrhoea,36.8,61.6,147.0,1.0,no,Treated
+2024-09-12,1775,26,F,Eldoret,Antenatal check,37.0,55.5,130.0,61.0,no,Referred
+2025-07-10,905,95,F,Kisumu,Diarrhoea,36.7,105.7,152.0,12.0,yes,Treated
+2024-11-12,914,30,M,Kibera,Diarrhoea,,27.6,133.0,18.0,no,Treated
+2024-04-26,1086,66,F,Mathare,Antenatal check,37.0,74.1,128.0,34.0,no,Treated
+2024-09-19,1793,20,M,Mathare,Malaria,38.0,16.9,127.0,118.0,no,Left before seen
+2024-04-27,1618,86,M,Eldoret,Hypertension,37.3,108.5,169.0,3.0,yes,Referred
+2025-06-17,1111,31,M,Eldoret,Injury,36.1,36.3,112.0,9.0,no,Follow-up
+2025-05-10,139,9,M,Kibera,Diabetes,36.2,6.6,128.0,3.0,no,Treated
+2024-08-13,916,4,F,Mathare,Malaria,39.2,25.8,121.0,69.0,no,Treated
+2025-03-14,389,20,F,Kisumu,Respiratory infection,36.7,31.8,111.0,42.0,no,Follow-up
+2024-03-12,454,18,M,Kisumu,Respiratory infection,36.3,30.8,115.0,19.0,no,Treated
+2025-02-09,1667,36,F,Kibera,Antenatal check,36.8,49.9,135.0,16.0,no,Treated
+2025-05-23,942,26,F,Eldoret,Hypertension,36.7,54.8,152.0,162.0,no,Follow-up
+2025-02-20,1208,35,F,Kisumu,Hypertension,38.5,57.5,143.0,136.0,no,Treated
+2024-12-17,1626,25,F,Kisumu,Diabetes,36.5,27.9,135.0,8.0,no,Treated
+2024-06-17,815,24,M,Eldoret,Diabetes,36.2,43.2,131.0,49.0,no,Follow-up
+2025-02-16,203,16,F,Kisumu,Hypertension,37.7,19.2,146.0,97.0,no,Treated
+2025-05-27,1312,6,F,Eldoret,Malaria,38.9,30.5,134.0,28.0,no,Treated
+2024-12-22,898,41,M,Mathare,Respiratory infection,35.7,50.3,128.0,28.0,no,Treated
+2025-07-06,719,71,M,Mathare,Antenatal check,36.1,86.9,164.0,1.0,no,Treated
+2025-08-05,332,8,M,Mathare,Diabetes,37.0,15.7,116.0,9.0,no,Referred
+2024-12-23,1715,26,F,Eldoret,Respiratory infection,37.1,23.0,116.0,90.0,no,Treated
+2024-04-21,1070,7,F,Mathare,Injury,37.1,11.3,127.0,,no,Treated
+2025-07-10,794,43,F,Kisumu,Malaria,38.1,59.5,119.0,8.0,no,Treated
+2025-03-03,1622,37,M,Eldoret,Respiratory infection,36.0,45.0,126.0,19.0,yes,Treated
+2024-08-30,622,21,M,Nakuru,Hypertension,36.6,25.9,159.0,238.0,no,Treated
+2024-05-02,1251,29,M,Mathare,Hypertension,37.0,33.2,160.0,25.0,yes,Treated
+2025-07-01,1584,28,F,Kibera,Malaria,,35.6,109.0,121.0,no,Treated
+2024-04-02,196,56,F,Eldoret,Malaria,38.5,71.1,134.0,106.0,no,Treated
+2025-04-14,379,31,M,Kisumu,Injury,37.1,59.6,95.0,20.0,no,Treated
+2025-02-10,211,16,F,Kibera,Injury,36.4,27.4,117.0,86.0,no,Treated
+2024-05-17,1515,39,M,Kibera,Diabetes,,50.7,114.0,2.0,no,Treated
+2025-03-22,698,14,F,Eldoret,Malaria,38.8,17.9,146.0,14.0,no,Treated
+2025-04-16,507,13,F,Mathare,Respiratory infection,37.0,19.0,135.0,92.0,no,Treated
+2025-08-17,1669,16,F,Mathare,Malaria,38.1,26.0,114.0,13.0,no,Treated
+2024-04-03,1527,43,M,Eldoret,Malaria,37.9,57.3,,3.0,no,Treated
+2024-08-22,963,43,M,Nakuru,Respiratory infection,36.5,47.1,116.0,56.0,no,Treated
+2024-04-05,1715,31,M,Eldoret,Antenatal check,36.9,51.1,133.0,4.0,no,Treated
+2024-05-24,1048,20,F,Kisumu,Malaria,38.6,34.0,108.0,40.0,no,Referred
+2024-07-15,1244,32,M,Kibera,Malaria,39.4,30.2,144.0,29.0,no,Treated
+2024-08-18,1245,4,M,Eldoret,Hypertension,36.3,28.1,161.0,147.0,no,Follow-up
+2024-06-19,541,38,F,Mathare,Antenatal check,36.1,42.1,148.0,19.0,no,Treated
+2024-08-04,824,26,F,Nakuru,Antenatal check,36.1,35.3,141.0,14.0,no,Follow-up
+2025-01-18,692,15,M,Kisumu,Respiratory infection,36.8,22.9,122.0,54.0,no,Treated
+2024-04-28,697,81,F,Nakuru,Respiratory infection,37.3,,154.0,37.0,no,Treated
+2025-01-30,261,30,F,Mathare,Hypertension,36.2,41.1,161.0,2.0,no,Treated
+2024-08-26,820,16,F,Nakuru,Diarrhoea,36.8,16.9,106.0,108.0,no,Treated
+2025-02-07,1445,29,M,Mathare,Injury,37.7,37.5,126.0,51.0,no,Follow-up
+2024-05-12,249,40,M,Mathare,Hypertension,36.9,47.5,151.0,114.0,no,Treated
+2025-05-20,1014,14,M,Kibera,Antenatal check,36.0,27.9,136.0,12.0,no,Follow-up
+2025-02-08,1171,32,F,Nakuru,Malaria,39.3,26.9,149.0,23.0,no,Left before seen
+2025-08-07,583,20,F,Eldoret,Respiratory infection,,24.6,134.0,107.0,no,Treated
+2025-08-21,1567,47,M,Kisumu,Diarrhoea,37.2,72.6,126.0,43.0,no,Treated
+2025-05-06,1602,6,M,Mathare,Malaria,39.0,13.8,130.0,11.0,yes,Treated
+2024-06-15,1458,19,F,Mathare,Diarrhoea,37.6,39.1,121.0,100.0,no,Treated
+2024-11-17,925,19,F,Mathare,Antenatal check,36.6,27.9,113.0,18.0,yes,Treated
+2024-03-31,408,25,M,eldoret,Diarrhoea,37.1,46.6,125.0,2.0,no,Treated
+2025-07-11,933,30,F,Kisumu,Antenatal check,37.0,35.8,119.0,33.0,no,Follow-up
+2025-05-21,372,10,F,Mathare,Respiratory infection,37.3,16.8,123.0,13.0,no,Treated
+2024-05-05,856,10,F,Kibera,Respiratory infection,37.5,21.4,105.0,42.0,yes,Treated
+2025-08-10,706,32,F,Eldoret,Injury,36.6,34.6,134.0,,no,Treated
+2024-04-27,914,46,F,Kibera,Diarrhoea,37.1,60.2,137.0,94.0,no,Treated
+2024-07-07,1354,8,M,Nakuru,Diarrhoea,36.4,16.9,106.0,11.0,no,Follow-up
+2024-10-07,339,19,M,Kisumu,Diarrhoea,36.9,37.9,119.0,23.0,yes,Treated
+2024-07-16,988,30,F,Eldoret,Diabetes,36.1,50.1,130.0,4.0,no,Follow-up
+2025-01-14,807,95,F,Kibera,Respiratory infection,36.9,119.2,133.0,89.0,no,Referred
+2024-05-20,1740,14,M,Eldoret,Malaria,39.0,24.4,130.0,43.0,no,Referred
+2024-03-25,1189,18,F,Eldoret,Injury,36.7,16.5,128.0,21.0,no,Follow-up
+2024-12-15,232,43,F,Mathare,Diarrhoea,36.2,48.8,136.0,42.0,no,Treated
+2024-12-09,1309,25,F,Eldoret,Diarrhoea,36.9,37.6,127.0,46.0,no,Treated
+2025-05-17,261,18,F,Kibera,Diabetes,35.8,32.8,111.0,180.0,no,Referred
+2025-06-26,874,58,M,Mathare,Diarrhoea,37.0,75.0,126.0,72.0,no,Referred
+2025-04-25,125,10,M,Nakuru,Hypertension,37.1,15.0,147.0,14.0,no,Treated
+2024-09-25,774,39,F,Mathare,Diabetes,37.1,52.7,128.0,37.0,no,Treated
+2025-07-10,768,65,M,Kisumu,Diarrhoea,37.2,76.0,144.0,39.0,no,Treated
+2025-02-22,1798,21,F,Mathare,Diabetes,37.6,,121.0,42.0,no,Treated
+2024-08-15,1731,58,F,Kibera,Antenatal check,37.0,73.1,138.0,71.0,no,Treated
+2025-04-24,1054,-1,F,Kibera,Diarrhoea,36.8,69.8,139.0,7.0,no,Follow-up
+2025-06-25,953,8,F,Nakuru,Respiratory infection,37.6,12.3,118.0,22.0,no,Referred
+2024-03-20,1379,31,M,Kisumu,Malaria,39.7,32.6,122.0,87.0,no,Treated
+2025-02-08,613,17,F,Eldoret,Malaria,38.8,,128.0,28.0,yes,Follow-up
+2025-07-26,1748,16,F,Kisumu,Malaria,38.3,15.1,117.0,66.0,no,Treated
+2025-02-25,1571,46,M,Mathare,Hypertension,36.4,71.7,160.0,37.0,yes,Treated
+2024-05-27,315,13,M,Eldoret,Diarrhoea,37.7,26.6,124.0,62.0,no,Treated
+2025-04-05,1216,37,F,Kisumu,Antenatal check,37.0,41.4,137.0,25.0,no,Treated
+2024-03-30,425,23,F,Kisumu,Hypertension,37.1,32.1,144.0,31.0,no,Treated
+2024-07-08,23,9,F,Nakuru,Diarrhoea,36.7,29.6,131.0,82.0,no,Treated
+2024-04-10,1396,10,M,Mathare,Antenatal check,36.6,15.8,131.0,19.0,no,Treated
+2025-07-25,658,25,F,mathare,Malaria,39.6,40.7,121.0,6.0,no,Treated
+2024-10-24,386,30,F,Kisumu,Antenatal check,36.6,41.4,129.0,19.0,no,Referred
+2024-10-12,180,49,F,Mathare,Malaria,38.5,,143.0,18.0,no,Treated
+2025-08-10,1598,42,M,Mathare,Hypertension,36.5,62.8,181.0,0.0,no,Treated
+2024-08-31,821,14,M,Kisumu,Malaria,39.0,31.8,129.0,27.0,no,Treated
+2024-05-12,962,35,F,Mathare,Diarrhoea,36.5,39.9,125.0,12.0,no,Treated
+2024-05-25,957,11,M,Mathare,Malaria,39.0,11.8,124.0,43.0,no,Treated
+2024-03-02,1279,57,F,Eldoret,Respiratory infection,37.9,69.1,120.0,92.0,no,Follow-up
+2024-03-25,1103,31,M,Eldoret,Diabetes,37.5,32.1,125.0,83.0,no,Treated
+2024-11-03,1044,47,F,Nakuru,Antenatal check,37.1,64.0,150.0,34.0,no,Treated
+2024-07-29,135,40,F,Eldoret,Hypertension,36.6,43.8,164.0,11.0,yes,Referred
+2025-07-29,632,48,F,Nakuru,Respiratory infection,37.2,65.1,139.0,35.0,no,Treated
+2024-07-20,1739,34,F,eldoret,Diabetes,37.3,45.5,134.0,9.0,no,Treated
+2024-10-18,223,9,F,Eldoret,Malaria,39.2,15.3,104.0,32.0,no,Treated
+2024-09-24,19,12,F,Kisumu,Hypertension,,26.7,151.0,13.0,no,Treated
+2024-11-01,643,18,M,Eldoret,Antenatal check,37.5,43.5,128.0,41.0,no,Referred
+2025-06-25,593,11,F,Kisumu,Diabetes,37.7,19.5,124.0,111.0,no,Treated
+2024-07-13,546,37,F,Eldoret,Respiratory infection,37.5,38.1,115.0,6.0,no,Treated
+2025-05-12,1172,10,M,Kibera,Malaria,38.1,17.6,153.0,36.0,no,Referred
+2024-07-25,859,7,F,Kisumu,Malaria,38.6,18.6,126.0,14.0,no,Left before seen
+2025-07-09,729,10,M,Nakuru,Injury,36.4,8.1,129.0,63.0,no,Left before seen
+2024-09-07,1505,14,M,Eldoret,Antenatal check,35.6,15.8,141.0,55.0,no,Referred
+2024-09-10,710,53,F,Kibera,Injury,38.0,68.7,150.0,15.0,no,Treated
+2025-03-15,686,43,M,Nakuru,Respiratory infection,37.1,53.5,130.0,50.0,yes,Follow-up
+2025-01-13,411,19,F,Eldoret,Diarrhoea,36.6,44.2,119.0,83.0,no,Treated
+2024-06-10,363,13,M,Kisumu,Respiratory infection,37.2,16.9,131.0,29.0,no,Referred
+2025-03-13,1425,3,M,Kisumu,Antenatal check,37.9,9.9,110.0,60.0,no,Referred
+2024-09-27,1572,44,F,Nakuru,Hypertension,36.8,50.6,176.0,46.0,no,Treated
+2024-06-26,191,29,F,Kisumu,Diabetes,36.4,36.3,124.0,28.0,no,Follow-up
+2025-03-26,122,3,M,Kibera,Malaria,37.4,7.0,121.0,1.0,no,Follow-up
+2024-03-13,785,9,F,Kisumu,Respiratory infection,37.0,19.2,126.0,56.0,no,Treated
+2025-02-27,993,10,F,Eldoret,Injury,37.5,19.8,117.0,82.0,no,Treated
+2024-04-22,1005,44,M,Kisumu,Diabetes,36.1,77.3,151.0,47.0,yes,Referred
+2025-06-22,1714,19,M,Kisumu,Hypertension,35.7,32.0,149.0,34.0,yes,Treated
+2024-07-27,1576,29,F,Mathare,Respiratory infection,37.9,32.4,124.0,2.0,no,Treated
+2024-06-09,269,15,M,Kibera,Antenatal check,37.1,37.2,135.0,13.0,no,Treated
+2025-03-28,516,7,F,kisumu,Diarrhoea,36.4,28.0,115.0,2.0,no,Left before seen
+2025-07-16,688,33,M,eldoret,Diabetes,37.2,33.0,96.0,16.0,no,Referred
+2024-06-27,1325,44,F,Nakuru,Diarrhoea,37.3,41.9,139.0,18.0,no,Treated
+2024-07-17,768,39,M,Mathare,Diarrhoea,36.8,53.2,133.0,86.0,yes,Treated
+2025-04-13,1612,12,F,Kisumu,Diarrhoea,36.9,12.7,118.0,5.0,no,Treated
+2025-07-27,496,24,F,Eldoret,Malaria,38.5,29.9,138.0,53.0,no,Treated
+2025-03-19,1633,60,F,Mathare,Respiratory infection,37.7,84.1,138.0,53.0,no,Follow-up
+2024-08-05,1404,28,M,Kibera,Diabetes,36.8,35.3,126.0,29.0,no,Treated
+2024-10-11,1778,19,F,Mathare,Respiratory infection,,31.4,132.0,1.0,no,Treated
+2024-09-16,208,6,M,Kibera,Respiratory infection,36.9,20.9,106.0,50.0,no,Treated
+2025-06-16,518,88,F,Nakuru,Diarrhoea,37.1,106.2,162.0,20.0,no,Treated
+2025-01-29,1538,25,F,Kisumu,Diabetes,37.0,48.0,125.0,53.0,no,Referred
+2024-03-12,1322,20,F,Eldoret,Diabetes,37.2,31.7,140.0,188.0,no,Treated
+2024-09-19,1797,20,M,Kibera,Injury,37.1,17.1,117.0,23.0,no,Referred
+2024-08-19,552,38,F,Eldoret,Injury,36.2,53.5,128.0,5.0,no,Treated
+2024-04-21,1616,26,F,Eldoret,Respiratory infection,37.1,31.9,139.0,18.0,no,Treated
+2024-05-19,627,33,F,Eldoret,Malaria,38.7,36.8,147.0,49.0,no,Treated
+2024-12-04,1096,16,M,Nakuru,Antenatal check,37.9,8.1,130.0,38.0,no,Treated
+2024-09-13,929,34,F,Eldoret,Respiratory infection,36.9,,141.0,141.0,no,Treated
+2024-09-26,1080,24,M,Kisumu,Diarrhoea,36.4,38.6,131.0,1.0,no,Referred
+2024-05-14,1431,35,M,Kibera,Hypertension,37.3,46.8,141.0,11.0,no,Treated
+2025-08-03,1437,50,M,Eldoret,Diarrhoea,37.4,63.1,144.0,18.0,no,Follow-up
+2024-03-23,948,18,F,Eldoret,Antenatal check,37.5,38.6,118.0,68.0,no,Treated
+2024-10-20,654,27,M,Mathare,Respiratory infection,37.1,42.1,119.0,39.0,no,Follow-up
+2024-07-18,1210,58,F,mathare,Diarrhoea,37.5,80.3,137.0,65.0,no,Treated
+2024-12-01,1168,26,F,nakuru,Hypertension,36.3,36.3,163.0,14.0,no,Treated
+2024-12-07,100,24,F,nakuru,Diarrhoea,36.9,45.5,119.0,15.0,no,Referred
+2024-08-04,1183,24,M,Kisumu,Injury,37.0,34.5,120.0,15.0,no,Treated
+2025-07-18,1620,73,F,Kibera,Diabetes,36.9,94.5,132.0,,no,Referred
+2025-03-12,1209,44,M,Nakuru,Respiratory infection,36.3,63.8,128.0,11.0,no,Follow-up
+2025-05-08,50,32,F,Kisumu,Malaria,38.9,40.3,137.0,20.0,yes,Follow-up
+2024-08-21,772,12,F,Kisumu,Injury,37.2,24.1,139.0,11.0,no,Referred
+2025-02-03,754,79,F,Eldoret,Respiratory infection,36.3,84.8,170.0,14.0,no,Treated
+2025-05-21,1642,56,M,Mathare,Malaria,38.9,69.3,154.0,173.0,no,Treated
+2025-04-16,1454,25,M,Kisumu,Malaria,38.3,33.0,125.0,7.0,no,Referred
+2024-08-11,1004,36,F,Eldoret,Malaria,38.2,43.3,131.0,114.0,no,Treated
+2025-05-26,722,43,M,Nakuru,Malaria,39.1,46.0,118.0,55.0,no,Treated
+2024-10-04,1644,22,M,Mathare,Hypertension,36.9,30.5,146.0,4.0,no,Follow-up
+2025-04-18,1651,3,M,Kisumu,Antenatal check,37.5,6.3,115.0,47.0,no,Treated
+2024-10-26,1025,38,F,Mathare,Respiratory infection,37.0,45.8,131.0,5.0,no,Treated
+2024-04-25,1039,26,F,Eldoret,Hypertension,35.9,43.0,140.0,,no,Treated
+2025-06-07,298,36,F,Kisumu,Injury,35.7,61.1,139.0,22.0,no,Treated
+2024-05-19,737,40,M,Kibera,Injury,37.0,60.7,165.0,12.0,no,Treated
+2024-06-16,70,36,F,Eldoret,Antenatal check,36.5,54.5,131.0,9.0,yes,Follow-up
+2025-03-13,298,9,M,Kisumu,Malaria,38.2,27.3,111.0,58.0,no,Left before seen
+2024-08-19,1461,54,F,Kibera,Malaria,38.2,89.1,136.0,22.0,yes,Treated
+2024-03-30,100,12,F,Kisumu,Diabetes,37.2,15.4,124.0,10.0,no,Treated
+2024-10-14,1337,30,F,Mathare,Diarrhoea,37.5,55.9,147.0,92.0,no,Treated
+2025-06-14,381,25,M,Kibera,Diabetes,36.9,33.7,123.0,145.0,yes,Treated
+2024-04-27,1588,9,F,Mathare,Diabetes,36.2,16.4,149.0,1.0,no,Treated
+2024-04-21,164,75,F,Mathare,Malaria,36.7,85.5,137.0,88.0,no,Treated
+2024-11-17,1541,53,M,Nakuru,Respiratory infection,36.2,59.7,137.0,37.0,no,Treated
+2024-10-24,696,22,M,Nakuru,Respiratory infection,37.2,21.5,127.0,3.0,no,Referred
+2024-09-28,901,30,F,Kibera,Malaria,38.8,42.6,113.0,33.0,yes,Treated
+2024-03-03,573,33,F,Kibera,Hypertension,37.3,49.4,164.0,4.0,no,Treated
+2024-11-25,630,11,M,Kibera,Malaria,38.1,18.8,126.0,5.0,yes,Follow-up
+2024-12-15,1681,15,F,Eldoret,Malaria,38.6,24.1,118.0,37.0,no,Left before seen
+2024-04-26,287,45,M,Nakuru,Hypertension,37.1,59.9,150.0,129.0,no,Referred
+2024-12-15,681,29,F,Kisumu,Diarrhoea,36.2,24.0,135.0,36.0,no,Treated
+2024-06-05,943,56,F,Kibera,Diabetes,36.9,77.5,136.0,3.0,no,Treated
+2024-09-28,396,27,F,Eldoret,Respiratory infection,37.0,42.1,124.0,20.0,no,Treated
+2024-12-04,757,61,M,Kibera,Hypertension,38.0,67.2,171.0,8.0,no,Treated
+2024-03-12,374,24,F,Kibera,Diarrhoea,37.2,32.9,132.0,10.0,no,Treated
+2024-07-04,1787,8,F,Eldoret,Malaria,39.0,16.4,,15.0,no,Treated
+2024-11-29,1757,18,F,Nakuru,Malaria,37.7,22.6,116.0,15.0,no,Follow-up
+2025-07-31,1593,13,M,Eldoret,Diarrhoea,36.9,7.7,139.0,31.0,no,Left before seen
+2025-02-02,1714,6,M,Nakuru,Hypertension,36.3,16.2,147.0,5.0,no,Left before seen
+2024-10-30,115,28,F,Eldoret,Malaria,38.6,35.3,126.0,,yes,Treated
+2024-12-27,190,45,M,Eldoret,Malaria,38.6,54.5,121.0,125.0,no,Referred
+2025-03-08,110,21,F,Kibera,Malaria,39.5,30.2,134.0,1.0,no,Treated
+2025-02-02,948,42,F,Kibera,Hypertension,36.6,54.6,170.0,36.0,no,Treated
+2024-10-17,1552,26,M,Eldoret,Diabetes,36.9,57.2,128.0,66.0,no,Treated
+2024-09-19,225,43,M,Eldoret,Injury,36.6,,119.0,13.0,yes,Treated
+2024-07-29,1029,16,M,Eldoret,Injury,37.0,35.5,122.0,99.0,no,Treated
+2025-02-01,1687,42,M,Nakuru,Injury,,48.8,148.0,2.0,no,Treated
+2025-02-01,534,14,F,Mathare,Diabetes,37.3,16.6,137.0,50.0,no,Treated
+2025-07-23,1468,12,M,Kibera,Respiratory infection,36.8,25.5,104.0,124.0,no,Treated
+2025-01-31,1269,25,F,Kisumu,Diarrhoea,37.4,42.5,131.0,30.0,no,Treated
+2024-12-20,434,28,M,Kibera,Diarrhoea,37.0,49.7,106.0,12.0,no,Treated
+2024-11-27,489,23,F,Kibera,Malaria,38.1,42.1,122.0,7.0,no,Treated
+2025-05-11,556,2,M,Mathare,Diabetes,36.0,9.9,122.0,12.0,no,Follow-up
+2025-02-27,707,13,M,Nakuru,Hypertension,36.8,20.4,151.0,73.0,no,Treated
+2024-07-04,332,43,M,Kibera,Diarrhoea,38.0,58.2,133.0,14.0,no,Treated
+2024-05-29,85,29,M,Mathare,Respiratory infection,37.2,47.0,113.0,42.0,no,Treated
+2024-09-21,1371,17,M,Mathare,Diarrhoea,37.3,22.1,122.0,49.0,no,Treated
+2025-04-13,351,24,F,Nakuru,Diabetes,37.4,24.9,134.0,43.0,no,Follow-up
+2024-10-25,1233,65,F,Kisumu,Respiratory infection,36.7,82.2,144.0,30.0,no,Treated
+2025-06-29,1301,67,M,Eldoret,Respiratory infection,36.8,72.7,148.0,95.0,no,Treated
+2024-05-06,1163,16,M,Kibera,Diarrhoea,37.2,26.0,106.0,10.0,no,Treated
+2025-05-27,1127,12,F,Eldoret,Malaria,37.8,36.1,114.0,28.0,no,Treated
+2025-01-15,1533,12,F,Kibera,Malaria,37.1,9.0,117.0,34.0,no,Treated
+2024-03-01,1292,16,M,Kibera,Malaria,38.7,29.3,124.0,16.0,no,Treated
+2025-01-22,1479,23,M,Mathare,Injury,37.8,33.7,130.0,63.0,no,Treated
+2025-07-22,1775,60,M,kibera,Diarrhoea,37.0,85.4,138.0,,no,Treated
+2025-04-19,667,27,F,nakuru,Respiratory infection,37.1,46.1,129.0,17.0,yes,Follow-up
+2024-10-24,893,35,M,Kisumu,Respiratory infection,,46.7,142.0,28.0,no,Treated
+2024-09-26,806,40,F,Kisumu,Diarrhoea,37.5,47.5,132.0,95.0,no,Follow-up
+2025-07-16,584,23,F,Eldoret,Injury,36.4,26.3,126.0,55.0,no,Treated
+2025-08-06,151,27,M,Eldoret,Malaria,38.6,37.0,140.0,25.0,no,Follow-up
+2025-03-25,935,15,F,Kisumu,Respiratory infection,36.5,23.8,117.0,12.0,no,Treated
+2025-02-06,447,17,M,Nakuru,Diabetes,36.7,25.3,118.0,57.0,no,Treated
+2025-07-21,1621,51,M,Nakuru,Injury,36.3,57.7,,45.0,no,Left before seen
+2025-02-16,1750,67,F,Nakuru,Injury,35.4,82.4,144.0,4.0,no,Treated
+2025-05-11,616,33,M,Eldoret,Malaria,37.1,43.9,141.0,58.0,no,Treated
+2024-10-07,163,39,M,Mathare,Diarrhoea,,52.0,132.0,9.0,no,Treated
+2025-06-06,960,55,M,Nakuru,Diarrhoea,36.9,60.6,129.0,34.0,no,Treated
+2025-01-11,1670,20,F,Eldoret,Malaria,38.1,41.7,121.0,52.0,yes,Treated
+2024-06-24,1089,65,F,Eldoret,Diarrhoea,37.0,86.6,130.0,10.0,yes,Referred
+2025-03-25,1010,28,F,Nakuru,Hypertension,37.3,49.6,166.0,37.0,no,Follow-up
+2024-04-13,423,41,M,Kibera,Antenatal check,37.3,47.3,128.0,90.0,no,Referred
+2024-12-08,1311,56,F,Kibera,Hypertension,37.4,78.0,163.0,63.0,no,Treated
+2024-11-28,1357,95,F,Eldoret,Hypertension,37.0,119.6,189.0,12.0,no,Follow-up
+2025-02-20,616,38,F,Nakuru,Diarrhoea,36.4,58.4,116.0,53.0,no,Treated
+2025-02-04,465,52,F,Mathare,Respiratory infection,36.7,71.5,141.0,,no,Referred
+2025-05-21,1158,33,F,Nakuru,Malaria,39.0,44.0,142.0,118.0,no,Treated
+2025-05-29,450,39,M,Eldoret,Malaria,37.4,47.2,142.0,49.0,no,Follow-up
+2024-11-08,797,35,M,Mathare,Injury,36.8,36.6,109.0,104.0,no,Treated
+2025-03-04,1747,35,F,Mathare,Malaria,37.4,32.2,136.0,1.0,no,Treated
+2024-04-22,1795,92,F,Eldoret,Antenatal check,37.5,106.2,136.0,34.0,yes,Treated
+2024-10-24,26,45,M,Kisumu,Diarrhoea,37.0,62.8,126.0,9.0,no,Follow-up
+2025-04-14,1627,73,M,Eldoret,Respiratory infection,36.2,88.4,147.0,23.0,no,Treated
+2025-01-02,1687,84,F,Nakuru,Malaria,39.2,100.2,155.0,3.0,no,Treated
+2024-08-05,1470,32,F,Mathare,Diabetes,36.7,48.4,111.0,86.0,no,Follow-up
+2024-04-28,417,15,F,Kisumu,Respiratory infection,36.8,26.9,110.0,22.0,no,Treated
+2025-01-10,1723,33,F,Eldoret,Malaria,38.9,43.9,116.0,26.0,no,Follow-up
+2024-12-12,154,11,M,Nakuru,Malaria,38.4,17.8,101.0,11.0,no,Treated
+2025-07-26,223,5,M,Kisumu,Hypertension,36.6,2.3,153.0,117.0,no,Referred
+2025-07-03,1237,42,M,Eldoret,Antenatal check,37.0,52.5,110.0,88.0,no,Left before seen
+2024-06-18,1669,11,F,Eldoret,Antenatal check,37.3,15.8,123.0,51.0,no,Treated
+2025-01-09,175,62,M,Mathare,Antenatal check,36.1,79.6,142.0,74.0,no,Treated
+2024-04-29,44,13,M,Nakuru,Respiratory infection,37.1,24.6,120.0,89.0,no,Treated
+2024-10-16,588,52,F,Nakuru,Respiratory infection,37.4,,145.0,5.0,yes,Treated
+2025-06-10,403,30,F,Eldoret,Malaria,38.8,53.1,131.0,26.0,yes,Treated
+2024-04-02,1085,46,F,Kisumu,Malaria,39.2,55.6,134.0,89.0,no,Referred
+2024-06-12,179,74,F,nakuru,Respiratory infection,37.2,94.5,150.0,0.0,no,Treated
+2025-02-04,1051,42,F,Kibera,Diarrhoea,37.2,51.2,132.0,5.0,no,Treated
+2025-01-24,138,27,F,Kibera,Respiratory infection,37.2,26.0,132.0,55.0,no,Follow-up
+2025-01-09,65,32,M,Nakuru,Diarrhoea,36.5,32.4,133.0,11.0,no,Treated
+2025-04-29,1069,53,M,Kibera,Injury,37.5,62.7,125.0,14.0,no,Treated
+2024-12-30,1713,7,M,Kibera,Respiratory infection,37.6,6.8,141.0,128.0,yes,Treated
+2025-07-16,1635,11,F,Eldoret,Respiratory infection,37.5,35.5,146.0,69.0,no,Treated
+2024-05-29,1049,16,F,Kisumu,Malaria,39.9,32.2,121.0,27.0,no,Treated
+2025-05-10,936,10,F,Mathare,Diabetes,36.9,16.7,93.0,22.0,no,Treated
+2025-08-21,228,44,F,Mathare,Injury,37.4,54.3,134.0,24.0,no,Treated
+2024-03-30,1567,95,F,Kisumu,Respiratory infection,36.5,94.2,158.0,68.0,no,Treated
+2025-03-15,1054,39,M,Mathare,Respiratory infection,36.5,48.5,126.0,35.0,no,Treated
+2024-03-25,814,16,M,Mathare,Malaria,38.6,15.7,106.0,8.0,no,Left before seen
+2024-04-15,949,2,F,Kisumu,Diabetes,37.5,6.3,121.0,45.0,no,Treated
+2024-08-31,389,17,F,Kisumu,Antenatal check,37.1,,124.0,12.0,no,Follow-up
+2025-04-14,386,25,M,Mathare,Hypertension,36.1,45.0,148.0,161.0,yes,Treated
+2025-07-01,1789,37,M,Kisumu,Respiratory infection,36.0,59.2,136.0,17.0,no,Treated
+2025-07-24,843,26,M,Kisumu,Diabetes,37.0,30.0,106.0,2.0,no,Referred
+2024-12-19,698,40,M,Nakuru,Injury,36.8,45.2,143.0,68.0,no,Treated
+2025-08-11,1501,40,F,Kibera,Malaria,39.1,57.0,103.0,87.0,no,Treated
+2024-05-24,600,29,F,Nakuru,Malaria,38.1,38.9,127.0,53.0,no,Treated
+2025-03-13,65,6,M,Mathare,Malaria,38.5,18.0,115.0,27.0,no,Treated
+2024-08-09,43,19,F,Eldoret,Malaria,39.3,24.0,142.0,4.0,no,Follow-up
+2024-09-27,120,11,F,Eldoret,Hypertension,36.2,17.4,137.0,158.0,yes,Treated
+2025-03-06,1297,10,M,Nakuru,Malaria,38.8,23.4,134.0,9.0,no,Treated
+2024-07-06,1691,46,F,Kibera,Malaria,,48.5,125.0,1.0,no,Follow-up
+2024-12-06,1466,89,M,Eldoret,Malaria,37.7,100.6,138.0,4.0,yes,Follow-up
+2025-06-08,19,5,F,Mathare,Diarrhoea,36.6,10.0,117.0,85.0,no,Treated
+2025-07-11,8,40,F,Mathare,Respiratory infection,37.1,55.9,,12.0,no,Follow-up
+2025-01-05,452,13,M,mathare,Hypertension,37.3,26.8,151.0,37.0,no,Follow-up
+2024-10-15,1334,89,F,Eldoret,Antenatal check,37.5,107.8,134.0,111.0,no,Referred
+2025-02-05,917,22,F,Kisumu,Malaria,39.0,36.5,141.0,45.0,no,Treated
+2024-05-31,1616,30,F,Kibera,Antenatal check,37.4,47.5,114.0,146.0,yes,Referred
+2024-05-04,469,16,M,nakuru,Hypertension,37.6,30.2,151.0,17.0,no,Treated
+2024-03-27,694,3,F,Eldoret,Diarrhoea,36.7,13.4,124.0,65.0,no,Treated
+2025-05-31,1771,18,M,kibera,Malaria,39.2,29.8,122.0,2.0,no,Treated
+2025-06-01,1659,16,F,Kibera,Antenatal check,36.4,46.9,128.0,201.0,no,Treated
+2024-11-24,891,8,M,Nakuru,Diabetes,,8.6,125.0,39.0,yes,Treated
+2024-05-09,541,25,F,Nakuru,Antenatal check,36.2,44.1,117.0,34.0,no,Follow-up
+2025-03-21,836,17,M,Nakuru,Respiratory infection,36.9,25.8,122.0,6.0,no,Follow-up
+2025-03-31,446,23,F,Kibera,Hypertension,37.2,45.1,,97.0,no,Treated
+2024-07-17,420,21,M,Mathare,Injury,36.9,35.8,126.0,60.0,no,Referred
+2025-07-10,1171,6,M,Eldoret,Respiratory infection,36.0,12.7,138.0,7.0,no,Left before seen
+2025-08-17,1305,29,F,Eldoret,Diabetes,36.5,35.0,124.0,4.0,no,Treated
+2024-06-24,235,42,F,Kibera,Injury,37.1,56.8,129.0,6.0,no,Follow-up
+2025-02-06,1415,29,F,Nakuru,Malaria,38.8,58.9,,33.0,no,Follow-up
+2024-04-20,1757,12,M,Mathare,Diarrhoea,36.5,14.1,117.0,12.0,no,Treated
+2024-10-04,325,25,F,Eldoret,Injury,37.5,27.2,130.0,3.0,no,Left before seen
+2024-06-18,1225,35,F,Mathare,Respiratory infection,37.8,45.6,139.0,132.0,yes,Treated
+2025-02-28,889,14,F,Kisumu,Diarrhoea,36.2,19.0,105.0,90.0,no,Follow-up
+2024-07-14,1350,7,F,Mathare,Antenatal check,,28.8,118.0,5.0,no,Left before seen
+2025-04-05,1107,37,F,Nakuru,Malaria,38.5,42.7,136.0,10.0,no,Follow-up
+2025-03-15,1362,10,F,Kibera,Antenatal check,37.1,25.8,120.0,,no,Treated
+2025-08-09,1158,42,M,nakuru,Injury,36.0,57.9,149.0,5.0,no,Treated
+2024-03-17,1402,24,M,Mathare,Respiratory infection,37.4,22.9,125.0,28.0,no,Referred
+2024-11-15,1343,37,M,Kisumu,Injury,37.4,43.2,122.0,6.0,no,Treated
+2025-07-25,784,18,F,Kisumu,Diarrhoea,36.4,35.1,154.0,57.0,no,Treated
+2025-01-17,1159,45,M,kibera,Hypertension,36.8,56.1,169.0,25.0,no,Referred
+2025-05-04,1655,5,M,Eldoret,Respiratory infection,37.4,14.9,114.0,7.0,no,Treated
+2024-06-29,1389,15,F,kisumu,Injury,37.3,17.4,128.0,43.0,no,Treated
+2025-08-22,1498,14,F,Eldoret,Malaria,38.7,24.7,123.0,30.0,no,Referred
+2024-10-19,1208,73,F,Eldoret,Respiratory infection,37.3,94.0,147.0,12.0,no,Treated
+2024-12-11,1558,39,F,Kibera,Antenatal check,36.6,57.2,161.0,17.0,no,Treated
+2024-07-24,1743,26,F,Kisumu,Respiratory infection,37.2,40.3,133.0,50.0,no,Treated
+2025-06-05,1530,62,M,Nakuru,Respiratory infection,37.2,63.7,132.0,56.0,no,Treated
+2025-07-28,102,12,M,Kibera,Malaria,38.7,14.0,113.0,7.0,no,Follow-up
+2025-07-09,548,10,F,Kibera,Respiratory infection,36.5,,131.0,66.0,no,Treated
+2024-03-21,1036,11,M,Nakuru,Antenatal check,37.0,12.1,120.0,2.0,no,Treated
+2024-08-28,1564,2,M,Mathare,Hypertension,37.0,,154.0,24.0,no,Treated
+2024-05-23,6,37,M,Kibera,Diarrhoea,,42.5,118.0,61.0,no,Treated
+2025-02-25,1391,75,M,Kibera,Diarrhoea,37.1,91.3,147.0,71.0,no,Referred
+2024-08-07,1758,26,F,Kibera,Respiratory infection,36.6,36.4,105.0,75.0,no,Treated
+2025-03-20,1664,27,M,Nakuru,Malaria,40.3,30.0,113.0,29.0,no,Treated
+2025-07-21,736,8,F,Kisumu,Diarrhoea,37.2,20.6,106.0,23.0,yes,Treated
+2024-07-28,870,21,F,Kisumu,Respiratory infection,37.8,26.6,109.0,88.0,no,Follow-up
+2025-03-05,1622,15,F,kibera,Antenatal check,36.6,18.0,126.0,13.0,no,Treated
+2024-05-21,1166,35,M,Eldoret,Diarrhoea,37.3,40.3,113.0,15.0,no,Referred
+2025-02-07,1715,28,F,Eldoret,Antenatal check,37.2,47.5,104.0,2.0,no,Treated
+2025-03-01,1061,16,M,Kibera,Diabetes,37.6,15.9,123.0,115.0,no,Treated
+2024-06-14,312,19,M,Nakuru,Diabetes,36.8,28.6,144.0,104.0,no,Follow-up
+2024-03-22,1199,26,F,Nakuru,Respiratory infection,37.6,41.8,112.0,42.0,yes,Treated
+2025-07-22,1594,14,F,Kisumu,Diabetes,36.1,12.1,111.0,98.0,no,Follow-up
+2024-10-10,982,72,F,Nakuru,Malaria,38.8,69.6,146.0,46.0,no,Treated
+2024-11-01,767,17,F,Eldoret,Hypertension,36.8,30.1,136.0,8.0,yes,Treated
+2024-08-11,391,35,M,Nakuru,Malaria,39.4,48.6,129.0,57.0,no,Treated
+2024-08-12,206,19,M,Nakuru,Malaria,38.2,31.4,120.0,203.0,no,Treated
+2024-08-06,1630,29,M,Kisumu,Diabetes,36.0,46.5,140.0,52.0,no,Treated
+2024-03-13,1383,78,M,Kisumu,Antenatal check,37.8,102.7,130.0,36.0,no,Follow-up
+2025-05-25,1479,8,F,Nakuru,Malaria,37.8,11.1,111.0,84.0,no,Treated
+2024-06-08,194,41,F,mathare,Malaria,39.2,46.8,132.0,171.0,no,Treated
+2024-09-19,1581,37,F,Mathare,Malaria,38.5,57.1,155.0,5.0,no,Referred
+2024-07-18,604,7,M,Kisumu,Respiratory infection,37.2,13.7,110.0,36.0,no,Follow-up
+2024-07-29,567,27,F,Kisumu,Respiratory infection,36.9,40.0,149.0,59.0,yes,Treated
+2024-08-07,130,49,F,Eldoret,Diarrhoea,36.6,68.2,,93.0,yes,Treated
+2024-10-26,67,35,F,Mathare,Hypertension,37.5,37.9,164.0,20.0,no,Treated
+2024-05-05,53,23,M,Eldoret,Antenatal check,37.0,45.1,123.0,78.0,no,Treated
+2025-05-30,1554,48,F,Kisumu,Diabetes,37.6,67.0,142.0,43.0,no,Follow-up
+2025-05-07,1449,9,M,Nakuru,Malaria,38.1,29.8,114.0,15.0,no,Treated
+2025-02-07,1321,31,F,Kisumu,Respiratory infection,37.3,32.3,124.0,,no,Treated
+2024-08-24,1377,22,F,Kibera,Respiratory infection,36.5,,147.0,1.0,no,Treated
+2025-05-22,331,14,M,Nakuru,Malaria,38.9,34.3,107.0,12.0,no,Treated
+2025-04-14,328,16,F,Nakuru,Injury,37.1,30.0,122.0,1.0,no,Treated
+2024-10-01,153,10,M,Kisumu,Injury,,32.5,120.0,8.0,no,Treated
+2024-12-17,1277,53,F,Eldoret,Injury,37.0,72.9,152.0,88.0,no,Treated
+2024-10-27,1686,7,M,Kibera,Hypertension,36.8,8.9,153.0,9.0,no,Follow-up
+2024-07-13,1496,29,F,Nakuru,Hypertension,36.6,36.7,149.0,120.0,no,Treated
+2025-07-26,303,5,M,Kibera,Malaria,38.6,21.5,102.0,20.0,no,Referred
+2024-06-04,1445,10,M,Nakuru,Hypertension,36.4,,148.0,54.0,no,Treated
+2025-05-12,890,36,M,Kibera,Respiratory infection,,44.1,126.0,38.0,no,Treated
+2024-10-22,1277,23,F,Nakuru,Respiratory infection,37.0,45.8,136.0,66.0,no,Treated
+2024-06-30,808,12,M,Kibera,Respiratory infection,37.1,26.1,127.0,63.0,no,Treated
+2024-07-10,1474,17,M,Nakuru,Malaria,38.6,16.8,140.0,82.0,no,Follow-up
+2024-10-26,995,95,M,Mathare,Injury,36.0,115.8,146.0,14.0,yes,Follow-up
+2025-01-08,464,10,M,Eldoret,Malaria,39.0,14.8,127.0,13.0,no,Treated
+2025-08-03,167,22,M,Nakuru,Respiratory infection,37.0,34.4,102.0,129.0,no,Left before seen
+2025-04-22,240,15,M,Kisumu,Respiratory infection,36.2,17.2,125.0,62.0,no,Follow-up
+2024-06-29,345,10,F,Nakuru,Respiratory infection,36.3,24.9,133.0,2.0,yes,Treated
+2025-04-09,47,53,M,Kibera,Malaria,39.5,58.5,163.0,111.0,no,Treated
+2024-12-09,1593,24,F,Nakuru,Malaria,38.4,,104.0,7.0,no,Treated
+2024-05-20,1671,42,F,Mathare,Malaria,39.8,62.3,151.0,32.0,no,Follow-up
+2025-03-26,962,51,M,Mathare,Diarrhoea,37.7,61.3,138.0,8.0,no,Treated
+2025-02-11,595,26,M,Eldoret,Diarrhoea,36.4,42.3,132.0,9.0,no,Treated
+2024-05-05,732,49,F,Mathare,Malaria,37.6,54.3,120.0,11.0,no,Referred
+2025-01-05,5,10,F,Nakuru,Malaria,37.9,15.7,122.0,18.0,no,Referred
+2024-05-20,1032,20,F,Nakuru,Antenatal check,37.6,34.4,149.0,64.0,no,Follow-up
+2024-08-03,485,21,M,Kibera,Antenatal check,37.7,20.2,125.0,70.0,yes,Treated
+2024-10-30,936,38,F,Eldoret,Injury,,40.9,123.0,,no,Treated
+2025-04-10,917,6,F,Eldoret,Diabetes,36.3,2.0,120.0,39.0,no,Treated
+2025-05-28,586,12,M,Nakuru,Diabetes,36.4,19.5,124.0,80.0,no,Treated
+2024-03-31,1572,20,M,Kisumu,Injury,36.5,22.4,111.0,34.0,no,Treated
+2025-03-08,1557,4,M,Mathare,Hypertension,37.4,2.0,139.0,17.0,no,Treated
+2025-04-07,1546,6,M,Eldoret,Injury,37.2,12.9,134.0,17.0,no,Treated
+2024-11-02,1040,28,M,Kibera,Respiratory infection,37.2,56.8,156.0,7.0,no,Treated
+2024-06-23,556,27,F,Eldoret,Malaria,38.9,38.9,136.0,16.0,no,Referred
+2025-03-13,968,37,M,Kisumu,Diarrhoea,,64.0,125.0,32.0,no,Treated
+2024-08-02,903,20,F,Kibera,Diarrhoea,37.6,27.0,141.0,134.0,no,Left before seen
+2025-05-03,1110,44,F,Mathare,Malaria,39.1,48.3,140.0,103.0,yes,Follow-up
+2024-04-29,1094,16,F,Kibera,Diarrhoea,37.0,31.3,138.0,20.0,yes,Follow-up
+2025-07-10,1707,74,F,Kibera,Hypertension,37.7,91.0,180.0,14.0,no,Treated
+2025-02-28,1056,28,M,eldoret,Diarrhoea,37.5,43.1,140.0,32.0,no,Treated
+2024-07-31,1181,20,M,Kibera,Respiratory infection,36.5,16.2,136.0,30.0,no,Treated
+2024-09-09,1648,39,F,Kibera,Injury,37.0,37.7,130.0,15.0,no,Treated
+2024-07-07,1025,8,F,Mathare,Injury,38.0,25.6,111.0,62.0,no,Left before seen
+2024-03-29,1543,21,M,Mathare,Respiratory infection,37.0,32.8,135.0,17.0,no,Left before seen
+2024-08-09,1608,33,F,Eldoret,Antenatal check,36.7,42.2,126.0,176.0,no,Treated
+2024-04-04,653,12,M,Kisumu,Hypertension,37.1,18.9,156.0,42.0,no,Left before seen
+2024-05-12,837,41,F,Kibera,Hypertension,36.8,,152.0,126.0,no,Treated
+2024-06-03,1436,23,F,Mathare,Malaria,37.4,45.3,132.0,29.0,no,Treated
+2024-08-21,513,5,M,Eldoret,Diabetes,37.4,15.3,116.0,2.0,no,Treated
+2024-03-27,1025,53,M,Kisumu,Malaria,38.1,65.7,,8.0,no,Treated
+2024-09-30,848,48,M,Eldoret,Respiratory infection,37.2,70.1,139.0,53.0,no,Left before seen
+2024-03-22,1574,63,F,Nakuru,Malaria,38.9,54.8,136.0,64.0,no,Treated
+2024-11-01,570,27,M,Eldoret,Malaria,38.5,45.6,120.0,34.0,no,Follow-up
+2024-08-24,942,20,M,Kibera,Respiratory infection,36.4,17.7,132.0,1.0,no,Treated
+2025-01-28,830,66,M,Eldoret,Diabetes,35.7,87.7,137.0,14.0,yes,Treated
+2025-06-29,1696,36,F,Mathare,Hypertension,37.4,48.0,147.0,4.0,no,Treated
+2025-07-06,113,24,F,Nakuru,Malaria,38.8,44.0,135.0,118.0,no,Left before seen
+2025-08-08,1264,11,F,Mathare,Injury,,26.1,120.0,42.0,no,Treated
+2024-05-07,1726,14,F,Mathare,Diarrhoea,37.8,35.0,110.0,88.0,no,Treated
+2024-09-29,362,48,M,Eldoret,Diarrhoea,37.0,73.7,125.0,49.0,no,Referred
+2025-06-14,743,18,M,Eldoret,Malaria,38.5,,128.0,19.0,no,Treated
+2024-08-22,1572,28,F,Kisumu,Antenatal check,36.3,41.0,128.0,82.0,no,Treated
+2024-04-18,694,32,F,Mathare,Malaria,,44.9,113.0,9.0,no,Treated
+2024-10-17,1084,11,M,nakuru,Hypertension,37.3,19.8,132.0,8.0,yes,Treated
+2024-07-31,1555,17,F,Kisumu,Antenatal check,37.1,25.9,129.0,44.0,yes,Treated
+2025-05-28,1482,25,M,Kisumu,Diarrhoea,36.8,38.0,125.0,40.0,no,Treated
+2025-04-03,924,35,F,Kibera,Diabetes,37.0,39.9,132.0,4.0,no,Treated
+2024-03-05,561,44,M,Mathare,Malaria,38.1,50.5,142.0,16.0,no,Treated
+2025-03-14,1282,19,M,Nakuru,Hypertension,,33.5,165.0,3.0,no,Treated
+2024-11-08,1309,18,F,Mathare,Diabetes,37.9,31.7,141.0,36.0,no,Treated
+2025-01-28,422,43,M,Mathare,Diabetes,37.0,54.4,131.0,9.0,no,Treated
+2025-01-02,1196,8,M,Mathare,Respiratory infection,36.7,18.6,108.0,4.0,no,Follow-up
+2025-05-04,305,3,F,Kibera,Injury,37.5,2.0,116.0,35.0,no,Treated
+2025-07-23,139,23,F,Eldoret,Injury,36.9,37.4,122.0,3.0,no,Treated
+2024-04-07,403,2,M,Mathare,Respiratory infection,36.2,2.0,116.0,13.0,no,Referred
+2024-03-24,1740,8,F,Nakuru,Respiratory infection,,14.1,113.0,90.0,no,Follow-up
+2025-07-18,1532,8,M,eldoret,Diarrhoea,36.9,,125.0,8.0,yes,Treated
+2024-11-01,1448,33,F,Kibera,Diabetes,36.1,39.3,126.0,3.0,no,Treated
+2024-09-12,366,20,F,kisumu,Diarrhoea,37.4,36.6,123.0,9.0,no,Treated
+2025-08-07,1292,54,M,Nakuru,Hypertension,36.8,63.8,161.0,11.0,yes,Treated
+2025-03-13,1458,12,F,Nakuru,Malaria,39.6,14.9,103.0,81.0,yes,Treated
+2025-07-18,981,23,F,Kisumu,Diarrhoea,36.6,36.5,,50.0,no,Follow-up
+2024-08-07,659,16,M,Eldoret,Diabetes,,28.9,121.0,22.0,no,Treated
+2024-08-25,15,40,M,Kibera,Diabetes,37.2,47.6,124.0,11.0,no,Treated
+2024-03-04,1794,7,M,Kisumu,Diarrhoea,37.6,20.2,148.0,14.0,no,Treated
+2024-12-13,213,35,M,Nakuru,Respiratory infection,37.0,50.5,131.0,50.0,no,Treated
+2024-04-04,1278,51,M,Eldoret,Diarrhoea,36.5,58.0,154.0,21.0,no,Treated
+2024-04-28,380,22,M,Kisumu,Diarrhoea,38.0,26.1,115.0,6.0,no,Treated
+2025-04-16,997,39,M,Nakuru,Diarrhoea,37.5,40.1,,146.0,no,Treated
+2024-10-13,433,4,F,Mathare,Injury,37.2,15.9,123.0,8.0,no,Follow-up
+2025-01-11,1440,14,M,Nakuru,Malaria,38.1,37.6,123.0,10.0,no,Treated
+2024-10-31,1216,37,M,Kisumu,Respiratory infection,36.3,49.5,126.0,8.0,no,Treated
+2024-07-30,1236,48,F,Eldoret,Respiratory infection,36.4,59.4,141.0,14.0,no,Treated
+2025-06-04,333,23,F,Mathare,Injury,37.5,42.7,126.0,18.0,no,Follow-up
+2024-09-18,1455,48,M,Nakuru,Diarrhoea,36.8,53.6,137.0,66.0,no,Treated
+2024-04-15,586,40,F,Nakuru,Respiratory infection,,48.3,140.0,12.0,no,Treated
+2024-06-26,559,35,M,Nakuru,Diarrhoea,36.8,,147.0,13.0,no,Treated
+2024-09-27,1465,26,M,Eldoret,Hypertension,36.9,27.3,142.0,5.0,no,Treated
+2024-09-29,1309,46,M,Kibera,Hypertension,36.6,61.8,149.0,9.0,no,Referred
+2024-11-18,1016,95,F,Mathare,Injury,37.2,110.8,152.0,2.0,no,Treated
+2025-05-26,855,31,F,Eldoret,Diabetes,38.1,39.7,145.0,1.0,no,Follow-up
+2025-04-28,647,42,F,Nakuru,Malaria,38.5,61.2,129.0,29.0,no,Treated
+2024-10-22,443,13,F,Nakuru,Malaria,38.3,,132.0,71.0,no,Treated
+2024-05-22,1246,40,M,Nakuru,Antenatal check,37.5,53.0,133.0,181.0,no,Treated
+2025-04-22,1019,0,M,Kibera,Injury,35.9,5.7,126.0,67.0,no,Referred
+2024-03-03,856,57,M,eldoret,Injury,37.5,69.3,149.0,33.0,no,Treated
+2025-08-22,1235,14,M,Eldoret,Malaria,39.5,27.8,120.0,88.0,no,Referred
+2024-06-20,64,14,M,Kisumu,Malaria,37.9,26.8,127.0,13.0,no,Treated
+2024-08-21,1006,61,M,Mathare,Respiratory infection,37.2,72.1,127.0,115.0,yes,Treated
+2025-02-03,886,13,F,Kibera,Diarrhoea,37.3,36.1,110.0,1.0,no,Follow-up
+2025-01-29,1482,7,M,Kisumu,Malaria,38.8,11.5,109.0,23.0,no,Follow-up
+2025-06-30,1133,15,F,Eldoret,Diabetes,37.3,11.1,,31.0,no,Treated
+2024-11-26,1210,21,M,mathare,Injury,37.1,33.0,116.0,44.0,no,Treated
+2024-09-21,1055,20,M,Mathare,Diabetes,37.3,34.0,137.0,17.0,yes,Follow-up
+2024-12-20,122,21,F,Mathare,Malaria,38.4,31.2,130.0,36.0,no,Left before seen
+2025-06-04,26,22,M,Nakuru,Respiratory infection,36.6,20.8,131.0,,no,Treated
+2024-06-18,1571,6,F,Nakuru,Diabetes,37.9,,128.0,5.0,no,Treated
+2024-10-22,1147,65,M,Eldoret,Malaria,38.5,94.8,141.0,16.0,no,Treated
+2025-01-28,832,33,M,Kibera,Diarrhoea,36.7,52.5,128.0,2.0,no,Treated
+2024-10-03,838,95,M,Mathare,Antenatal check,36.3,106.2,125.0,29.0,no,Treated
+2024-05-23,503,8,M,Kibera,Malaria,40.4,2.0,118.0,8.0,no,Referred
+2025-03-28,1367,37,F,Mathare,Respiratory infection,36.8,42.2,153.0,57.0,no,Treated
+2025-08-13,855,25,F,Eldoret,Diarrhoea,37.1,44.2,119.0,3.0,no,Treated
+2024-06-09,1532,42,F,Eldoret,Respiratory infection,37.6,47.9,131.0,11.0,no,Treated
+2024-08-31,1397,37,M,Kibera,Diabetes,37.7,46.2,140.0,12.0,no,Treated
+2024-06-04,1202,47,M,Nakuru,Respiratory infection,37.1,53.9,140.0,35.0,no,Follow-up
+2025-07-27,38,6,F,Kisumu,Respiratory infection,36.0,2.0,117.0,162.0,yes,Treated
+2024-04-11,706,30,F,Eldoret,Malaria,39.4,56.4,139.0,10.0,no,Treated
+2025-08-12,990,17,M,Eldoret,Respiratory infection,36.6,22.5,133.0,33.0,no,Treated
+2025-01-24,100,23,F,Kibera,Malaria,38.9,27.0,116.0,15.0,no,Treated
+2024-04-18,1167,9,M,Kibera,Respiratory infection,36.4,34.8,116.0,83.0,no,Treated
+2024-03-23,1207,90,M,Kisumu,Respiratory infection,36.5,109.3,145.0,20.0,no,Treated
+2025-03-22,931,8,M,Mathare,Hypertension,37.8,32.0,149.0,67.0,no,Treated
+2025-08-08,1342,95,M,Kisumu,Injury,36.9,102.3,132.0,114.0,no,Treated
+2025-05-30,1327,95,F,Nakuru,Respiratory infection,37.3,118.2,146.0,13.0,no,Treated
+2025-06-28,455,42,M,Nakuru,Malaria,38.9,34.7,165.0,107.0,yes,Treated
+2024-03-14,1647,32,F,Kibera,Hypertension,36.9,44.6,181.0,9.0,no,Treated
+2024-07-20,601,14,M,Eldoret,Hypertension,36.9,26.8,155.0,9.0,no,Treated
+2025-03-13,319,36,F,Kibera,Respiratory infection,37.2,32.2,109.0,47.0,no,Treated
+2025-06-01,1780,18,F,Kibera,Respiratory infection,36.4,29.2,145.0,47.0,yes,Treated
+2025-03-13,1436,57,F,Kibera,Diabetes,37.3,74.9,139.0,3.0,no,Treated
+2024-10-19,1608,5,M,Kibera,Hypertension,36.9,4.3,162.0,8.0,no,Treated
+2024-05-09,1654,28,F,Mathare,Malaria,38.1,36.6,138.0,71.0,no,Treated
+2024-10-12,55,70,M,Kibera,Diabetes,37.7,92.3,140.0,38.0,no,Treated
+2025-05-11,683,24,F,Kisumu,Diabetes,37.5,23.8,138.0,81.0,no,Left before seen
+2024-09-30,523,67,M,Kisumu,Respiratory infection,37.1,86.6,131.0,24.0,no,Treated
+2024-04-07,1778,18,F,Nakuru,Antenatal check,37.2,29.4,132.0,45.0,no,Treated
+2025-04-21,523,35,F,Mathare,Respiratory infection,37.7,43.6,139.0,47.0,no,Referred
+2024-12-30,1783,27,M,Nakuru,Diarrhoea,37.3,43.9,134.0,17.0,yes,Left before seen
+2024-08-08,1570,57,F,Kisumu,Injury,37.5,68.2,136.0,14.0,no,Treated
+2024-09-17,855,20,M,Mathare,Respiratory infection,37.2,33.2,111.0,5.0,no,Treated
+2025-04-11,668,22,F,Nakuru,Diarrhoea,36.9,30.4,136.0,2.0,no,Treated
+2024-03-30,4,24,F,Kibera,Malaria,37.9,28.1,134.0,14.0,no,Follow-up
+2024-10-12,1575,51,F,Mathare,Malaria,39.4,57.9,134.0,61.0,no,Treated
+2025-08-03,15,22,F,Kisumu,Respiratory infection,36.9,43.5,112.0,24.0,yes,Treated
+2024-04-25,1563,21,M,Mathare,Respiratory infection,37.0,33.9,130.0,50.0,no,Follow-up
+2024-09-26,1250,13,F,Nakuru,Hypertension,36.9,41.4,165.0,54.0,no,Follow-up
+2025-07-24,1468,33,M,Mathare,Antenatal check,37.3,39.7,140.0,48.0,no,Treated
+2025-03-03,207,32,F,Kisumu,Antenatal check,37.0,43.3,118.0,6.0,no,Referred
+2024-10-02,484,25,F,Eldoret,Diarrhoea,36.8,36.9,132.0,17.0,no,Referred
+2025-07-05,1520,3,F,Kisumu,Antenatal check,37.2,28.0,119.0,41.0,yes,Treated
+2024-11-25,616,13,M,Mathare,Diabetes,36.0,36.4,100.0,40.0,no,Treated
+2025-04-25,773,82,M,Kibera,Antenatal check,36.5,103.6,146.0,37.0,no,Referred
+2024-08-25,1672,10,F,Eldoret,Respiratory infection,37.2,21.9,123.0,27.0,no,Treated
+2024-03-27,1060,8,F,Eldoret,Respiratory infection,37.0,19.0,128.0,38.0,no,Treated
+2025-06-18,1634,67,M,eldoret,Respiratory infection,37.5,79.4,142.0,6.0,no,Referred
+2024-10-23,1159,42,M,Eldoret,Diarrhoea,36.2,51.8,148.0,31.0,no,Follow-up
+2025-01-16,609,13,M,Kibera,Hypertension,36.8,24.2,182.0,8.0,no,Referred
+2024-12-08,208,23,F,Mathare,Hypertension,36.5,27.8,145.0,66.0,no,Follow-up
+2025-06-19,1531,90,F,Kibera,Malaria,39.1,106.0,137.0,80.0,yes,Left before seen
+2024-09-09,431,14,M,Nakuru,Respiratory infection,36.4,20.2,129.0,3.0,no,Left before seen
+2024-07-02,1762,78,M,Eldoret,Antenatal check,37.4,96.1,142.0,47.0,no,Treated
+2024-06-14,109,6,F,nakuru,Malaria,39.0,10.3,128.0,,no,Treated
+2025-07-30,1633,17,F,Mathare,Injury,37.2,19.9,,31.0,no,Follow-up
+2024-08-05,1740,59,M,Eldoret,Diarrhoea,36.5,57.0,132.0,155.0,no,Follow-up
+2024-10-07,578,71,F,Kibera,Respiratory infection,37.1,75.9,153.0,46.0,no,Treated
+2025-07-14,1672,28,F,Mathare,Malaria,38.8,43.1,143.0,38.0,yes,Treated
+2025-08-15,1424,23,F,Kisumu,Respiratory infection,36.6,25.9,138.0,14.0,no,Treated
+2024-11-28,1140,33,M,Kisumu,Respiratory infection,36.4,40.1,135.0,2.0,no,Treated
+2025-03-19,655,50,M,Mathare,Diarrhoea,35.7,66.4,129.0,43.0,no,Treated
+2024-07-13,67,35,M,Nakuru,Injury,37.1,40.2,135.0,11.0,no,Treated
+2025-03-11,291,21,F,Kisumu,Diarrhoea,37.4,31.4,125.0,3.0,no,Follow-up
+2024-04-26,185,55,M,Eldoret,Respiratory infection,37.3,54.9,157.0,72.0,no,Referred
+2024-07-24,1365,4,M,Kisumu,Respiratory infection,36.2,20.9,104.0,23.0,no,Follow-up
+2025-03-22,928,73,F,Eldoret,Respiratory infection,37.0,,159.0,6.0,no,Follow-up
+2024-12-27,156,30,M,Kibera,Diarrhoea,37.3,,118.0,5.0,no,Treated
+2025-05-11,398,28,M,Kisumu,Malaria,38.7,27.7,136.0,47.0,no,Treated
+2025-08-16,41,32,F,Nakuru,Diarrhoea,36.7,30.0,151.0,9.0,no,Treated
+2024-03-20,238,21,F,Kibera,Malaria,38.3,35.0,147.0,62.0,no,Treated
+2025-07-08,193,35,F,Kisumu,Respiratory infection,,47.1,120.0,33.0,no,Treated
+2024-12-20,1389,11,F,Kibera,Diarrhoea,37.4,22.5,126.0,33.0,yes,Follow-up
+2024-03-11,1,33,M,kibera,Diabetes,37.0,47.2,120.0,125.0,no,Treated
+2025-06-13,792,39,M,Mathare,Injury,37.3,47.5,133.0,58.0,no,Follow-up
+2024-04-23,1688,8,F,Kibera,Diarrhoea,37.6,8.8,124.0,4.0,yes,Treated
+2025-06-21,764,22,M,Kibera,Respiratory infection,36.5,26.4,121.0,55.0,no,Referred
+2024-05-29,523,21,F,Mathare,Respiratory infection,36.9,36.0,129.0,11.0,no,Left before seen
+2025-07-27,1350,15,F,Kibera,Malaria,38.7,28.5,129.0,53.0,no,Follow-up
+2025-06-17,239,22,F,Nakuru,Diabetes,37.3,37.9,125.0,56.0,no,Treated
+2025-07-07,1766,22,M,Nakuru,Respiratory infection,36.5,32.9,108.0,128.0,no,Follow-up
+2024-07-02,477,65,M,Nakuru,Injury,37.2,87.4,152.0,8.0,no,Follow-up
+2024-09-01,905,16,M,Mathare,Respiratory infection,37.2,29.6,126.0,3.0,no,Treated
+2024-04-19,290,36,M,Eldoret,Respiratory infection,36.5,41.1,150.0,9.0,no,Treated
+2024-11-21,959,0,M,Nakuru,Malaria,40.0,2.0,106.0,18.0,no,Follow-up
+2024-03-14,1756,13,F,Nakuru,Malaria,39.4,20.4,114.0,25.0,no,Follow-up
+2025-06-10,365,14,M,Nakuru,Respiratory infection,37.3,22.9,116.0,189.0,no,Treated
+2024-08-09,1069,33,M,Kisumu,Hypertension,37.4,29.4,127.0,17.0,no,Treated
+2024-08-07,108,27,M,Nakuru,Diarrhoea,37.4,26.1,128.0,17.0,no,Treated
+2025-02-20,1184,39,M,Nakuru,Hypertension,37.0,49.5,156.0,127.0,yes,Follow-up
+2025-07-21,1436,44,F,Eldoret,Malaria,39.0,54.9,150.0,30.0,yes,Treated
+2024-03-07,1303,12,F,Eldoret,Malaria,39.1,10.7,144.0,85.0,no,Treated
+2025-02-13,622,48,M,Nakuru,Malaria,38.8,48.9,149.0,23.0,yes,Treated
+2024-06-09,1310,20,F,nakuru,Respiratory infection,36.5,34.5,122.0,14.0,no,Treated
+2024-08-17,210,16,F,Eldoret,Respiratory infection,36.6,22.9,115.0,51.0,no,Treated
+2024-09-09,1350,13,F,Nakuru,Diarrhoea,35.8,23.0,139.0,12.0,no,Treated
+2024-07-19,849,52,F,Kibera,Injury,36.9,50.5,114.0,28.0,no,Treated
+2025-05-04,1059,11,F,Kibera,Hypertension,36.1,41.1,141.0,14.0,no,Treated
+2025-04-25,1433,12,F,Kibera,Hypertension,37.4,14.2,135.0,76.0,no,Treated
+2025-03-07,1224,32,M,Mathare,Hypertension,36.0,50.9,157.0,29.0,no,Treated
+2024-12-29,1334,23,F,Kisumu,Injury,36.7,35.4,140.0,53.0,no,Treated
+2024-12-12,194,24,F,Kisumu,Diabetes,37.6,24.3,116.0,53.0,no,Treated
+2024-10-08,1753,21,F,eldoret,Diarrhoea,36.9,30.2,123.0,49.0,no,Treated
+2024-05-30,1714,22,M,Kisumu,Respiratory infection,36.3,19.3,113.0,6.0,no,Treated
+2024-09-24,466,34,M,Kisumu,Hypertension,37.1,35.2,165.0,4.0,no,Treated
+2025-05-13,614,39,M,eldoret,Respiratory infection,37.6,67.3,114.0,4.0,no,Treated
+2025-02-10,747,17,F,Mathare,Diabetes,37.4,34.4,,23.0,yes,Follow-up
+2024-08-17,1562,41,M,Nakuru,Antenatal check,37.2,52.8,131.0,80.0,no,Follow-up
+2024-10-27,513,18,M,Eldoret,Diarrhoea,37.0,30.7,128.0,5.0,no,Referred
+2024-07-06,949,10,F,Nakuru,Diabetes,37.0,5.9,148.0,36.0,no,Treated
+2024-09-20,1668,26,M,Mathare,Diabetes,36.3,42.5,120.0,62.0,no,Referred
+2025-04-26,714,15,F,Kisumu,Injury,37.3,30.5,127.0,23.0,no,Treated
+2025-03-06,889,19,F,Kisumu,Diarrhoea,36.0,16.7,124.0,1.0,no,Follow-up
+2025-07-20,1774,24,F,Mathare,Diarrhoea,37.0,27.8,111.0,25.0,no,Treated
+2024-06-16,1576,11,F,Kibera,Respiratory infection,36.7,21.3,125.0,36.0,no,Referred
+2025-03-09,88,27,M,Kibera,Respiratory infection,36.9,40.5,140.0,4.0,no,Treated
+2024-06-06,1764,13,M,Kisumu,Hypertension,37.2,22.1,129.0,7.0,no,Follow-up
+2024-05-28,1255,19,M,Nakuru,Diabetes,36.2,33.6,116.0,173.0,no,Treated
+2024-09-13,744,35,F,Kibera,Injury,36.6,50.3,121.0,27.0,no,Treated
+2025-06-08,1119,12,F,Kibera,Diabetes,37.4,27.1,115.0,9.0,no,Follow-up
+2024-12-16,1274,35,F,Kisumu,Respiratory infection,36.2,47.4,131.0,7.0,no,Referred
+2025-04-08,134,28,M,kibera,Diarrhoea,37.7,34.3,152.0,64.0,no,Treated
+2024-12-09,1323,46,F,Eldoret,Injury,36.7,58.3,130.0,9.0,yes,Treated
+2025-05-17,88,71,M,Eldoret,Malaria,37.7,91.1,157.0,52.0,no,Referred
+2025-02-28,1236,10,F,Mathare,Diarrhoea,37.3,10.2,135.0,31.0,no,Treated
+2025-03-03,1679,24,F,Eldoret,Diarrhoea,37.0,40.7,105.0,18.0,no,Referred
+2025-03-02,1556,43,M,Kibera,Diabetes,37.8,44.5,111.0,21.0,no,Referred
+2024-12-15,1440,58,F,Eldoret,Malaria,38.6,88.4,149.0,8.0,no,Follow-up
+2024-07-28,1760,45,F,Kibera,Respiratory infection,36.4,60.0,132.0,43.0,no,Treated
+2024-10-06,1618,36,M,Nakuru,Respiratory infection,37.2,41.3,117.0,35.0,no,Treated
+2025-06-29,318,67,F,Mathare,Injury,37.6,93.8,132.0,96.0,no,Treated
+2025-02-09,1213,9,M,Mathare,Injury,35.8,4.1,136.0,11.0,no,Treated
+2025-05-26,1425,54,F,Nakuru,Injury,38.1,74.9,154.0,43.0,no,Treated
+2024-07-10,262,27,M,Kisumu,Respiratory infection,37.0,38.2,143.0,26.0,yes,Referred
+2024-04-08,487,28,F,Kisumu,Respiratory infection,37.6,37.6,142.0,,no,Follow-up
+2025-03-16,614,51,M,Kisumu,Respiratory infection,37.3,68.5,140.0,12.0,no,Treated
+2024-09-08,648,79,F,Mathare,Malaria,38.4,99.0,156.0,35.0,yes,Treated
+2024-12-15,513,17,F,Nakuru,Antenatal check,37.4,34.7,121.0,15.0,no,Treated
+2024-03-23,1338,24,F,Kibera,Hypertension,37.8,38.0,158.0,47.0,no,Referred
+2024-09-28,427,18,F,Kibera,Injury,37.2,27.8,133.0,65.0,no,Follow-up
+2024-09-26,124,66,F,Kibera,Injury,36.6,77.9,133.0,64.0,yes,Treated
+2025-05-08,1193,41,F,Kisumu,Malaria,38.2,55.8,123.0,15.0,no,Treated
+2025-01-11,228,29,M,Nakuru,Injury,37.2,34.4,153.0,49.0,yes,Referred
+2024-05-24,1623,19,M,Eldoret,Hypertension,36.5,20.5,147.0,59.0,no,Treated
+2025-05-20,1502,15,F,Eldoret,Hypertension,36.8,34.5,120.0,,no,Treated
+2025-02-15,1444,44,M,Kibera,Injury,37.1,64.5,152.0,12.0,no,Treated
+2024-08-14,1580,15,F,Kisumu,Hypertension,37.3,11.1,151.0,24.0,no,Treated
+2024-05-29,1493,37,M,Eldoret,Diarrhoea,37.7,49.5,133.0,50.0,no,Follow-up
+2024-03-26,179,20,F,Mathare,Respiratory infection,36.9,42.3,151.0,14.0,yes,Follow-up
+2024-09-16,1246,48,M,Mathare,Malaria,38.2,54.9,148.0,35.0,no,Follow-up
+2024-05-12,1190,20,F,Kisumu,Diabetes,37.6,23.8,149.0,87.0,no,Treated
+2024-06-29,628,43,M,Kisumu,Malaria,38.9,46.9,140.0,24.0,no,Left before seen
+2025-08-12,1217,12,M,Mathare,Injury,36.8,17.2,148.0,20.0,no,Treated
+2024-11-17,1612,16,M,Kisumu,Malaria,36.9,34.5,121.0,20.0,no,Treated
+2024-10-13,589,13,F,Eldoret,Antenatal check,36.0,19.9,133.0,86.0,no,Treated
+2025-04-17,1211,15,M,Nakuru,Diabetes,37.8,39.5,142.0,119.0,no,Treated
+2024-12-06,1722,35,M,Kisumu,Hypertension,37.0,59.2,155.0,24.0,no,Treated
+2025-05-13,30,8,M,Eldoret,Antenatal check,36.8,22.8,142.0,16.0,no,Follow-up
+2025-04-15,699,52,M,Nakuru,Hypertension,36.7,53.9,175.0,70.0,no,Treated
+2025-03-27,1470,16,F,Kisumu,Malaria,38.4,24.4,107.0,23.0,no,Treated
+2024-04-26,1135,17,F,Kisumu,Respiratory infection,35.6,31.5,116.0,6.0,yes,Treated
+2025-04-24,1554,32,M,Kibera,Malaria,38.2,47.4,131.0,22.0,no,Treated
+2025-03-09,804,12,F,Kibera,Hypertension,36.9,22.3,166.0,1.0,no,Treated
+2025-04-20,1601,65,F,Mathare,Malaria,37.7,68.8,,9.0,no,Treated
+2025-07-26,225,95,F,Mathare,Antenatal check,36.8,120.0,137.0,176.0,no,Referred
+2025-03-19,1384,11,F,Kisumu,Diabetes,36.6,20.1,120.0,8.0,no,Treated
+2024-08-05,90,20,M,Kisumu,Malaria,38.8,29.5,115.0,73.0,no,Treated
+2025-02-20,629,65,F,Mathare,Respiratory infection,37.1,85.1,132.0,17.0,no,Referred
+2025-02-25,1222,52,F,Eldoret,Diabetes,37.1,70.0,134.0,31.0,no,Follow-up
+2024-04-12,1282,4,F,Eldoret,Diarrhoea,36.8,12.4,135.0,16.0,yes,Treated
+2025-01-29,708,34,M,Eldoret,Malaria,38.1,44.2,138.0,6.0,no,Treated
+2025-05-28,220,48,F,Kibera,Injury,36.5,64.4,119.0,6.0,no,Treated
+2025-02-04,888,53,M,Eldoret,Respiratory infection,37.2,75.0,133.0,26.0,no,Treated
+2025-01-06,743,36,M,Mathare,Respiratory infection,36.6,54.1,132.0,8.0,no,Treated
+2024-05-03,385,62,F,Nakuru,Antenatal check,36.7,75.4,130.0,38.0,no,Treated
+2024-04-24,166,32,M,Eldoret,Diabetes,37.8,53.8,108.0,13.0,no,Treated
+2025-05-21,870,73,M,Kibera,Diarrhoea,36.9,85.8,141.0,2.0,no,Follow-up
+2024-09-29,552,26,M,Nakuru,Antenatal check,37.4,32.6,131.0,8.0,no,Treated
+2025-05-12,1461,39,M,Mathare,Malaria,38.4,,130.0,22.0,no,Treated
+2025-01-01,1019,11,F,Mathare,Malaria,37.5,9.4,120.0,84.0,no,Treated
+2025-02-11,1691,29,M,Nakuru,Hypertension,36.9,32.9,152.0,5.0,yes,Treated
+2025-07-05,1127,4,F,Kibera,Respiratory infection,37.2,12.2,,39.0,yes,Treated
+2025-03-09,1514,62,F,Nakuru,Malaria,40.3,75.7,131.0,13.0,no,Follow-up
+2024-11-04,1309,20,M,Eldoret,Diarrhoea,37.6,32.7,132.0,25.0,no,Follow-up
+2025-08-02,880,4,M,Kibera,Diabetes,37.3,31.4,,49.0,no,Treated
+2024-04-25,1267,21,M,Mathare,Diarrhoea,36.7,36.6,112.0,29.0,no,Treated
+2024-11-08,790,29,F,Nakuru,Malaria,38.6,43.6,,32.0,no,Treated
+2024-09-14,634,20,M,Kisumu,Diabetes,36.8,31.8,138.0,13.0,yes,Treated
+2025-03-03,1331,12,M,Mathare,Malaria,38.5,31.0,118.0,10.0,no,Treated
+2025-07-20,1486,18,M,Eldoret,Diabetes,37.6,19.3,142.0,6.0,no,Treated
+2024-08-26,263,40,F,Kisumu,Malaria,38.9,56.6,130.0,28.0,no,Treated
+2025-02-11,1229,5,F,Nakuru,Diarrhoea,37.0,21.6,121.0,17.0,yes,Follow-up
+2024-11-07,528,95,M,Kisumu,Malaria,40.3,115.4,159.0,17.0,no,Treated
+2025-04-03,1351,78,F,Nakuru,Respiratory infection,37.3,83.8,144.0,64.0,no,Follow-up
+2024-12-04,1768,9,M,Mathare,Malaria,38.8,10.2,118.0,9.0,no,Treated
+2025-06-02,1099,11,M,Kisumu,Diabetes,36.6,25.4,128.0,8.0,no,Treated
+2024-12-15,913,40,M,Nakuru,Diarrhoea,36.6,65.3,125.0,2.0,no,Treated
+2024-06-06,182,61,M,Kisumu,Antenatal check,37.3,,127.0,15.0,no,Treated
+2025-04-30,879,48,M,Kisumu,Antenatal check,37.3,60.3,138.0,56.0,no,Referred
+2024-04-29,869,53,F,Nakuru,Diabetes,36.7,67.3,135.0,19.0,no,Follow-up
+2025-03-14,1249,18,F,Nakuru,Malaria,39.2,20.3,112.0,43.0,no,Left before seen
+2024-04-06,397,64,F,Mathare,Diabetes,37.3,82.1,138.0,12.0,yes,Treated
+2024-08-13,935,55,M,Nakuru,Diabetes,36.7,53.1,135.0,47.0,no,Treated
+2024-06-17,22,60,F,Kibera,Hypertension,36.7,70.4,169.0,86.0,no,Treated
+2025-07-17,1061,22,F,Mathare,Injury,36.7,23.3,126.0,18.0,no,Treated
+2025-08-03,1374,68,F,Eldoret,Hypertension,36.1,71.2,170.0,59.0,no,Referred
+2024-06-07,860,25,M,Mathare,Hypertension,36.8,15.5,164.0,69.0,no,Follow-up
+2025-05-29,280,55,M,Eldoret,Respiratory infection,36.3,72.5,119.0,36.0,no,Follow-up
+2025-03-17,1209,78,F,Nakuru,Injury,36.7,79.6,129.0,,no,Referred
+2024-12-24,1045,29,F,Nakuru,Antenatal check,37.0,43.3,131.0,101.0,no,Treated
+2024-04-10,660,11,M,Eldoret,Respiratory infection,36.8,24.8,114.0,76.0,no,Treated
+2024-10-13,586,9,M,Kibera,Respiratory infection,36.0,15.9,116.0,15.0,yes,Treated
+2024-08-25,1403,23,M,Kisumu,Diarrhoea,36.5,32.0,127.0,31.0,no,Treated
+2024-06-18,566,31,M,Kibera,Diabetes,36.3,34.5,129.0,3.0,no,Treated
+2024-09-15,805,8,F,Nakuru,Diarrhoea,37.3,38.9,134.0,54.0,yes,Treated
+2024-05-30,1696,19,F,Kisumu,Malaria,38.2,39.6,122.0,1.0,no,Treated
+2024-04-09,621,27,M,Nakuru,Antenatal check,35.1,58.5,,41.0,no,Treated
+2024-11-16,295,17,F,Mathare,Respiratory infection,36.9,24.7,136.0,34.0,no,Treated
+2024-05-17,33,24,F,Kibera,Malaria,39.2,26.7,127.0,192.0,no,Referred
+2025-06-16,1480,23,F,Mathare,Malaria,38.0,25.2,91.0,37.0,no,Treated
+2025-04-29,1021,70,F,Kisumu,Malaria,38.2,82.8,148.0,60.0,no,Follow-up
+2025-05-26,1577,55,M,Nakuru,Antenatal check,37.3,68.0,142.0,1.0,no,Treated
+2024-08-13,266,4,F,Eldoret,Respiratory infection,37.3,15.5,107.0,13.0,yes,Treated
+2025-02-18,3,48,F,Kisumu,Hypertension,36.6,66.5,157.0,18.0,no,Follow-up
+2024-06-08,579,25,F,Kibera,Malaria,38.5,33.9,116.0,13.0,no,Treated
+2024-06-13,804,17,M,Eldoret,Antenatal check,36.4,21.6,118.0,66.0,no,Follow-up
+2025-06-10,1270,33,F,Mathare,Malaria,38.5,47.1,117.0,54.0,no,Treated
+2025-06-05,1407,28,F,Mathare,Diabetes,,33.8,146.0,3.0,no,Treated
+2024-08-18,143,10,M,Mathare,Diarrhoea,36.8,16.6,134.0,22.0,no,Treated
+2024-07-31,434,34,M,Nakuru,Malaria,37.8,52.1,,33.0,no,Treated
+2025-05-05,1453,3,M,Kisumu,Respiratory infection,37.2,27.7,128.0,9.0,no,Treated
+2024-05-27,590,94,M,Nakuru,Respiratory infection,36.8,113.2,161.0,25.0,no,Treated
+2025-05-05,864,34,F,Mathare,Respiratory infection,36.6,51.5,129.0,43.0,no,Treated
+2024-11-08,1697,9,M,Mathare,Antenatal check,36.2,15.0,110.0,42.0,no,Treated
+2025-04-06,1276,20,F,Kisumu,Respiratory infection,36.9,16.7,101.0,42.0,no,Treated
+2024-08-07,551,24,F,Mathare,Malaria,37.9,20.6,121.0,28.0,no,Treated
+2025-07-01,1210,51,M,kibera,Malaria,38.6,53.2,120.0,21.0,no,Treated
+2024-03-16,1168,2,F,Mathare,Diarrhoea,36.9,3.2,125.0,,no,Treated
+2024-09-14,1698,17,F,Eldoret,Diabetes,37.6,35.6,93.0,9.0,no,Treated
+2025-01-28,1242,31,F,Mathare,Hypertension,36.6,,165.0,151.0,no,Treated
+2024-04-21,1213,38,F,Kisumu,Diabetes,36.5,59.0,166.0,16.0,no,Treated
+2024-07-31,746,36,M,Nakuru,Antenatal check,37.5,47.3,142.0,31.0,no,Treated
+2024-10-23,1638,40,F,Kibera,Diarrhoea,36.0,42.1,128.0,38.0,no,Treated
+2024-11-12,1371,29,M,Kibera,Antenatal check,36.4,42.8,128.0,9.0,no,Treated
+2024-06-04,1120,10,F,Kisumu,Respiratory infection,37.0,23.1,128.0,1.0,no,Follow-up
+2024-06-04,65,71,F,Kibera,Diabetes,36.6,94.3,149.0,36.0,yes,Treated
+2025-03-13,194,39,M,Eldoret,Antenatal check,37.3,36.5,146.0,12.0,no,Follow-up
+2025-04-10,1481,23,F,Nakuru,Injury,36.6,37.4,138.0,66.0,no,Treated
+2024-10-21,1397,8,F,Nakuru,Respiratory infection,37.9,16.0,,47.0,no,Treated
+2025-06-03,1460,14,F,Kisumu,Respiratory infection,36.7,33.9,121.0,53.0,no,Treated
+2024-04-01,479,1,F,Nakuru,Injury,36.8,2.0,132.0,116.0,no,Treated
+2025-04-17,130,32,F,Eldoret,Respiratory infection,36.4,46.6,130.0,134.0,no,Treated
+2025-02-21,322,3,M,Kisumu,Malaria,39.0,8.5,114.0,36.0,no,Treated
+2024-07-10,1342,18,M,Mathare,Injury,36.8,49.6,121.0,75.0,no,Treated
+2025-05-25,1349,71,F,Mathare,Diarrhoea,36.6,96.2,166.0,3.0,no,Left before seen
+2025-07-06,1081,24,F,Mathare,Hypertension,37.0,37.0,153.0,82.0,no,Treated
+2024-09-15,1503,23,M,Nakuru,Malaria,38.0,22.4,141.0,74.0,yes,Treated
+2024-06-12,151,63,M,Eldoret,Malaria,38.1,81.1,131.0,8.0,yes,Treated
+2024-09-30,1297,59,M,Mathare,Malaria,39.1,68.4,147.0,186.0,yes,Treated
+2024-06-30,456,30,M,Eldoret,Hypertension,36.1,51.9,166.0,47.0,no,Follow-up
+2024-04-19,812,4,M,Mathare,Malaria,38.4,13.6,152.0,13.0,no,Referred
+2024-04-11,1132,33,M,kibera,Malaria,38.1,56.8,119.0,5.0,yes,Referred
+2024-07-02,1629,23,F,Nakuru,Malaria,39.1,38.4,122.0,123.0,no,Referred
+2024-05-23,1118,27,M,Nakuru,Hypertension,36.8,38.3,130.0,161.0,no,Treated
+2024-10-25,742,9,M,Kibera,Antenatal check,37.4,27.3,125.0,43.0,no,Treated
+2024-12-25,1693,11,M,Kibera,Respiratory infection,36.8,7.2,115.0,87.0,no,Treated
+2025-04-04,1376,19,F,Kibera,Injury,36.8,19.7,122.0,55.0,no,Left before seen
+2024-12-12,803,28,M,Kisumu,Antenatal check,35.8,45.4,157.0,55.0,no,Follow-up
+2025-08-22,1069,21,F,Kibera,Diarrhoea,36.9,47.9,,10.0,yes,Left before seen
+2025-03-28,629,24,M,Kibera,Respiratory infection,,50.0,136.0,61.0,yes,Treated
+2025-07-10,901,7,F,Kibera,Hypertension,37.3,8.1,138.0,185.0,no,Referred
+2025-02-23,1218,79,M,Eldoret,Injury,37.1,96.9,153.0,5.0,no,Treated
+2025-03-22,348,58,F,Kibera,Respiratory infection,37.1,70.4,149.0,16.0,no,Treated
+2024-08-24,1502,27,F,Eldoret,Hypertension,37.1,43.3,150.0,1.0,no,Follow-up
+2025-06-26,192,19,F,Eldoret,Malaria,39.3,31.4,109.0,72.0,no,Referred
+2024-10-24,537,17,M,Mathare,Hypertension,37.2,33.5,136.0,13.0,yes,Referred
+2025-02-12,1137,32,M,Eldoret,Respiratory infection,36.3,40.3,113.0,30.0,no,Treated
+2024-10-30,242,13,F,Mathare,Malaria,38.0,19.1,122.0,52.0,no,Treated
+2024-03-31,292,26,M,Kisumu,Diabetes,36.4,34.4,122.0,104.0,no,Treated
+2024-07-20,271,11,M,Eldoret,Diarrhoea,37.3,14.6,113.0,12.0,no,Treated
+2024-09-21,1310,15,M,Kisumu,Diarrhoea,36.7,22.9,133.0,84.0,yes,Treated
+2025-01-15,629,95,F,Kisumu,Diabetes,36.0,105.5,118.0,6.0,no,Treated
+2025-05-07,530,23,F,Kibera,Antenatal check,36.8,28.2,151.0,43.0,no,Treated
+2025-04-20,1588,17,M,Mathare,Respiratory infection,37.3,29.9,132.0,27.0,no,Treated
+2025-03-05,1619,16,F,Kibera,Diarrhoea,37.3,12.7,143.0,25.0,no,Treated
+2025-05-09,718,4,F,Nakuru,Malaria,38.0,10.4,122.0,39.0,no,Treated
+2025-01-09,1666,61,F,Nakuru,Diabetes,,69.8,145.0,31.0,no,Follow-up
+2024-08-27,477,17,M,Mathare,Injury,37.4,19.9,137.0,16.0,no,Treated
+2024-12-17,1241,37,F,Eldoret,Malaria,38.9,38.6,128.0,40.0,no,Referred
+2024-05-14,159,13,M,Nakuru,Respiratory infection,36.8,25.8,123.0,26.0,no,Referred
+2024-09-15,957,14,F,Kibera,Malaria,38.5,24.3,128.0,73.0,no,Left before seen
+2024-12-02,287,54,M,Eldoret,Antenatal check,37.4,64.6,159.0,197.0,no,Follow-up
+2024-03-10,1249,29,M,Nakuru,Diarrhoea,36.7,46.6,,4.0,no,Treated
+2024-06-18,832,36,M,Kibera,Diarrhoea,36.9,32.7,120.0,43.0,no,Treated
+2025-07-01,694,9,F,Eldoret,Respiratory infection,37.2,27.7,105.0,23.0,no,Treated
+2024-05-28,739,15,F,Eldoret,Antenatal check,37.3,22.7,119.0,15.0,no,Follow-up
+2025-06-15,709,44,F,Eldoret,Diarrhoea,36.7,56.8,155.0,2.0,no,Treated
+2024-06-19,147,23,F,Mathare,Injury,35.7,31.0,110.0,35.0,no,Treated
+2024-10-25,1137,29,F,eldoret,Injury,36.7,33.3,130.0,43.0,no,Follow-up
+2025-06-23,818,11,F,Kibera,Malaria,,2.0,120.0,10.0,no,Treated
+2024-04-15,101,28,M,Kisumu,Respiratory infection,36.1,34.8,133.0,11.0,no,Treated
+2025-04-25,1623,20,F,Kibera,Diarrhoea,36.2,29.7,126.0,20.0,no,Treated
+2024-06-15,1120,10,M,Kisumu,Diarrhoea,36.3,22.5,141.0,12.0,yes,Treated
+2025-03-10,178,7,M,Kisumu,Hypertension,36.9,29.8,147.0,2.0,no,Treated
+2025-06-10,54,14,M,Nakuru,Injury,37.1,26.2,136.0,12.0,no,Treated
+2024-12-13,27,26,M,Kibera,Injury,36.9,39.8,147.0,6.0,no,Treated
+2025-01-04,924,29,M,Kisumu,Respiratory infection,36.8,39.3,128.0,159.0,no,Treated
+2024-06-27,1321,17,M,eldoret,Diarrhoea,35.8,13.8,107.0,8.0,no,Follow-up
+2025-02-04,1566,95,F,Mathare,Malaria,38.6,115.2,130.0,37.0,no,Treated
+2024-03-05,779,13,F,Mathare,Hypertension,36.1,18.3,163.0,35.0,no,Treated
+2025-02-25,1758,20,M,Nakuru,Diabetes,36.4,27.8,116.0,167.0,yes,Treated
+2024-09-22,938,33,M,Kisumu,Diarrhoea,35.6,49.6,144.0,10.0,no,Treated
+2024-04-30,198,12,F,Kisumu,Malaria,39.1,27.0,111.0,12.0,no,Treated
+2024-08-12,539,16,M,Mathare,Diabetes,36.1,25.7,122.0,0.0,no,Follow-up
+2024-10-30,947,8,F,Kibera,Injury,36.8,,116.0,56.0,no,Treated
+2024-07-30,1788,26,M,Kisumu,Malaria,37.6,23.2,137.0,5.0,no,Follow-up
+2025-08-19,297,28,M,Mathare,Hypertension,37.4,31.5,145.0,6.0,no,Left before seen
+2025-02-02,905,14,F,Eldoret,Respiratory infection,37.4,23.6,131.0,23.0,no,Treated
+2025-06-11,1066,29,F,Eldoret,Respiratory infection,37.2,38.0,115.0,1.0,no,Follow-up
+2025-01-08,625,95,F,Mathare,Respiratory infection,36.4,113.4,160.0,20.0,no,Treated
+2024-06-30,1485,75,M,Kibera,Antenatal check,37.0,82.8,127.0,21.0,no,Treated
+2024-10-27,290,45,M,Kisumu,Injury,36.2,50.2,124.0,27.0,no,Treated
+2024-04-13,342,36,F,Eldoret,Antenatal check,37.1,40.6,116.0,30.0,yes,Treated
+2024-11-03,872,28,M,Nakuru,Antenatal check,37.1,44.7,119.0,39.0,no,Follow-up
+2024-12-03,1715,11,M,Nakuru,Malaria,39.0,14.8,,8.0,no,Treated
+2025-01-01,1038,3,F,Eldoret,Hypertension,36.5,2.0,143.0,100.0,no,Referred
+2024-07-14,1531,12,M,Eldoret,Malaria,38.1,27.0,,16.0,no,Left before seen
+2024-11-29,1036,69,F,Mathare,Diarrhoea,36.6,81.0,135.0,70.0,no,Follow-up
+2024-11-17,950,41,F,Eldoret,Respiratory infection,36.7,35.6,130.0,84.0,no,Treated
+2024-04-28,1765,7,F,Mathare,Diabetes,37.0,17.8,116.0,5.0,no,Treated
+2024-04-02,1670,7,F,Eldoret,Hypertension,37.6,23.0,167.0,12.0,yes,Treated
+2024-07-27,294,68,M,Eldoret,Hypertension,36.6,73.9,169.0,103.0,no,Treated
+2025-04-08,731,5,F,Nakuru,Malaria,38.7,17.2,118.0,16.0,no,Referred
+2024-07-02,1315,55,F,Nakuru,Diabetes,37.1,84.1,144.0,6.0,no,Treated
+2025-02-10,226,3,M,Mathare,Hypertension,36.3,10.8,131.0,31.0,no,Treated
+2024-05-02,458,8,F,Eldoret,Diarrhoea,36.6,10.7,131.0,2.0,no,Treated
+2025-08-11,928,80,F,Nakuru,Antenatal check,36.3,99.4,141.0,4.0,no,Left before seen
+2024-04-17,466,55,M,Kisumu,Hypertension,37.0,74.5,163.0,26.0,no,Treated
+2024-10-24,407,26,F,Mathare,Malaria,39.2,43.4,144.0,116.0,no,Treated
+2025-04-24,683,2,F,Kibera,Diarrhoea,37.1,3.3,92.0,173.0,yes,Left before seen
+2025-06-18,331,6,M,Mathare,Diarrhoea,36.8,11.6,114.0,66.0,no,Treated
+2025-03-29,297,13,F,Eldoret,Malaria,38.6,27.8,108.0,72.0,no,Treated
+2025-06-22,638,30,F,Eldoret,Injury,37.8,33.7,149.0,74.0,no,Referred
+2025-02-03,271,29,F,Kisumu,Malaria,38.9,59.0,128.0,5.0,no,Treated
+2025-07-03,1170,23,M,Kisumu,Respiratory infection,37.2,25.8,126.0,18.0,no,Follow-up
+2024-12-05,1548,46,F,Nakuru,Respiratory infection,38.0,54.8,109.0,89.0,no,Left before seen
+2024-04-23,1361,27,M,Nakuru,Diabetes,36.8,37.8,148.0,82.0,no,Treated
+2025-03-01,85,44,F,Kisumu,Injury,37.3,52.2,117.0,55.0,no,Treated
+2025-03-02,762,16,F,Kibera,Diarrhoea,36.9,13.7,110.0,3.0,no,Treated
+2024-05-10,975,44,M,Kibera,Malaria,37.7,46.8,110.0,12.0,yes,Referred
+2024-03-19,1407,16,M,Kibera,Malaria,37.4,31.3,125.0,27.0,no,Follow-up
+2024-04-20,189,13,M,eldoret,Antenatal check,36.9,,109.0,88.0,no,Treated
+2024-04-30,1538,16,M,Eldoret,Malaria,,17.5,96.0,36.0,no,Follow-up
+2024-04-10,533,36,F,Mathare,Respiratory infection,37.8,39.6,134.0,95.0,no,Treated
+2024-04-28,62,5,M,Kisumu,Injury,36.5,2.1,108.0,51.0,no,Treated
+2024-12-12,533,13,M,nakuru,Diarrhoea,36.5,14.5,127.0,,no,Treated
+2024-11-29,711,6,M,Kibera,Malaria,38.3,6.0,115.0,54.0,no,Treated
+2025-07-19,717,48,M,Nakuru,Diabetes,37.1,67.2,146.0,35.0,no,Treated
+2024-10-14,1584,58,F,Nakuru,Malaria,39.5,77.0,150.0,4.0,no,Treated
+2024-03-11,1038,47,F,Kisumu,Injury,36.9,67.4,122.0,53.0,no,Treated
+2025-04-18,1727,51,F,Kibera,Respiratory infection,37.1,71.2,132.0,35.0,no,Treated
+2024-09-10,1151,51,M,Kisumu,Diarrhoea,37.2,61.2,128.0,17.0,no,Follow-up
+2025-06-06,88,9,M,eldoret,Hypertension,35.8,36.0,137.0,34.0,no,Treated
+2024-09-20,579,72,M,Eldoret,Diabetes,36.8,79.6,148.0,66.0,no,Treated
+2025-06-08,1774,45,F,Kisumu,Malaria,38.7,71.2,118.0,134.0,no,Treated
+2024-08-03,884,39,M,Mathare,Injury,37.0,55.1,,22.0,no,Treated
+2024-08-24,1717,1,M,Kisumu,Respiratory infection,35.9,11.2,92.0,3.0,no,Follow-up
+2024-05-23,309,11,M,Kisumu,Diarrhoea,36.8,39.0,124.0,60.0,no,Treated
+2024-09-01,896,29,F,Eldoret,Hypertension,36.8,36.0,169.0,220.0,no,Treated
+2025-02-17,822,11,F,Mathare,Antenatal check,36.8,24.0,121.0,17.0,no,Treated
+2024-04-15,1426,47,F,Eldoret,Respiratory infection,36.1,61.4,129.0,154.0,no,Treated
+2024-05-03,119,13,F,Eldoret,Respiratory infection,37.2,11.4,113.0,66.0,no,Treated
+2024-08-20,452,36,F,Kisumu,Hypertension,37.0,39.3,172.0,42.0,no,Treated
+2025-05-12,738,45,M,Nakuru,Malaria,38.0,60.9,142.0,20.0,no,Referred
+2024-12-30,130,6,F,Nakuru,Hypertension,37.4,11.3,136.0,58.0,no,Treated
+2025-06-07,1340,33,F,Kibera,Malaria,38.5,59.9,131.0,35.0,no,Follow-up
+2025-03-11,153,31,F,Eldoret,Respiratory infection,36.5,47.6,108.0,71.0,no,Treated
+2025-01-26,1188,17,M,Eldoret,Respiratory infection,36.6,22.2,138.0,,no,Treated
+2024-05-09,1722,35,M,Kisumu,Injury,36.7,42.2,147.0,29.0,no,Treated
+2024-04-03,189,31,M,Mathare,Antenatal check,36.6,41.7,136.0,13.0,yes,Treated
+2025-05-30,317,26,M,Nakuru,Malaria,38.8,51.8,147.0,34.0,no,Treated
+2024-04-30,1146,47,F,Eldoret,Diabetes,36.0,57.3,127.0,54.0,no,Treated
+2025-06-02,206,42,M,Kibera,Injury,36.7,52.7,157.0,27.0,no,Treated
+2024-06-02,214,58,M,Kibera,Hypertension,37.4,72.5,193.0,87.0,yes,Treated
+2024-05-09,967,7,F,Eldoret,Respiratory infection,36.8,16.7,113.0,38.0,no,Treated
+2024-03-24,663,19,F,Nakuru,Respiratory infection,36.8,27.5,123.0,40.0,no,Treated
+2025-01-23,414,14,F,Nakuru,Diabetes,37.4,29.0,132.0,100.0,no,Treated
+2025-04-23,1203,25,F,Mathare,Antenatal check,37.1,36.4,113.0,126.0,no,Left before seen
+2024-12-06,81,35,M,Nakuru,Antenatal check,36.5,40.4,,115.0,no,Referred
+2025-04-11,1419,1,F,Nakuru,Respiratory infection,37.5,7.2,120.0,96.0,no,Left before seen
+2025-05-27,82,23,M,Mathare,Respiratory infection,37.4,18.8,127.0,46.0,no,Treated
+2024-08-21,1702,31,F,Eldoret,Diarrhoea,37.1,40.2,124.0,5.0,yes,Follow-up
+2025-07-01,1320,12,M,Nakuru,Diarrhoea,37.6,18.1,121.0,83.0,no,Treated
+2024-07-06,1368,41,F,Eldoret,Antenatal check,36.4,46.4,157.0,22.0,no,Referred
+2024-12-13,204,21,F,Eldoret,Antenatal check,37.2,39.5,136.0,6.0,no,Treated
+2024-06-04,1508,12,M,Mathare,Diarrhoea,37.0,8.9,106.0,49.0,no,Treated
+2025-03-07,710,28,F,Eldoret,Malaria,39.3,38.2,118.0,19.0,no,Treated
+2025-01-26,30,40,F,Eldoret,Antenatal check,37.4,64.3,141.0,6.0,no,Treated
+2024-05-28,318,42,M,Nakuru,Respiratory infection,37.0,57.5,125.0,34.0,no,Treated
+2024-06-20,1498,68,M,Kibera,Diabetes,36.1,86.1,145.0,32.0,no,Treated
+2024-03-17,47,22,F,Kibera,Diabetes,36.9,30.8,126.0,83.0,no,Follow-up
+2025-03-20,1088,53,M,Mathare,Antenatal check,37.2,71.6,135.0,,no,Treated
+2025-05-11,1249,22,M,Mathare,Respiratory infection,38.2,32.6,133.0,49.0,no,Treated
+2025-05-24,430,28,M,Nakuru,Diabetes,36.7,45.9,123.0,18.0,no,Follow-up
+2024-11-11,657,43,F,kibera,Diarrhoea,36.3,54.6,142.0,64.0,yes,Treated
+2024-07-15,1391,44,F,Kibera,Malaria,38.7,61.5,147.0,31.0,no,Treated
+2025-02-23,748,19,F,Mathare,Malaria,39.5,22.5,123.0,0.0,no,Treated
+2025-07-04,310,24,F,Nakuru,Malaria,39.1,29.5,126.0,35.0,no,Referred
+2024-07-27,382,27,F,Nakuru,Hypertension,37.1,,167.0,190.0,yes,Treated
+2024-12-03,1778,54,F,Eldoret,Antenatal check,36.7,69.3,130.0,1.0,yes,Treated
+2024-04-15,1011,14,F,Eldoret,Hypertension,37.5,29.7,143.0,97.0,no,Treated
+2025-04-04,607,32,M,Kisumu,Diarrhoea,36.7,45.3,136.0,17.0,no,Referred
+2024-12-30,1003,37,M,Eldoret,Antenatal check,37.0,68.9,,198.0,no,Treated
+2024-05-08,939,6,M,Kisumu,Respiratory infection,37.4,18.2,107.0,18.0,no,Treated
+2025-03-14,711,29,F,Eldoret,Antenatal check,37.1,39.8,136.0,17.0,no,Follow-up
+2024-05-27,727,46,M,Eldoret,Diarrhoea,36.7,41.8,113.0,5.0,no,Treated
+2024-05-09,1740,6,F,Kisumu,Respiratory infection,36.9,13.3,133.0,9.0,no,Treated
+2025-08-07,807,25,F,Nakuru,Injury,37.1,23.1,155.0,65.0,no,Treated
+2024-05-05,753,41,F,Kibera,Respiratory infection,36.1,58.1,,12.0,no,Treated
+2024-10-09,1052,29,M,Kisumu,Malaria,38.2,41.3,123.0,46.0,no,Treated
+2024-05-28,1260,16,M,Mathare,Respiratory infection,37.2,42.7,126.0,32.0,no,Treated
+2025-05-09,1227,26,F,Kibera,Diarrhoea,36.3,48.2,147.0,55.0,no,Treated
+2024-07-16,955,27,F,Mathare,Respiratory infection,37.7,40.9,144.0,37.0,no,Follow-up
+2024-05-25,935,15,F,Nakuru,Diarrhoea,36.1,29.6,128.0,35.0,yes,Referred
+2024-07-09,653,15,F,Eldoret,Diarrhoea,35.4,20.0,130.0,58.0,no,Treated
+2025-01-02,595,15,F,Kibera,Antenatal check,37.1,20.2,129.0,21.0,yes,Treated
+2025-03-28,678,12,F,Mathare,Malaria,38.2,13.8,,6.0,no,Treated
+2025-03-05,889,93,F,Kibera,Malaria,38.2,120.0,167.0,60.0,no,Follow-up
+2025-01-15,1004,14,F,kibera,Antenatal check,36.7,19.6,140.0,19.0,no,Follow-up
+2024-12-15,1786,20,F,Mathare,Respiratory infection,37.1,26.2,126.0,147.0,yes,Treated
+2024-08-09,363,22,M,Kibera,Respiratory infection,37.5,34.4,123.0,24.0,no,Follow-up
+2024-10-10,1638,50,M,Eldoret,Respiratory infection,38.4,63.8,129.0,2.0,no,Treated
+2024-03-05,95,17,M,Eldoret,Diarrhoea,36.8,28.1,116.0,8.0,no,Treated
+2024-07-07,1577,17,F,Eldoret,Malaria,38.3,45.0,131.0,37.0,no,Treated
+2025-03-12,1380,10,F,Nakuru,Hypertension,37.5,8.4,118.0,92.0,yes,Follow-up
+2025-03-26,1464,23,M,Kibera,Malaria,38.3,40.7,127.0,63.0,yes,Treated
+2025-07-18,825,24,M,Eldoret,Diarrhoea,37.2,33.6,119.0,70.0,no,Treated
+2025-04-16,444,26,F,Eldoret,Respiratory infection,36.9,45.0,113.0,20.0,yes,Treated
+2025-06-04,892,23,F,Kisumu,Hypertension,37.6,29.2,120.0,65.0,no,Treated
+2024-09-10,1315,21,M,Kibera,Respiratory infection,35.5,32.5,106.0,7.0,no,Treated
+2025-07-06,1704,7,F,Mathare,Diabetes,36.6,18.0,121.0,10.0,no,Treated
+2025-01-21,1486,95,M,Kisumu,Diabetes,37.1,109.4,169.0,32.0,no,Treated
+2025-03-28,1338,33,M,Mathare,Malaria,38.3,51.0,154.0,12.0,no,Treated
+2025-03-05,1141,27,M,Nakuru,Respiratory infection,37.0,37.9,118.0,40.0,no,Referred
+2025-02-15,1307,13,F,Kisumu,Malaria,38.5,19.0,104.0,2.0,no,Treated
+2025-08-04,995,22,F,Nakuru,Injury,37.5,35.9,143.0,23.0,no,Treated
+2024-09-22,1069,9,M,Kisumu,Respiratory infection,36.2,26.7,109.0,50.0,no,Treated
+2025-02-02,62,25,M,Kisumu,Diarrhoea,36.5,41.0,126.0,67.0,no,Referred
+2025-03-30,1130,33,F,Kisumu,Malaria,38.3,51.3,125.0,2.0,no,Treated
+2025-07-24,1615,-1,F,Kisumu,Malaria,38.9,23.0,109.0,32.0,yes,Left before seen
+2025-02-05,435,32,F,Kibera,Respiratory infection,37.0,33.8,133.0,2.0,no,Follow-up
+2024-07-14,821,67,M,Kibera,Hypertension,36.0,97.2,168.0,67.0,no,Follow-up
+2025-07-07,320,25,F,Eldoret,Injury,37.2,26.0,123.0,18.0,yes,Treated
+2025-02-23,1353,26,M,Mathare,Hypertension,37.0,41.4,152.0,22.0,no,Follow-up
+2024-03-18,1441,52,F,Eldoret,Respiratory infection,36.6,60.0,158.0,11.0,no,Treated
+2024-03-21,1465,29,F,Kisumu,Diabetes,37.0,50.1,110.0,24.0,no,Treated
+2025-04-30,339,28,M,Mathare,Respiratory infection,36.0,38.0,142.0,41.0,no,Follow-up
+2024-09-17,655,10,M,Nakuru,Antenatal check,,28.5,111.0,113.0,no,Treated
+2024-10-02,1459,2,F,Nakuru,Malaria,37.5,9.8,133.0,63.0,no,Referred
+2025-04-24,1044,14,F,Kisumu,Diabetes,36.9,24.7,118.0,4.0,no,Referred
+2025-01-03,319,16,F,Kisumu,Hypertension,36.7,,123.0,189.0,yes,Treated
+2025-01-03,475,17,F,Kibera,Malaria,39.8,,134.0,112.0,no,Treated
+2024-07-26,1090,30,F,Mathare,Malaria,38.1,51.6,121.0,38.0,no,Treated
+2025-01-17,261,26,M,Mathare,Malaria,37.9,33.6,120.0,,no,Treated
+2025-01-12,1106,8,M,Eldoret,Injury,35.9,16.1,120.0,18.0,no,Referred
+2024-12-05,916,20,M,Mathare,Diabetes,37.5,34.8,129.0,95.0,no,Treated
+2025-04-17,1062,52,F,Kibera,Respiratory infection,36.3,50.7,148.0,47.0,no,Treated
+2024-12-27,174,35,F,Kisumu,Diabetes,37.5,55.1,121.0,45.0,yes,Treated
+2025-04-04,353,38,F,Nakuru,Respiratory infection,36.4,49.0,118.0,161.0,no,Treated
+2024-05-03,564,16,F,Mathare,Respiratory infection,36.7,15.8,131.0,110.0,no,Treated
+2025-08-15,1395,20,F,Eldoret,Respiratory infection,36.5,35.5,115.0,37.0,no,Treated
+2025-06-14,1135,68,M,Mathare,Respiratory infection,36.6,77.6,144.0,56.0,yes,Treated
+2025-07-04,978,73,F,Kisumu,Injury,37.0,92.0,142.0,102.0,no,Treated
+2024-05-26,755,71,F,Kibera,Malaria,37.8,89.4,153.0,29.0,no,Treated
+2025-06-25,519,29,M,Kisumu,Hypertension,,41.2,163.0,46.0,no,Treated
+2025-08-17,242,30,F,Kisumu,Malaria,39.1,34.5,,7.0,no,Referred
+2024-04-09,513,30,F,Kibera,Malaria,38.6,41.0,133.0,259.0,no,Treated
+2024-11-22,1130,7,M,Eldoret,Malaria,38.8,16.5,110.0,52.0,no,Treated
+2025-01-31,1462,9,F,Eldoret,Diabetes,36.8,22.4,114.0,46.0,no,Treated
+2024-12-25,1173,40,F,Mathare,Injury,36.6,47.9,99.0,11.0,no,Referred
+2024-09-03,1030,70,F,Kisumu,Hypertension,37.6,83.5,170.0,67.0,no,Follow-up
+2025-03-04,1708,16,F,nakuru,Diabetes,38.1,23.5,124.0,60.0,no,Treated
+2024-12-13,429,19,M,Mathare,Malaria,37.4,30.0,138.0,49.0,no,Treated
+2025-06-01,1539,53,F,Nakuru,Respiratory infection,37.0,71.1,137.0,74.0,yes,Treated
+2025-01-05,1084,32,M,Eldoret,Respiratory infection,36.8,31.5,138.0,7.0,no,Follow-up
+2024-08-06,1150,25,F,Kibera,Respiratory infection,37.0,34.8,126.0,194.0,no,Treated
+2025-01-20,454,20,F,Kisumu,Diarrhoea,36.6,36.0,127.0,12.0,yes,Treated
+2024-10-30,1007,23,F,Kisumu,Antenatal check,36.3,33.7,144.0,102.0,no,Treated
+2024-05-23,1233,38,F,Kisumu,Respiratory infection,37.2,40.8,106.0,5.0,no,Treated
+2024-04-21,1627,31,F,Kisumu,Respiratory infection,37.4,37.8,125.0,2.0,no,Treated
+2025-06-02,730,16,F,Kibera,Respiratory infection,36.4,30.9,100.0,9.0,no,Treated
+2025-01-22,496,38,M,Kisumu,Diabetes,37.0,56.6,143.0,21.0,no,Treated
+2024-03-16,501,31,M,Eldoret,Diabetes,36.0,50.1,136.0,21.0,no,Treated
+2024-12-25,173,13,F,Nakuru,Injury,37.1,20.8,109.0,135.0,no,Treated
+2025-06-13,1436,17,F,Nakuru,Malaria,38.5,37.3,114.0,11.0,no,Referred
+2024-12-09,588,7,M,Mathare,Diarrhoea,38.2,10.8,109.0,6.0,no,Treated
+2025-03-20,392,40,F,Nakuru,Injury,37.1,62.8,147.0,3.0,no,Treated
+2025-02-09,1537,50,F,Nakuru,Injury,,62.2,136.0,29.0,no,Referred
+2025-01-03,451,59,F,Nakuru,Injury,36.5,67.4,165.0,,no,Treated
+2025-05-18,416,14,M,Nakuru,Antenatal check,37.0,19.4,112.0,161.0,no,Treated
+2025-04-08,1217,38,M,Kibera,Hypertension,36.9,40.3,159.0,107.0,no,Treated
+2025-08-22,726,4,M,Eldoret,Respiratory infection,37.5,11.2,110.0,14.0,no,Treated
+2024-10-11,1349,18,F,Kisumu,Malaria,38.2,27.7,129.0,10.0,no,Treated
+2024-06-03,1705,15,M,Nakuru,Respiratory infection,37.4,35.1,125.0,2.0,no,Treated
+2025-02-23,1568,37,M,Eldoret,Respiratory infection,37.1,48.1,141.0,16.0,no,Treated
+2024-07-23,839,3,M,Mathare,Antenatal check,37.1,10.1,132.0,10.0,no,Referred
+2025-01-17,1196,39,M,Nakuru,Respiratory infection,36.2,44.7,129.0,78.0,no,Treated
+2025-01-20,1715,21,M,Mathare,Diarrhoea,36.9,16.5,111.0,44.0,no,Treated
+2024-10-02,423,22,M,Kibera,Hypertension,36.7,42.0,153.0,71.0,no,Treated
+2024-09-29,1571,30,M,Kisumu,Hypertension,36.4,45.2,158.0,17.0,no,Treated
+2025-02-18,1047,29,F,Nakuru,Malaria,38.8,28.8,,1.0,no,Treated
+2024-08-01,1194,19,F,Nakuru,Antenatal check,35.8,,125.0,18.0,no,Treated
+2024-04-19,324,25,F,nakuru,Diabetes,36.0,36.4,113.0,52.0,yes,Left before seen
+2025-03-05,134,32,F,Eldoret,Respiratory infection,36.7,44.9,132.0,54.0,no,Follow-up
+2024-08-05,1494,53,F,Eldoret,Diarrhoea,37.2,59.1,128.0,32.0,no,Treated
+2024-08-08,1109,19,F,Kibera,Malaria,,29.8,132.0,43.0,no,Follow-up
+2024-12-22,487,95,F,Kibera,Hypertension,36.3,120.0,176.0,91.0,no,Referred
+2024-06-07,567,20,M,Nakuru,Respiratory infection,36.6,35.1,130.0,7.0,no,Referred
+2024-06-16,570,41,M,Nakuru,Respiratory infection,37.5,53.6,126.0,36.0,no,Treated
+2024-12-22,1542,65,M,Eldoret,Malaria,39.5,75.0,170.0,31.0,no,Follow-up
+2025-03-05,1000,36,M,Kisumu,Malaria,38.7,46.2,130.0,66.0,no,Treated
+2025-05-31,128,38,F,Kibera,Injury,36.2,62.0,125.0,23.0,no,Treated
+2024-04-06,1150,3,M,Mathare,Respiratory infection,36.8,4.6,116.0,18.0,no,Treated
+2024-08-08,1481,26,F,Mathare,Antenatal check,36.4,39.4,111.0,84.0,no,Treated
+2024-05-26,442,5,M,Kibera,Injury,36.6,,,19.0,no,Follow-up
+2024-04-09,975,21,M,Kibera,Hypertension,36.5,26.6,151.0,225.0,no,Treated
+2025-01-14,1449,6,M,Nakuru,Diabetes,36.7,25.4,106.0,5.0,no,Referred
+2024-09-12,997,47,F,Mathare,Malaria,38.0,56.8,128.0,51.0,no,Treated
+2025-03-26,1259,21,F,Kibera,Hypertension,36.8,33.3,165.0,38.0,no,Left before seen
+2024-08-24,1149,5,F,Mathare,Malaria,37.7,32.4,135.0,97.0,no,Follow-up
+2025-04-30,1211,20,M,Kibera,Respiratory infection,37.2,33.5,128.0,198.0,no,Left before seen
+2024-07-26,1542,41,F,Kibera,Diabetes,36.9,61.9,118.0,21.0,no,Treated
+2024-12-13,1616,68,M,Mathare,Diarrhoea,37.3,88.9,140.0,36.0,no,Treated
+2024-08-21,1211,18,F,Nakuru,Diabetes,36.8,32.0,111.0,3.0,no,Follow-up
+2024-11-21,1068,21,F,Nakuru,Antenatal check,36.7,30.8,109.0,98.0,no,Treated
+2024-09-23,126,23,M,Nakuru,Hypertension,36.2,32.3,157.0,73.0,no,Treated
+2025-06-06,247,29,F,Nakuru,Malaria,38.2,37.2,125.0,51.0,no,Treated
+2024-08-25,406,2,M,Mathare,Hypertension,36.2,3.3,135.0,37.0,no,Treated
+2025-07-21,604,27,M,Mathare,Diabetes,36.4,33.8,130.0,59.0,no,Treated
+2024-09-21,1745,23,F,Eldoret,Malaria,38.6,34.5,132.0,45.0,no,Treated
+2025-04-05,7,5,M,Mathare,Hypertension,36.5,9.2,153.0,27.0,no,Treated
+2025-04-15,29,19,M,Nakuru,Malaria,38.1,32.9,169.0,40.0,no,Treated
+2025-01-11,270,16,M,Eldoret,Respiratory infection,37.0,30.5,134.0,8.0,yes,Treated
+2024-08-23,1348,34,F,Mathare,Hypertension,35.5,42.4,160.0,35.0,no,Treated
+2024-05-25,128,57,M,Eldoret,Diarrhoea,36.1,67.0,158.0,17.0,no,Treated
+2024-08-05,1205,16,M,Kisumu,Diarrhoea,36.7,22.8,118.0,116.0,no,Follow-up
+2024-09-26,129,8,F,Mathare,Respiratory infection,37.0,10.2,125.0,51.0,no,Follow-up
+2025-06-27,1021,22,F,Kibera,Hypertension,37.7,36.8,147.0,37.0,no,Treated
+2024-08-04,100,30,M,Nakuru,Diarrhoea,36.2,45.0,132.0,13.0,no,Treated
+2025-02-14,282,23,M,Mathare,Malaria,39.3,41.0,113.0,,no,Treated
+2025-05-06,1410,49,F,Eldoret,Diabetes,37.0,62.6,140.0,4.0,yes,Referred
+2025-03-11,816,16,F,Eldoret,Antenatal check,37.0,39.6,117.0,20.0,no,Treated
+2024-07-08,1146,17,F,Mathare,Respiratory infection,36.6,14.8,143.0,147.0,no,Follow-up
+2024-05-19,32,23,M,Kibera,Diarrhoea,36.9,24.0,96.0,40.0,no,Follow-up
+2024-10-24,364,30,M,Nakuru,Malaria,38.6,32.1,110.0,125.0,no,Referred
+2024-03-04,580,8,M,Mathare,Malaria,38.8,22.8,131.0,48.0,no,Treated
+2024-12-14,1560,7,M,Mathare,Diarrhoea,36.3,9.7,121.0,10.0,no,Follow-up
+2024-09-12,1539,49,M,Kibera,Hypertension,36.9,61.7,179.0,12.0,no,Treated
+2025-08-11,762,23,F,Kibera,Respiratory infection,37.3,58.9,131.0,10.0,no,Treated
+2024-05-22,2,22,F,Kibera,Diarrhoea,36.9,,110.0,,no,Treated
+2025-03-25,1504,39,F,Nakuru,Diabetes,37.2,55.2,125.0,15.0,yes,Follow-up
+2025-01-26,378,28,F,Eldoret,Diabetes,36.8,65.0,110.0,39.0,no,Left before seen
+2025-07-22,1226,41,M,Kisumu,Injury,37.0,47.8,132.0,52.0,no,Treated
+2025-06-06,853,12,F,Kisumu,Hypertension,37.1,15.9,147.0,3.0,no,Treated
+2024-06-23,1335,11,F,Nakuru,Respiratory infection,36.7,17.0,119.0,25.0,no,Treated
+2025-05-13,19,7,M,Mathare,Antenatal check,36.5,20.2,129.0,11.0,no,Treated
+2024-06-26,601,22,F,Kisumu,Malaria,38.8,40.1,114.0,49.0,no,Treated
+2024-07-14,1296,26,F,Kisumu,Injury,37.3,36.9,123.0,15.0,no,Treated
+2025-06-14,1118,43,F,Kibera,Diabetes,37.1,42.7,131.0,9.0,no,Treated
+2025-04-29,280,19,M,Kibera,Diabetes,36.8,22.9,119.0,2.0,no,Referred
+2024-11-23,831,7,M,Kisumu,Diarrhoea,36.6,14.3,109.0,56.0,yes,Treated
+2024-04-23,1411,2,M,Kisumu,Injury,37.1,8.9,118.0,30.0,no,Treated
+2024-06-21,293,5,F,Kibera,Respiratory infection,37.2,17.4,,22.0,no,Treated
+2024-11-26,685,15,F,Nakuru,Diarrhoea,35.9,26.5,118.0,158.0,no,Treated
+2024-06-26,72,12,M,Mathare,Respiratory infection,36.4,15.0,135.0,15.0,no,Follow-up
+2025-03-13,717,18,M,Kisumu,Diarrhoea,36.6,33.1,122.0,54.0,no,Treated
+2025-06-24,1421,26,M,Eldoret,Hypertension,37.2,37.3,148.0,19.0,no,Referred
+2024-06-25,1430,30,F,Nakuru,Diarrhoea,36.0,48.4,130.0,30.0,no,Treated
+2024-04-22,650,19,M,Nakuru,Hypertension,36.8,28.8,146.0,4.0,no,Treated
+2025-08-04,1573,17,F,Kisumu,Diarrhoea,36.5,15.0,131.0,4.0,no,Treated
+2025-05-05,777,12,M,Kisumu,Hypertension,36.1,26.3,167.0,66.0,no,Referred
+2024-08-15,891,17,F,Kibera,Malaria,37.7,27.4,140.0,68.0,no,Treated
+2024-08-30,1363,27,M,Kibera,Diabetes,37.4,34.7,130.0,23.0,no,Left before seen
+2025-04-23,1489,11,M,Kibera,Antenatal check,37.3,19.2,104.0,51.0,no,Referred
+2024-09-06,941,47,M,Eldoret,Hypertension,37.3,53.8,171.0,16.0,no,Follow-up
+2024-08-15,1185,12,F,nakuru,Diabetes,37.4,22.3,98.0,46.0,yes,Treated
+2024-04-19,879,10,F,Kibera,Malaria,38.6,13.2,142.0,91.0,no,Follow-up
+2024-09-14,346,29,M,mathare,Hypertension,36.4,38.3,126.0,384.0,no,Treated
+2025-04-19,1563,9,M,Kibera,Malaria,38.8,13.4,115.0,3.0,no,Treated
+2024-10-21,402,70,F,nakuru,Injury,37.3,81.7,120.0,64.0,no,Treated
+2024-05-11,1092,49,F,Kisumu,Malaria,36.9,66.0,141.0,135.0,yes,Treated
+2025-01-05,680,7,F,Mathare,Malaria,39.1,27.5,156.0,40.0,no,Treated
+2024-10-12,1542,4,F,Kisumu,Malaria,38.4,10.9,122.0,35.0,no,Left before seen
+2025-03-30,1376,28,F,Kisumu,Injury,36.8,,143.0,20.0,no,Treated
+2024-08-09,195,19,F,Kibera,Diarrhoea,37.2,31.5,141.0,,no,Treated
+2025-08-07,24,17,F,Eldoret,Injury,37.1,18.5,120.0,19.0,no,Treated
+2025-07-30,276,31,M,Eldoret,Malaria,38.0,40.8,128.0,151.0,no,Treated
+2025-06-14,1789,21,F,Mathare,Diabetes,36.7,25.6,128.0,1.0,no,Treated
+2025-05-17,594,19,M,Mathare,Injury,36.8,34.3,126.0,24.0,no,Referred
+2025-01-20,1768,5,F,Eldoret,Respiratory infection,36.5,10.0,132.0,,yes,Treated
+2024-09-08,1045,8,F,Kisumu,Diabetes,37.5,,128.0,3.0,no,Treated
+2025-07-20,782,11,M,Eldoret,Malaria,39.9,12.1,139.0,13.0,no,Referred
+2025-04-18,1044,49,M,Kibera,Respiratory infection,36.8,,149.0,132.0,no,Treated
+2025-05-11,508,37,F,Kibera,Malaria,37.8,48.1,135.0,47.0,no,Treated
+2024-07-09,1560,13,F,Kisumu,Diabetes,37.2,25.2,124.0,36.0,no,Follow-up
+2024-03-12,1127,44,M,Kibera,Hypertension,35.8,54.1,166.0,160.0,no,Treated
+2025-03-08,622,14,F,Kibera,Respiratory infection,37.1,33.1,113.0,58.0,no,Treated
+2025-01-06,1134,15,F,Kisumu,Respiratory infection,37.0,20.4,122.0,0.0,no,Treated
+2024-11-15,1309,65,M,kibera,Respiratory infection,36.1,79.9,155.0,,no,Treated
+2025-06-06,1073,43,F,Kisumu,Diarrhoea,36.6,60.7,135.0,14.0,no,Treated
+2024-04-04,968,35,F,Mathare,Diabetes,36.5,41.0,142.0,64.0,no,Treated
+2024-06-22,987,29,F,Mathare,Malaria,39.2,31.9,150.0,16.0,no,Treated
+2025-03-03,1067,0,M,Kisumu,Hypertension,37.2,13.8,146.0,2.0,no,Referred
+2025-06-26,92,32,M,Nakuru,Respiratory infection,38.3,35.4,139.0,29.0,no,Treated
+2024-03-12,779,5,M,Mathare,Hypertension,36.8,19.5,135.0,12.0,no,Referred
+2024-11-17,475,24,F,Eldoret,Antenatal check,36.7,19.2,139.0,22.0,no,Treated
+2025-06-05,881,37,M,Kibera,Respiratory infection,37.2,56.6,146.0,32.0,no,Treated
+2024-08-28,1371,12,F,Mathare,Malaria,39.1,22.6,104.0,3.0,no,Follow-up
+2024-10-22,1408,54,F,Mathare,Diarrhoea,36.9,70.2,161.0,19.0,no,Follow-up
+2025-06-25,1363,40,M,Mathare,Hypertension,36.2,45.0,141.0,0.0,no,Treated
+2025-04-03,87,35,M,Nakuru,Injury,36.8,41.3,117.0,137.0,no,Treated
+2025-02-07,1110,18,M,Mathare,Antenatal check,37.7,40.2,112.0,56.0,no,Treated
+2024-05-08,925,35,F,Mathare,Diarrhoea,36.7,34.7,130.0,20.0,no,Follow-up
+2024-09-13,1656,80,F,Nakuru,Respiratory infection,37.0,93.7,139.0,51.0,no,Treated
+2025-01-07,574,58,M,Mathare,Diabetes,36.5,78.8,119.0,123.0,yes,Treated
+2024-12-01,869,77,F,Kibera,Malaria,38.2,107.2,149.0,108.0,no,Treated
+2024-10-26,862,48,F,Mathare,Hypertension,36.6,65.9,151.0,44.0,no,Treated
+2024-07-08,1030,31,M,Mathare,Diabetes,36.5,38.9,142.0,42.0,no,Treated
+2024-11-27,1107,15,F,Mathare,Hypertension,37.8,19.6,138.0,61.0,no,Treated
+2025-08-08,1106,27,M,Eldoret,Diabetes,36.4,39.3,132.0,52.0,no,Treated
+2025-07-25,161,4,F,Kibera,Diabetes,37.1,2.3,135.0,10.0,no,Treated
+2024-10-31,661,31,F,Kibera,Respiratory infection,37.2,36.3,107.0,25.0,no,Treated
+2025-05-01,1196,29,F,kibera,Respiratory infection,36.5,55.4,137.0,13.0,no,Treated
+2024-12-29,879,7,M,Eldoret,Diarrhoea,37.1,25.1,107.0,17.0,no,Treated
+2024-05-01,1561,28,F,Mathare,Hypertension,36.8,35.4,150.0,6.0,no,Treated
+2024-07-21,1325,53,F,Eldoret,Diarrhoea,35.8,76.6,164.0,25.0,yes,Left before seen
+2024-10-18,160,35,M,Nakuru,Malaria,38.5,52.8,131.0,6.0,no,Treated
+2024-10-23,1443,23,F,Eldoret,Injury,36.9,29.3,96.0,8.0,no,Treated
+2024-12-22,456,43,F,Mathare,Hypertension,36.9,62.1,154.0,236.0,yes,Referred
+2024-08-15,1524,47,M,Kisumu,Hypertension,35.7,54.1,157.0,31.0,no,Treated
+2024-07-10,1340,66,M,Mathare,Diarrhoea,37.2,87.0,141.0,108.0,no,Referred
+2024-12-11,1411,64,M,Kisumu,Antenatal check,35.6,78.3,155.0,16.0,no,Follow-up
+2024-04-30,1700,22,F,Nakuru,Respiratory infection,36.0,29.8,120.0,60.0,no,Left before seen
+2024-03-27,848,22,F,Mathare,Injury,36.3,37.8,118.0,42.0,no,Treated
+2024-03-05,1663,49,F,Kisumu,Respiratory infection,37.6,49.5,144.0,4.0,no,Treated
+2025-01-18,42,27,F,Nakuru,Malaria,38.6,45.1,114.0,0.0,no,Treated
+2025-07-08,1358,26,F,Eldoret,Respiratory infection,38.1,36.0,136.0,38.0,no,Treated
+2025-03-01,1607,43,M,Kibera,Diabetes,36.7,45.3,117.0,37.0,no,Treated
+2024-07-16,1757,6,F,Eldoret,Malaria,38.1,24.7,121.0,6.0,no,Treated
+2025-01-29,1251,27,F,Kisumu,Diabetes,36.1,38.7,143.0,7.0,no,Follow-up
+2025-02-10,703,54,M,Kisumu,Injury,37.2,75.3,,20.0,no,Treated
+2025-01-18,175,57,F,Nakuru,Malaria,39.2,70.0,147.0,3.0,no,Referred
+2024-04-04,883,37,M,Kibera,Hypertension,38.1,62.7,153.0,22.0,no,Left before seen
+2025-05-12,1797,34,F,Kibera,Antenatal check,36.3,44.7,113.0,14.0,no,Treated
+2025-06-03,41,14,M,Kisumu,Hypertension,36.8,23.1,137.0,3.0,no,Treated
+2024-11-05,1211,4,M,Mathare,Malaria,38.6,,112.0,74.0,yes,Treated
+2025-08-13,1504,18,M,Kisumu,Diarrhoea,35.9,28.2,118.0,34.0,no,Left before seen
+2024-08-02,1306,17,F,Kisumu,Injury,37.5,22.1,131.0,4.0,no,Treated
+2025-05-21,800,13,M,Nakuru,Diarrhoea,,28.1,121.0,78.0,no,Follow-up
+2025-03-16,465,14,M,Kisumu,Antenatal check,37.2,23.3,140.0,28.0,no,Treated
+2025-01-31,798,11,F,Kibera,Malaria,39.3,27.2,116.0,4.0,no,Follow-up
+2024-03-02,1265,6,F,Eldoret,Hypertension,36.3,6.9,140.0,41.0,no,Treated
+2025-04-05,572,4,F,Kibera,Diarrhoea,37.2,13.0,100.0,57.0,no,Left before seen
+2025-07-08,1302,80,M,Mathare,Antenatal check,36.0,,148.0,2.0,no,Treated
+2025-02-26,661,46,M,Kibera,Injury,37.1,58.8,150.0,21.0,no,Referred
+2024-05-19,245,8,F,Kisumu,Hypertension,37.8,17.0,132.0,13.0,no,Referred
+2024-08-07,393,16,M,Nakuru,Diabetes,36.8,20.9,129.0,24.0,no,Follow-up
+2025-04-01,107,19,F,nakuru,Diarrhoea,36.7,32.4,132.0,43.0,no,Treated
+2024-07-03,944,18,M,Kibera,Malaria,39.4,27.6,115.0,3.0,no,Referred
+2025-02-02,244,10,F,Kibera,Diarrhoea,37.4,19.5,95.0,16.0,no,Treated
+2025-06-21,1261,10,M,Kibera,Respiratory infection,36.2,18.1,118.0,31.0,no,Treated
+2024-06-11,625,18,M,Kibera,Injury,36.5,28.8,127.0,9.0,yes,Treated
+2024-08-27,198,16,M,Mathare,Antenatal check,38.1,30.8,120.0,34.0,no,Treated
+2024-04-25,311,48,M,eldoret,Diarrhoea,36.3,61.2,124.0,70.0,no,Treated
+2025-08-22,806,28,F,Nakuru,Respiratory infection,36.4,52.3,114.0,78.0,no,Referred
+2025-06-17,1268,30,M,Kisumu,Malaria,38.5,46.1,112.0,16.0,no,Follow-up
+2025-08-13,502,57,M,Kibera,Diarrhoea,,63.8,154.0,31.0,no,Treated
+2024-07-05,757,44,M,Kibera,Hypertension,36.9,62.1,158.0,15.0,no,Treated
+2025-05-14,1156,54,M,Nakuru,Antenatal check,36.3,69.0,119.0,8.0,no,Treated
+2025-06-04,1022,30,F,Kibera,Hypertension,36.8,48.4,163.0,3.0,yes,Treated
+2024-10-06,1045,25,F,Kisumu,Malaria,38.4,44.4,122.0,6.0,no,Follow-up
+2024-11-19,262,24,F,Nakuru,Diarrhoea,37.4,43.1,121.0,2.0,no,Referred
+2024-10-04,1233,20,M,Eldoret,Malaria,38.3,27.3,128.0,31.0,no,Treated
+2025-07-27,646,24,M,Nakuru,Malaria,38.2,32.0,125.0,26.0,no,Treated
+2025-04-29,1315,27,F,nakuru,Respiratory infection,36.5,39.9,125.0,139.0,no,Referred
+2024-07-03,617,12,F,Nakuru,Respiratory infection,36.5,27.0,130.0,26.0,no,Follow-up
+2024-12-09,630,4,F,Kisumu,Hypertension,37.0,11.2,158.0,17.0,yes,Treated
+2025-06-19,45,15,F,Kibera,Respiratory infection,37.0,25.5,106.0,29.0,no,Follow-up
+2024-12-08,547,11,F,Mathare,Malaria,38.7,4.4,117.0,23.0,no,Treated
+2024-08-02,878,26,F,Mathare,Malaria,38.7,40.3,136.0,73.0,no,Treated
+2025-06-16,417,7,F,Kibera,Antenatal check,36.7,22.6,129.0,49.0,no,Treated
+2024-03-28,1049,26,M,Nakuru,Diabetes,37.2,37.8,119.0,30.0,no,Follow-up
+2025-07-02,910,10,M,Kibera,Malaria,39.6,18.2,115.0,31.0,no,Treated
+2024-08-21,177,11,F,Mathare,Malaria,39.9,17.6,102.0,12.0,no,Treated
+2025-02-13,1583,16,M,Nakuru,Injury,37.7,23.7,109.0,35.0,no,Treated
+2025-08-12,1153,9,M,Kibera,Diarrhoea,36.8,19.9,121.0,65.0,no,Treated
+2024-09-19,864,32,F,Kisumu,Malaria,39.0,32.3,133.0,57.0,no,Follow-up
+2024-08-07,577,32,F,Nakuru,Malaria,38.9,49.4,135.0,37.0,no,Treated
+2024-03-21,1156,53,M,Eldoret,Diarrhoea,37.0,67.5,151.0,202.0,no,Treated
+2025-01-30,1061,18,M,Kibera,Respiratory infection,37.2,12.1,112.0,42.0,yes,Treated
+2025-02-22,927,30,M,Kibera,Diarrhoea,37.2,28.5,121.0,27.0,no,Treated
+2025-03-03,384,37,M,Kibera,Diabetes,,,130.0,3.0,no,Follow-up
+2025-05-23,955,63,F,Kisumu,Malaria,38.5,80.9,135.0,49.0,no,Treated
+2025-01-18,1076,10,M,Mathare,Respiratory infection,35.9,20.2,120.0,43.0,no,Treated
+2025-05-24,699,67,M,Mathare,Diabetes,37.3,79.6,134.0,31.0,no,Treated
+2025-04-29,349,68,M,Kisumu,Hypertension,36.7,82.0,163.0,29.0,no,Treated
+2024-08-14,65,25,F,Nakuru,Malaria,37.6,38.9,120.0,56.0,no,Treated
+2025-06-08,425,38,F,Eldoret,Diarrhoea,37.0,34.3,123.0,77.0,no,Follow-up
+2024-08-03,1500,53,F,Kibera,Diabetes,36.6,57.1,141.0,65.0,yes,Treated
+2025-04-25,405,29,F,Kibera,Injury,37.2,42.5,130.0,3.0,no,Treated
+2025-01-07,1615,43,F,Eldoret,Hypertension,36.5,59.4,174.0,19.0,no,Treated
+2024-11-10,615,16,F,Kisumu,Diarrhoea,36.3,27.8,132.0,90.0,no,Treated
+2024-04-26,1416,60,F,Mathare,Hypertension,36.4,81.3,170.0,24.0,no,Treated
+2024-11-03,284,24,F,Eldoret,Hypertension,36.6,42.8,146.0,69.0,no,Treated
+2024-08-30,176,22,M,Eldoret,Injury,36.9,33.5,126.0,17.0,no,Treated
+2025-02-13,1199,25,M,Kibera,Diabetes,36.3,25.6,129.0,81.0,no,Treated
+2025-02-12,661,15,F,Kibera,Hypertension,37.4,18.2,138.0,132.0,no,Treated
+2025-05-13,1393,8,F,Mathare,Respiratory infection,36.8,18.2,140.0,13.0,no,Treated
+2024-07-20,1739,34,F,eldoret,Diabetes,37.3,45.5,134.0,9.0,no,Treated
+2025-01-18,125,10,M,Mathare,Hypertension,37.2,23.0,141.0,32.0,no,Treated
+2024-07-12,36,43,F,Eldoret,Diabetes,36.5,47.8,123.0,102.0,no,Left before seen
+2024-04-19,879,10,F,Kibera,Malaria,38.6,13.2,142.0,91.0,no,Follow-up
+2024-12-11,1648,6,F,Mathare,Injury,36.3,14.2,115.0,7.0,no,Treated
+2025-06-05,1407,28,F,Mathare,Diabetes,,33.8,146.0,3.0,no,Treated
+2025-04-22,108,32,F,Kibera,Injury,37.1,52.5,140.0,105.0,no,Follow-up
+2025-05-22,1627,8,M,Eldoret,Malaria,38.3,10.6,120.0,31.0,no,Treated

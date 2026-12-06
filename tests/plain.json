@@ -1,0 +1,983 @@
+[
+ {
+  "id": "plain-001",
+  "request": "I just got this sales file from my bookkeeper. What's in it, and what kind of information does each column hold?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "overview"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "plain-002",
+  "request": "Before I start, can you tell me what this farm survey sheet contains and how big it is?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "overview"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "plain-003",
+  "request": "Give me the basic numbers for patient age, temperature, weight and blood pressure: the usual value, the lowest and the highest.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "summary_stats"
+  ],
+  "columns": [
+   "age",
+   "temperature_c",
+   "weight_kg",
+   "systolic_bp"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-004",
+  "request": "Which parts of the clinic records did staff leave blank, and how much of each is empty?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "missing_values",
+   "data_quality_report"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "plain-005",
+  "request": "I think some plots were typed in twice by the enumerators. Can you check for repeated entries?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "duplicates",
+   "data_quality_report"
+  ],
+  "columns": [],
+  "review_note": "added data_quality_report: it also counts fully duplicated rows",
+  "reviewed": true
+ },
+ {
+  "id": "plain-006",
+  "request": "Are any pupils entered more than once with exactly the same details?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "duplicates",
+   "data_quality_report"
+  ],
+  "columns": [],
+  "review_note": "added data_quality_report: it also counts fully duplicated rows",
+  "reviewed": true
+ },
+ {
+  "id": "plain-007",
+  "request": "How many different customers, products and regions show up in the sales file?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "unique_counts"
+  ],
+  "columns": [
+   "customer_id",
+   "product",
+   "region"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-008",
+  "request": "Before I send this clinic file to the ministry, check it for problems: blanks, repeats, impossible numbers, names spelled two ways.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "data_quality_report"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "plain-009",
+  "request": "Is this farm data clean enough to trust? Point out anything that looks wrong.",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "data_quality_report"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "plain-010",
+  "request": "Show me the first 10 pupils so I can see what a row looks like.",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "sample_rows"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "plain-011",
+  "request": "Pick 20 orders at random so I can spot-check them against the paper receipts.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "sample_rows"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "plain-012",
+  "request": "Tell me everything about the waiting times at the clinic.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "column_profile"
+  ],
+  "columns": [
+   "wait_minutes"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-013",
+  "request": "What can you tell me about the fertilizer column?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "column_profile"
+  ],
+  "columns": [
+   "fertilizer_kg"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-014",
+  "request": "What are people mostly coming to the clinic for?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "value_counts"
+  ],
+  "columns": [
+   "diagnosis"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-015",
+  "request": "How many orders came through each way of paying or buying?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "value_counts"
+  ],
+  "columns": [
+   "channel"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-016",
+  "request": "What slice of our money comes from each region?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "percent_share",
+   "pareto"
+  ],
+  "columns": [
+   "revenue",
+   "region"
+  ],
+  "note": "ambiguous: share of total; the 80/20 view also gives each region's percent",
+  "reviewed": true
+ },
+ {
+  "id": "plain-017",
+  "request": "What portion of the total harvest does each crop make up?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "percent_share",
+   "pareto"
+  ],
+  "columns": [
+   "yield_kg",
+   "crop"
+  ],
+  "review_note": "added pareto, same reasoning as plain-016: it also gives each crop's share",
+  "reviewed": true
+ },
+ {
+  "id": "plain-018",
+  "request": "Do a handful of products bring in most of our money? Show which ones carry the business.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "pareto"
+  ],
+  "columns": [
+   "product",
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-019",
+  "request": "Is most of our income coming from a small group of loyal customers?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "pareto"
+  ],
+  "columns": [
+   "customer_id",
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-020",
+  "request": "Show me the 10 biggest orders we ever had.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "top_n"
+  ],
+  "columns": [
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-021",
+  "request": "Which 15 pupils have the worst attendance?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "top_n"
+  ],
+  "columns": [
+   "attendance_pct"
+  ],
+  "note": "lowest values",
+  "reviewed": true
+ },
+ {
+  "id": "plain-022",
+  "request": "Who waited the longest to be seen? Give me the top 20 visits.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "top_n"
+  ],
+  "columns": [
+   "wait_minutes"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-023",
+  "request": "List the patients who came in with a temperature over 39.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "temperature_c"
+  ],
+  "note": "temperature_c > 39",
+  "reviewed": true
+ },
+ {
+  "id": "plain-024",
+  "request": "Which pupils live more than 5 km from school?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "distance_km"
+  ],
+  "note": "distance_km > 5",
+  "reviewed": true
+ },
+ {
+  "id": "plain-025",
+  "request": "Show me the plots that got no fertilizer at all.",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "fertilizer_kg"
+  ],
+  "note": "fertilizer_kg == 0",
+  "reviewed": true
+ },
+ {
+  "id": "plain-026",
+  "request": "How much money did we make in each region?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "group_sum"
+  ],
+  "columns": [
+   "revenue",
+   "region"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-027",
+  "request": "Total harvest for each village, please.",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "group_sum"
+  ],
+  "columns": [
+   "yield_kg",
+   "village"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-028",
+  "request": "How many units of each product went out the door?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "group_sum"
+  ],
+  "columns": [
+   "units",
+   "product"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-029",
+  "request": "Which villages are doing worst on harvest?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "group_mean",
+   "group_stats",
+   "group_sum"
+  ],
+  "columns": [
+   "village",
+   "yield_kg"
+  ],
+  "note": "ambiguous: could mean typical plot, total harvest, or harvest per hectare (would add field_ha)",
+  "review_note": "removed ratio_by_group: it needs field_ha, which the columns do not carry and the request does not mention",
+  "reviewed": true
+ },
+ {
+  "id": "plain-030",
+  "request": "Do the schools differ in their usual math marks?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "group_mean",
+   "group_stats",
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "school",
+   "math_score"
+  ],
+  "note": "ambiguous: average per school; fuller summaries also answer",
+  "reviewed": true
+ },
+ {
+  "id": "plain-031",
+  "request": "On average, how long do patients wait in each district?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "group_mean",
+   "group_stats"
+  ],
+  "columns": [
+   "district",
+   "wait_minutes"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-032",
+  "request": "For each grade, show me how reading marks look: the middle mark, the lowest, the highest, and how many pupils.",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "group_stats"
+  ],
+  "columns": [
+   "grade",
+   "reading_score"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-033",
+  "request": "Break down patient weight by illness, with typical, lowest and highest.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "group_stats"
+  ],
+  "columns": [
+   "weight_kg",
+   "diagnosis"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-034",
+  "request": "How many men and how many women came in for each illness?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "crosstab"
+  ],
+  "columns": [
+   "sex",
+   "diagnosis"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-035",
+  "request": "How many boys and girls are in each grade?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "crosstab"
+  ],
+  "columns": [
+   "gender",
+   "grade"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-036",
+  "request": "A table of revenue with regions down the side and product categories across the top.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "pivot_table"
+  ],
+  "columns": [
+   "revenue",
+   "region",
+   "category"
+  ],
+  "note": "agg sum",
+  "reviewed": true
+ },
+ {
+  "id": "plain-037",
+  "request": "Average math score for boys and girls in each school, all in one table.",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "pivot_table"
+  ],
+  "columns": [
+   "math_score",
+   "gender",
+   "school"
+  ],
+  "note": "agg mean",
+  "reviewed": true
+ },
+ {
+  "id": "plain-038",
+  "request": "In each school, what share of pupils attend less than 80% of the time?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "threshold_rate"
+  ],
+  "columns": [
+   "school",
+   "attendance_pct"
+  ],
+  "note": "attendance_pct < 80",
+  "reviewed": true
+ },
+ {
+  "id": "plain-039",
+  "request": "What percent of visits in each district had to wait more than an hour?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "threshold_rate"
+  ],
+  "columns": [
+   "district",
+   "wait_minutes"
+  ],
+  "note": "wait_minutes > 60",
+  "reviewed": true
+ },
+ {
+  "id": "plain-040",
+  "request": "In each grade, how many children out of a hundred scored below 50 in reading?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "threshold_rate"
+  ],
+  "columns": [
+   "grade",
+   "reading_score"
+  ],
+  "note": "reading_score < 50",
+  "reviewed": true
+ },
+ {
+  "id": "plain-041",
+  "request": "Which village gets the most harvest out of each hectare of land?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "ratio_by_group"
+  ],
+  "columns": [
+   "yield_kg",
+   "field_ha",
+   "village"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-042",
+  "request": "What price did we really get per item in each region, all the money divided by all the items?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "ratio_by_group"
+  ],
+  "columns": [
+   "revenue",
+   "units",
+   "region"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-043",
+  "request": "Put pupils into groups by how far they walk to school, and count how many are in each group.",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "binning"
+  ],
+  "columns": [
+   "distance_km"
+  ],
+  "review_note": "removed histogram: it returns a chart plus mean, median and skew, not a count per group as asked; now matches plain-044",
+  "reviewed": true
+ },
+ {
+  "id": "plain-044",
+  "request": "Sort patients into age bands and tell me how many fall in each.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "binning"
+  ],
+  "columns": [
+   "age"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-045",
+  "request": "How are the math marks spread out? Are most kids bunched in the middle?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "histogram"
+  ],
+  "columns": [
+   "math_score"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-046",
+  "request": "Show me a picture of how big our orders usually are.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "histogram"
+  ],
+  "columns": [
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-047",
+  "request": "Compare how much harvests vary from crop to crop, not just the averages.",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "boxplot_by_group",
+   "group_stats"
+  ],
+  "columns": [
+   "yield_kg",
+   "crop"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-048",
+  "request": "Are there any orders with strange amounts that don't fit with the rest?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "outliers_iqr"
+  ],
+  "columns": [
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-049",
+  "request": "Flag any patient weights that look way off, like typing mistakes.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "outliers_iqr"
+  ],
+  "columns": [
+   "weight_kg"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-050",
+  "request": "Do the reading marks follow the usual bell shape, or are they lopsided?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "normality_check",
+   "histogram"
+  ],
+  "columns": [
+   "reading_score"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-051",
+  "request": "Out of all the numbers we keep for each pupil, which ones tend to go up and down together?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "correlation_matrix"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "plain-052",
+  "request": "Do plots that get more rain give bigger harvests?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "correlation_pair",
+   "linear_regression"
+  ],
+  "columns": [
+   "rainfall_mm",
+   "yield_kg"
+  ],
+  "note": "ambiguous: link between two numbers; a fitted line also answers",
+  "reviewed": true
+ },
+ {
+  "id": "plain-053",
+  "request": "Do children who come to school more get better math marks?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "correlation_pair",
+   "linear_regression"
+  ],
+  "columns": [
+   "attendance_pct",
+   "math_score"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-054",
+  "request": "For every extra kilo of fertilizer, how much more harvest do farmers get?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "linear_regression"
+  ],
+  "columns": [
+   "fertilizer_kg",
+   "yield_kg"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-055",
+  "request": "If a child lives one more kilometre away, how much does their attendance drop?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "linear_regression"
+  ],
+  "columns": [
+   "distance_km",
+   "attendance_pct"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-056",
+  "request": "Do pupils on the meals program read better than those who aren't? Is the gap real or just luck?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "compare_two_groups"
+  ],
+  "columns": [
+   "meals_program",
+   "reading_score"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-057",
+  "request": "Do irrigated plots really harvest more than plots that rely on rain?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "compare_two_groups"
+  ],
+  "columns": [
+   "irrigated",
+   "yield_kg"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-058",
+  "request": "Does whether someone gets sent to the hospital depend on which district they come from, or is it random?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "chi_square",
+   "crosstab"
+  ],
+  "columns": [
+   "referred",
+   "district"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-059",
+  "request": "Are some districts worse than others at filling in the patient forms completely?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "missing_by_group"
+  ],
+  "columns": [
+   "district"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-060",
+  "request": "Can you split the pupils into a few natural groups based on attendance, math and reading, so we can plan extra support?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "kmeans_segments"
+  ],
+  "columns": [
+   "attendance_pct",
+   "math_score",
+   "reading_score"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-061",
+  "request": "What period does this clinic record cover, first visit to last? Any long stretches where nothing was logged?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "date_range"
+  ],
+  "columns": [
+   "visit_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-062",
+  "request": "How many patients did we see each month?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "count_over_time"
+  ],
+  "columns": [
+   "visit_date"
+  ],
+  "note": "freq month",
+  "reviewed": true
+ },
+ {
+  "id": "plain-063",
+  "request": "Number of orders each week.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "count_over_time"
+  ],
+  "columns": [
+   "order_date"
+  ],
+  "note": "freq week",
+  "reviewed": true
+ },
+ {
+  "id": "plain-064",
+  "request": "Is our income going up or down month by month?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "trend_over_time",
+   "period_change"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "ambiguous: direction over time; month-to-month change also answers",
+  "reviewed": true
+ },
+ {
+  "id": "plain-065",
+  "request": "Are waiting times at the clinic getting better or worse over the months?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "trend_over_time"
+  ],
+  "columns": [
+   "wait_minutes",
+   "visit_date"
+  ],
+  "note": "agg mean",
+  "reviewed": true
+ },
+ {
+  "id": "plain-066",
+  "request": "Smooth out the day-to-day ups and downs in sales and show me the general direction, averaging over a week at a time.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "moving_average"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "window 7",
+  "reviewed": true
+ },
+ {
+  "id": "plain-067",
+  "request": "How much did our sales grow or shrink compared with the month before?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "period_change"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "plain-068",
+  "request": "Which days of the week bring in the most money?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "seasonality"
+  ],
+  "columns": [
+   "order_date",
+   "revenue"
+  ],
+  "note": "by weekday",
+  "reviewed": true
+ },
+ {
+  "id": "plain-069",
+  "request": "Were there any weeks when sales were unusually high or low compared to normal?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "anomalies_over_time"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "freq week",
+  "review_note": "added note: the request asks for weekly periods",
+  "reviewed": true
+ },
+ {
+  "id": "plain-070",
+  "request": "How have our three best-selling products changed month by month in money terms?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "top_categories_over_time"
+  ],
+  "columns": [
+   "product",
+   "revenue",
+   "order_date"
+  ],
+  "note": "top 3, freq month",
+  "reviewed": true
+ }
+]

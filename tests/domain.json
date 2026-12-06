@@ -1,0 +1,844 @@
+[
+ {
+  "id": "domain-001",
+  "request": "I just got this pupils list from the head office. What is in it, how many kids and what info do we have on each one?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "overview"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "domain-002",
+  "request": "Give me the basic numbers for temperature, weight and blood pressure: average, lowest, highest.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "summary_stats"
+  ],
+  "columns": [
+   "temperature_c",
+   "weight_kg",
+   "systolic_bp"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-003",
+  "request": "Ni sehemu gani za fomu wakulima waliacha bila kujaza? Nataka kujua kila safu ina nafasi ngapi tupu.",
+  "dataset": "farm",
+  "lang": "sw",
+  "scripts": [
+   "missing_values"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "domain-004",
+  "request": "I think some orders got typed in twice when we copied the books. Are there repeated entries?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "duplicates"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "domain-005",
+  "request": "For every field in the clinic register, how many different entries does it have?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "unique_counts"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "domain-006",
+  "request": "Before I send this register to the district office, check it for problems: blanks, repeated visits, impossible ages, district names spelled two ways.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "data_quality_report"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "domain-007",
+  "request": "Show me the first 10 farmers in the sheet so I can see what it looks like.",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "sample_rows"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "domain-008",
+  "request": "Tell me everything about how far the kids walk to school.",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "column_profile"
+  ],
+  "columns": [
+   "distance_km"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-009",
+  "request": "What are people mostly coming in for? Count each illness.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "value_counts"
+  ],
+  "columns": [
+   "diagnosis"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-010",
+  "request": "What slice of our money comes from each region, in percent?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "percent_share"
+  ],
+  "columns": [
+   "region",
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-011",
+  "request": "Which few products bring in most of the money? The 80/20 thing.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "pareto"
+  ],
+  "columns": [
+   "product",
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-012",
+  "request": "Show me the 10 biggest orders by money.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "top_n"
+  ],
+  "columns": [
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-013",
+  "request": "List all the fever patients, temperature above 38.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "temperature_c"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-014",
+  "request": "What is our best selling item by number of units sold?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "group_sum",
+   "pareto"
+  ],
+  "columns": [
+   "product",
+   "units"
+  ],
+  "note": "ambiguous: a ranked total or the 80/20 view both answer it",
+  "reviewed": true
+ },
+ {
+  "id": "domain-015",
+  "request": "Which village gets the most harvest per acre?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "ratio_by_group"
+  ],
+  "columns": [
+   "village",
+   "yield_kg",
+   "field_ha"
+  ],
+  "note": "acre in the request, the file has hectares",
+  "reviewed": true
+ },
+ {
+  "id": "domain-016",
+  "request": "Average maths marks for each school.",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "group_mean",
+   "group_stats"
+  ],
+  "columns": [
+   "school",
+   "math_score"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-017",
+  "request": "For each district, how long do people wait: shortest, typical, longest?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "group_stats"
+  ],
+  "columns": [
+   "district",
+   "wait_minutes"
+  ],
+  "note": "district has mixed-case spellings",
+  "reviewed": true
+ },
+ {
+  "id": "domain-018",
+  "request": "How many boys and girls are in each grade?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "crosstab"
+  ],
+  "columns": [
+   "grade",
+   "gender"
+  ],
+  "note": "grade is stored as numbers",
+  "reviewed": true
+ },
+ {
+  "id": "domain-019",
+  "request": "Total sales money for each region broken down by channel, like a table with regions down and channels across.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "pivot_table"
+  ],
+  "columns": [
+   "region",
+   "channel",
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-020",
+  "request": "Kids who skip school a lot, under 75 percent attendance: which school has the biggest share of them?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "threshold_rate"
+  ],
+  "columns": [
+   "attendance_pct",
+   "school"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-021",
+  "request": "Put the patients into age bands and count how many fall in each band.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "binning"
+  ],
+  "columns": [
+   "age"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-022",
+  "request": "How is the rainfall spread out across the plots? Show me a chart.",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "histogram"
+  ],
+  "columns": [
+   "rainfall_mm"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-023",
+  "request": "How spread out is the harvest for each crop? Is maize more up-and-down than beans?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "crop",
+   "yield_kg"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-024",
+  "request": "Are there any crazy big order amounts that look like typing mistakes?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "outliers_iqr"
+  ],
+  "columns": [
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-025",
+  "request": "Do the reading marks follow a normal bell curve or are they lopsided?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "normality_check",
+   "histogram"
+  ],
+  "columns": [
+   "reading_score"
+  ],
+  "reviewed": true,
+  "review_note": "Added histogram as an alternate: it reports skew, which answers \"lopsided\"."
+ },
+ {
+  "id": "domain-026",
+  "request": "Which of the numbers in this farm sheet go up and down together?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "correlation_matrix"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "domain-027",
+  "request": "Do kids who live further away have worse attendance?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "correlation_pair",
+   "linear_regression"
+  ],
+  "columns": [
+   "distance_km",
+   "attendance_pct"
+  ],
+  "reviewed": true,
+  "review_note": "Added linear_regression as an alternate: a slope also says whether attendance falls with distance, as in domain-056."
+ },
+ {
+  "id": "domain-028",
+  "request": "For every extra kilo of fertilizer, how much more harvest do we get?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "linear_regression"
+  ],
+  "columns": [
+   "fertilizer_kg",
+   "yield_kg"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-029",
+  "request": "Do pupils on the meals program score differently in maths from those not on it? Is the difference real or just luck?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "compare_two_groups"
+  ],
+  "columns": [
+   "meals_program",
+   "math_score"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-030",
+  "request": "Is being referred linked to which district the patient comes from, or is it just chance?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "chi_square"
+  ],
+  "columns": [
+   "referred",
+   "district"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-031",
+  "request": "Which district's records have the most blank fields?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "missing_by_group"
+  ],
+  "columns": [
+   "district"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-032",
+  "request": "Sort our orders into 3 natural types based on units, price and discount.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "kmeans_segments"
+  ],
+  "columns": [
+   "units",
+   "unit_price",
+   "discount_pct"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-033",
+  "request": "What period does this register cover? First visit and last visit.",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "date_range"
+  ],
+  "columns": [
+   "visit_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-034",
+  "request": "How many patients came each month?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "count_over_time"
+  ],
+  "columns": [
+   "visit_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-035",
+  "request": "Are our sales going up or down month by month?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "trend_over_time",
+   "period_change"
+  ],
+  "columns": [
+   "order_date",
+   "revenue"
+  ],
+  "reviewed": true,
+  "review_note": "Added period_change as an alternate: month over month change also answers up or down month by month."
+ },
+ {
+  "id": "domain-036",
+  "request": "Smooth out the daily revenue with a 7 day average so I can see the real pattern.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "moving_average"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-037",
+  "request": "How much did revenue change compared to the month before, in percent?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "period_change"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-038",
+  "request": "Which day of the week do patients wait the longest?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "seasonality"
+  ],
+  "columns": [
+   "visit_date",
+   "wait_minutes"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-039",
+  "request": "Were there any weeks when sales were way off from normal?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "anomalies_over_time"
+  ],
+  "columns": [
+   "order_date",
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-040",
+  "request": "How did our top 3 products by sales money do each month? Show the lines.",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "top_categories_over_time"
+  ],
+  "columns": [
+   "product",
+   "revenue",
+   "order_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-041",
+  "request": "Jumla ya mavuno kwa kila kijiji ni kilo ngapi?",
+  "dataset": "farm",
+  "lang": "sw",
+  "scripts": [
+   "group_sum"
+  ],
+  "columns": [
+   "village",
+   "yield_kg"
+  ],
+  "note": "total harvest in kg per village",
+  "reviewed": true
+ },
+ {
+  "id": "domain-042",
+  "request": "Háblame de la lluvia en estas parcelas.",
+  "dataset": "farm",
+  "lang": "es",
+  "scripts": [
+   "column_profile",
+   "histogram",
+   "summary_stats"
+  ],
+  "columns": [
+   "rainfall_mm"
+  ],
+  "note": "ambiguous: tell me about the rainfall",
+  "reviewed": true
+ },
+ {
+  "id": "domain-043",
+  "request": "Quelle est la température moyenne pour chaque diagnostic ?",
+  "dataset": "clinic",
+  "lang": "fr",
+  "scripts": [
+   "group_mean",
+   "group_stats"
+  ],
+  "columns": [
+   "diagnosis",
+   "temperature_c"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-044",
+  "request": "हर फसल की औसत उपज कितनी है?",
+  "dataset": "farm",
+  "lang": "hi",
+  "scripts": [
+   "group_mean",
+   "group_stats"
+  ],
+  "columns": [
+   "crop",
+   "yield_kg"
+  ],
+  "note": "average yield of each crop",
+  "reviewed": true
+ },
+ {
+  "id": "domain-045",
+  "request": "Quais são os 15 alunos com as notas de matemática mais baixas?",
+  "dataset": "school",
+  "lang": "pt",
+  "scripts": [
+   "top_n"
+  ],
+  "columns": [
+   "math_score"
+  ],
+  "note": "lowest, order=ascending",
+  "reviewed": true
+ },
+ {
+  "id": "domain-046",
+  "request": "List the kids who live more than 5 km away.",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "distance_km"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-047",
+  "request": "Muéstrame los agricultores que no usaron nada de fertilizante.",
+  "dataset": "farm",
+  "lang": "es",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "fertilizer_kg"
+  ],
+  "note": "fertilizer_kg == 0",
+  "reviewed": true
+ },
+ {
+  "id": "domain-048",
+  "request": "In each district, what percent of patients left before being seen?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "threshold_rate",
+   "crosstab"
+  ],
+  "columns": [
+   "district",
+   "outcome"
+  ],
+  "note": "ambiguous: outcome == Left before seen per district, or a district by outcome table with row percent",
+  "reviewed": true
+ },
+ {
+  "id": "domain-049",
+  "request": "Katika kila kijiji, ni asilimia ngapi ya mashamba yalivuna zaidi ya kilo 2000?",
+  "dataset": "farm",
+  "lang": "sw",
+  "scripts": [
+   "threshold_rate"
+  ],
+  "columns": [
+   "village",
+   "yield_kg"
+  ],
+  "note": "percent of plots over 2000 kg per village",
+  "reviewed": true
+ },
+ {
+  "id": "domain-050",
+  "request": "Is the waiting time getting better or worse over the months?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "trend_over_time"
+  ],
+  "columns": [
+   "wait_minutes",
+   "visit_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-051",
+  "request": "हर महीने कितने यूनिट बिके, बढ़ रहे हैं या घट रहे हैं?",
+  "dataset": "sales",
+  "lang": "hi",
+  "scripts": [
+   "trend_over_time",
+   "period_change"
+  ],
+  "columns": [
+   "units",
+   "order_date"
+  ],
+  "note": "units sold each month, rising or falling",
+  "reviewed": true,
+  "review_note": "Added period_change as an alternate: month over month change also answers rising or falling, as in domain-035."
+ },
+ {
+  "id": "domain-052",
+  "request": "Quantos pedidos vieram de cada canal de venda?",
+  "dataset": "sales",
+  "lang": "pt",
+  "scripts": [
+   "value_counts"
+  ],
+  "columns": [
+   "channel"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-053",
+  "request": "What is the real selling price per unit for each product, total money over total units?",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "ratio_by_group"
+  ],
+  "columns": [
+   "product",
+   "revenue",
+   "units"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-054",
+  "request": "Combien d'agriculteurs irrigués et non irrigués dans chaque village ?",
+  "dataset": "farm",
+  "lang": "fr",
+  "scripts": [
+   "crosstab"
+  ],
+  "columns": [
+   "irrigated",
+   "village"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-055",
+  "request": "Do coop members harvest more than farmers who are not members?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "compare_two_groups",
+   "group_mean",
+   "group_stats"
+  ],
+  "columns": [
+   "coop_member",
+   "yield_kg"
+  ],
+  "note": "ambiguous: a test or two averages side by side",
+  "reviewed": true,
+  "review_note": "Added group_stats as an alternate: it includes the mean per group, like group_mean."
+ },
+ {
+  "id": "domain-056",
+  "request": "¿Los pacientes de más edad tienen la presión más alta?",
+  "dataset": "clinic",
+  "lang": "es",
+  "scripts": [
+   "correlation_pair",
+   "linear_regression"
+  ],
+  "columns": [
+   "age",
+   "systolic_bp"
+  ],
+  "note": "ambiguous: strength of the link or a fitted line; age has -1 values",
+  "reviewed": true
+ },
+ {
+  "id": "domain-057",
+  "request": "Any weights that look wrong, way too heavy or too light?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "outliers_iqr"
+  ],
+  "columns": [
+   "weight_kg"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-058",
+  "request": "How many new pupils enrolled each year?",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "count_over_time"
+  ],
+  "columns": [
+   "enrolled_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "domain-059",
+  "request": "Mauzo ya mwaka huu yamebadilika kwa asilimia ngapi ukilinganisha na mwaka jana?",
+  "dataset": "sales",
+  "lang": "sw",
+  "scripts": [
+   "period_change"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "year over year % change in sales money",
+  "reviewed": true
+ },
+ {
+  "id": "domain-060",
+  "request": "Average reading score by school and by gender, all in one table.",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "pivot_table"
+  ],
+  "columns": [
+   "reading_score",
+   "school",
+   "gender"
+  ],
+  "reviewed": true
+ }
+]

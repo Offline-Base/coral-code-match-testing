@@ -1,0 +1,844 @@
+[
+ {
+  "id": "analyst-001",
+  "request": "schema and dtypes for this file, one example value per col",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "overview"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-002",
+  "request": "describe() on all numerics",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "summary_stats"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-003",
+  "request": "descriptives for math_score and reading_score",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "summary_stats"
+  ],
+  "columns": [
+   "math_score",
+   "reading_score"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-004",
+  "request": "null counts per col, with %",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "missing_values"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-005",
+  "request": "dupe rows check, show a few",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "duplicates"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-006",
+  "request": "nunique per column",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "unique_counts"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-007",
+  "request": "full DQ audit: nulls, dupes, constant cols, negative ages, casing issues in district",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "data_quality_report"
+  ],
+  "columns": [],
+  "note": "mentions columns only as examples of checks",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-008",
+  "request": "head 15",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "sample_rows"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-009",
+  "request": "profile wait_minutes",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "column_profile"
+  ],
+  "columns": [
+   "wait_minutes"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-010",
+  "request": "value_counts on diagnosis",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "value_counts"
+  ],
+  "columns": [
+   "diagnosis"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-011",
+  "request": "% share of revenue by channel",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "percent_share"
+  ],
+  "columns": [
+   "revenue",
+   "channel"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-012",
+  "request": "pareto of revenue by product, cum %",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "pareto"
+  ],
+  "columns": [
+   "revenue",
+   "product"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-013",
+  "request": "top 10 orders by revenue",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "top_n"
+  ],
+  "columns": [
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-014",
+  "request": "bottom 20 plots by yield_kg",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "top_n"
+  ],
+  "columns": [
+   "yield_kg"
+  ],
+  "note": "order=lowest",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-015",
+  "request": "rows where temperature_c >= 38.5, and n",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "temperature_c"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-016",
+  "request": "sum units groupby region",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "group_sum"
+  ],
+  "columns": [
+   "units",
+   "region"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-017",
+  "request": "groupby district mean wait",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "group_mean",
+   "group_stats"
+  ],
+  "columns": [
+   "district",
+   "wait_minutes"
+  ],
+  "note": "wait = wait_minutes",
+  "review_note": "added group_stats as alternate: its per-group mean answers this",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-018",
+  "request": "agg count/mean/median/min/max yield_kg by crop",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "group_stats"
+  ],
+  "columns": [
+   "yield_kg",
+   "crop"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-019",
+  "request": "crosstab diagnosis x outcome, row %",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "crosstab"
+  ],
+  "columns": [
+   "diagnosis",
+   "outcome"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-020",
+  "request": "pivot mean math_score, school on rows, grade on cols",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "pivot_table"
+  ],
+  "columns": [
+   "math_score",
+   "school",
+   "grade"
+  ],
+  "note": "agg=mean",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-021",
+  "request": "share of pupils with attendance_pct < 80 per school",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "threshold_rate"
+  ],
+  "columns": [
+   "attendance_pct",
+   "school"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-022",
+  "request": "yield per ha by village (sum yield_kg / sum field_ha)",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "ratio_by_group"
+  ],
+  "columns": [
+   "yield_kg",
+   "field_ha",
+   "village"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-023",
+  "request": "bin age into 5 buckets, counts per bin",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "binning"
+  ],
+  "columns": [
+   "age"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-024",
+  "request": "dist of distance_km, mean/median/skew",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "histogram"
+  ],
+  "columns": [
+   "distance_km"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-025",
+  "request": "box plot rainfall_mm by village",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "rainfall_mm",
+   "village"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-026",
+  "request": "IQR outliers on revenue",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "outliers_iqr"
+  ],
+  "columns": [
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-027",
+  "request": "is systolic_bp roughly normal? skew + kurtosis",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "normality_check"
+  ],
+  "columns": [
+   "systolic_bp"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-028",
+  "request": "corr matrix",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "correlation_matrix"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-029",
+  "request": "pearson r fertilizer_kg vs yield_kg",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "correlation_pair"
+  ],
+  "columns": [
+   "fertilizer_kg",
+   "yield_kg"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-030",
+  "request": "OLS math_score on attendance_pct, slope + R2",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "linear_regression"
+  ],
+  "columns": [
+   "math_score",
+   "attendance_pct"
+  ],
+  "note": "y=math_score, x=attendance_pct",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-031",
+  "request": "welch t-test math_score, Boy vs Girl",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "compare_two_groups"
+  ],
+  "columns": [
+   "math_score",
+   "gender"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-032",
+  "request": "chi2 independence irrigated vs coop_member",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "chi_square"
+  ],
+  "columns": [
+   "irrigated",
+   "coop_member"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-033",
+  "request": "null rate per col split by channel",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "missing_by_group"
+  ],
+  "columns": [
+   "channel"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-034",
+  "request": "kmeans k=4 on age, weight_kg, systolic_bp",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "kmeans_segments"
+  ],
+  "columns": [
+   "age",
+   "weight_kg",
+   "systolic_bp"
+  ],
+  "note": "k=4",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-035",
+  "request": "min/max visit_date, distinct days, longest gap",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "date_range"
+  ],
+  "columns": [
+   "visit_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-036",
+  "request": "order count per week",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "count_over_time"
+  ],
+  "columns": [
+   "order_date"
+  ],
+  "note": "freq=week",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-037",
+  "request": "monthly revenue trend",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "trend_over_time"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "freq=month, agg=sum",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-038",
+  "request": "7-period rolling mean of daily revenue",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "moving_average"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "window=7",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-039",
+  "request": "MoM change in revenue",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "period_change"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "month over month",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-040",
+  "request": "avg wait_minutes by weekday",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "seasonality"
+  ],
+  "columns": [
+   "wait_minutes",
+   "visit_date"
+  ],
+  "note": "by=weekday",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-041",
+  "request": "flag anomalous months in revenue, z > 2.5",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "anomalies_over_time"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-042",
+  "request": "top 3 products by revenue per month, line chart",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "top_categories_over_time"
+  ],
+  "columns": [
+   "product",
+   "revenue",
+   "order_date"
+  ],
+  "note": "K=3, freq=month",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-043",
+  "request": "mean yield_kg by irrigated",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "group_mean",
+   "group_stats"
+  ],
+  "columns": [
+   "yield_kg",
+   "irrigated"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-044",
+  "request": "monthly enrolment counts off enrolled_date",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "count_over_time"
+  ],
+  "columns": [
+   "enrolled_date"
+  ],
+  "note": "freq=month",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-045",
+  "request": "filter outcome == Left before seen",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "outcome"
+  ],
+  "note": "value=Left before seen",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-046",
+  "request": "idadi ya rekodi kwa kila crop, na bar chart",
+  "dataset": "farm",
+  "lang": "sw",
+  "scripts": [
+   "value_counts"
+  ],
+  "columns": [
+   "crop"
+  ],
+  "note": "rows per crop",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-047",
+  "request": "tendencia trimestral de revenue promedio",
+  "dataset": "sales",
+  "lang": "es",
+  "scripts": [
+   "trend_over_time"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "freq=quarter, agg=mean",
+  "review_note": "kept as is; freq=quarter may not be among trend_over_time's freq choices (spec lists day, week, month, year for count_over_time)",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-048",
+  "request": "corrélation rainfall_mm vs yield_kg, nuage de points",
+  "dataset": "farm",
+  "lang": "fr",
+  "scripts": [
+   "correlation_pair"
+  ],
+  "columns": [
+   "rainfall_mm",
+   "yield_kg"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-049",
+  "request": "média de reading_score por school, com contagens",
+  "dataset": "school",
+  "lang": "pt",
+  "scripts": [
+   "group_mean",
+   "group_stats"
+  ],
+  "columns": [
+   "reading_score",
+   "school"
+  ],
+  "review_note": "added group_stats as alternate: it gives counts and means per group, as asked",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-050",
+  "request": "unit_price पर IQR outliers दिखाओ",
+  "dataset": "sales",
+  "lang": "hi",
+  "scripts": [
+   "outliers_iqr"
+  ],
+  "columns": [
+   "unit_price"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-051",
+  "request": "contingency table gender x meals_program",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "crosstab"
+  ],
+  "columns": [
+   "gender",
+   "meals_program"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-052",
+  "request": "does referral rate differ by sex?",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "chi_square",
+   "crosstab",
+   "threshold_rate"
+  ],
+  "columns": [
+   "referred",
+   "sex"
+  ],
+  "note": "ambiguous: test, table, or rate per group",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-053",
+  "request": "revenue by region",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "group_sum",
+   "percent_share",
+   "pareto"
+  ],
+  "columns": [
+   "revenue",
+   "region"
+  ],
+  "note": "ambiguous: totals, shares or sorted totals all answer it",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-054",
+  "request": "spread of wait_minutes by district",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "boxplot_by_group",
+   "group_stats"
+  ],
+  "columns": [
+   "wait_minutes",
+   "district"
+  ],
+  "note": "ambiguous",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-055",
+  "request": "distribution of age",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "histogram",
+   "value_counts",
+   "binning",
+   "column_profile"
+  ],
+  "columns": [
+   "age"
+  ],
+  "note": "ambiguous: age is small integers",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-056",
+  "request": "irrigated vs non-irrigated yield_kg, is the gap real?",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "compare_two_groups",
+   "group_mean",
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "irrigated",
+   "yield_kg"
+  ],
+  "note": "ambiguous; 'is the gap real' favours the test",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-057",
+  "request": "quick look at the data",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "overview",
+   "sample_rows"
+  ],
+  "columns": [],
+  "note": "ambiguous",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-058",
+  "request": "YoY % change in total units",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "period_change"
+  ],
+  "columns": [
+   "units",
+   "order_date"
+  ],
+  "note": "year over year",
+  "reviewed": true
+ },
+ {
+  "id": "analyst-059",
+  "request": "% febrile (temperature_c > 37.5) by diagnosis",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "threshold_rate"
+  ],
+  "columns": [
+   "temperature_c",
+   "diagnosis"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "analyst-060",
+  "request": "pivot sum revenue, region x category",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "pivot_table"
+  ],
+  "columns": [
+   "revenue",
+   "region",
+   "category"
+  ],
+  "note": "agg=sum",
+  "reviewed": true
+ }
+]

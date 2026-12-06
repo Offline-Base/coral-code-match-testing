@@ -1,0 +1,96 @@
+# Coral code match testing
+
+Ask a question about a spreadsheet in plain words, in any of six languages. A Coralboard SL
+(Synaptics SL2619, Torq NPU, 2 GB RAM) matches the question to one of 40 reviewed pandas scripts,
+fills in the columns and runs the script. No model writes code, and the data never leaves the
+board. A phone on the same Wi-Fi uses it through a chat page.
+
+This is an experiment, not a product. Every number below was measured on one board on
+2026-12-05.
+
+## How it works
+
+1. The board embeds the question with EmbeddingGemma-2 on the NPU (about 0.41 s).
+2. Three signals score the 40 scripts:
+   - a small softmax classifier trained on the library's example vectors;
+   - the nearest examples;
+   - BM25 keywords, weighted by how many of the question's words the library knows.
+3. The best six scripts are reranked by how many of their required columns the question names.
+4. Columns are filled from three things:
+   - a column-name embedding;
+   - word matches;
+   - category values named in the question (for example "malaria").
+5. The best script runs on the CPU. When the top two scores are close, the page says it is a
+   best guess and offers the next two scripts as one-tap buttons.
+
+## Results (160 held-out questions)
+
+| | First pick right | Right one in top three |
+|---|---|---|
+| Word overlap only, no model | 53% | 68% |
+| Nearest examples (embeddings) | 76% | 91% |
+| Classifier + nearest examples + column rerank | 84.4% | 95.6% |
+| Same + gated BM25 keywords (live) | 84.4% | 95.0% |
+
+- **Keywords:** BM25 adds no measurable gain at this sample size. Without the gate it hurt
+  non-English questions (78.8%).
+- **Auto-run:** about 72% of questions clear the confidence cutoff, and 91% of those are right.
+- **Columns:** when the script is right, the exact labelled columns are chosen 83% of the time.
+- **Language** (first pick): Spanish, French, Portuguese and Hindi are close to English.
+  Swahili is the weak spot, because the library's examples are English only.
+
+## Speed on the board
+
+| Step | Time |
+|---|---|
+| Read the question (NPU) | about 0.41 s |
+| Match the question | about 0.1 to 0.4 s |
+| Run the script | 0.05 to 1 s; the chart is most of it |
+| Start the server | about 20 s |
+
+## Layout
+
+| Path | What |
+|---|---|
+| `scripts/` | The 40 analysis scripts. Contract in `SPEC.md`: META (description, 8 examples, typed params) and `run(df, **params)` |
+| `tests/` | 320 test questions: plain, analyst, phone typing, field staff, and 103 in es/fr/pt/sw/hi, each with accepted scripts and columns |
+| `data/` | Four synthetic CSVs (sales, clinic, farm, school) with deliberate flaws. Rebuild with `make_data.py` |
+| `router.py` | Script ranking helpers, column typing and filling, evidence fit |
+| `keywords.py` | BM25 index and the score fusion used live |
+| `embed_all.py` | Runs on the board: embeds library, columns and questions into `vectors.npz` |
+| `route_eval.py`, `route_tune.py`, `hybrid_tune.py` | Accuracy evaluations (numpy only, run anywhere) |
+| `make_classifier.py` | Builds `classifier.npz` from `vectors.npz` |
+| `board_e2e.py` | End-to-end timing on the board |
+| `*.json`, `*.jsonl` | Saved results |
+| `app/` | The phone page: `server.py` (standard-library HTTP), `index.html`, `start.sh` |
+| `board/torqfix/` | Adds `--torq_device_allocator=cpu` to every Torq session. The default allocator fails on these boards with `failed to writeXram()` |
+
+## Running it
+
+The board needs:
+
+- Synaptics' `sl2610-examples` checkout with its venv and the EmbeddingGemma-2 model, at the
+  paths in `app/server.py`;
+- pandas, matplotlib and openpyxl in that venv;
+- this folder at `/home/root/exp/eda`;
+- `board/torqfix` at `/home/root/torqfix`.
+
+`app/start.sh` restarts the server on the board and forwards port 8090 from the Mac's Wi-Fi
+address. The board has no Wi-Fi, so it reaches the network over USB through the Mac. The script
+prints the link for the phone. The access code comes from the first argument or `EDA_CODE`;
+otherwise it is random.
+
+Reproduce the accuracy numbers on any machine with numpy and pandas:
+
+```sh
+python route_tune.py vectors.npz > tune.json
+python hybrid_tune.py
+```
+
+## Notes
+
+- **The page:** it copies the look of the ChatGPT web chat, but not its name or logo. The icons
+  are from Lucide (ISC, see `NOTICE`).
+- **One NPU job at a time:** the server holds a lock around each question.
+- **Uploads:** CSV (sniffed separator) or `.xlsx` up to 20 MB. Each sheet becomes a file, stored
+  on the board as CSV.

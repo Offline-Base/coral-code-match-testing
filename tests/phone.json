@@ -1,0 +1,734 @@
+[
+ {
+  "id": "phone-001",
+  "request": "whats in this file",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "overview",
+   "sample_rows"
+  ],
+  "columns": [],
+  "reviewed": true,
+  "review_note": "Added sample_rows: showing the first rows also answers what is in the file."
+ },
+ {
+  "id": "phone-002",
+  "request": "basic stats age wieght temp",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "summary_stats"
+  ],
+  "columns": [
+   "age",
+   "weight_kg",
+   "temperature_c"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-003",
+  "request": "which colums have blanks",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "missing_values",
+   "data_quality_report"
+  ],
+  "columns": [],
+  "reviewed": true,
+  "review_note": "Added data_quality_report: it reports missing cells per column."
+ },
+ {
+  "id": "phone-004",
+  "request": "any repeat rows??",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "duplicates",
+   "data_quality_report"
+  ],
+  "columns": [],
+  "reviewed": true,
+  "review_note": "Added data_quality_report: it counts duplicate rows."
+ },
+ {
+  "id": "phone-005",
+  "request": "how many diff values each colum",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "unique_counts"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "phone-006",
+  "request": "is this data clean check errors",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "data_quality_report"
+  ],
+  "columns": [],
+  "note": "broad quality ask, not one wart",
+  "reviewed": true
+ },
+ {
+  "id": "phone-007",
+  "request": "show first 10 rows",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "sample_rows"
+  ],
+  "columns": [],
+  "note": "N=10",
+  "reviewed": true
+ },
+ {
+  "id": "phone-008",
+  "request": "tell me evrything abt distance",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "column_profile"
+  ],
+  "columns": [
+   "distance_km"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-009",
+  "request": "how many of each diagnosis",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "value_counts"
+  ],
+  "columns": [
+   "diagnosis"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-010",
+  "request": "what % of revenu each region",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "percent_share"
+  ],
+  "columns": [
+   "revenue",
+   "region"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-011",
+  "request": "which products make 80% of sales",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "pareto"
+  ],
+  "columns": [
+   "product",
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-012",
+  "request": "top 10 bigest orders",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "top_n"
+  ],
+  "columns": [
+   "revenue"
+  ],
+  "note": "N=10, order high",
+  "reviewed": true
+ },
+ {
+  "id": "phone-013",
+  "request": "patients with temp over 38",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "temperature_c"
+  ],
+  "note": "op >, value 38",
+  "reviewed": true
+ },
+ {
+  "id": "phone-014",
+  "request": "total yeild per vilage",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "group_sum"
+  ],
+  "columns": [
+   "yield_kg",
+   "village"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-015",
+  "request": "avg math score per scool",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "group_mean",
+   "group_stats"
+  ],
+  "columns": [
+   "math_score",
+   "school"
+  ],
+  "reviewed": true,
+  "review_note": "Added group_stats: it includes the mean per school."
+ },
+ {
+  "id": "phone-016",
+  "request": "wait time min max avg by district",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "group_stats"
+  ],
+  "columns": [
+   "wait_minutes",
+   "district"
+  ],
+  "note": "district has mixed case on purpose",
+  "reviewed": true
+ },
+ {
+  "id": "phone-017",
+  "request": "diagnosis by sex count table",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "crosstab"
+  ],
+  "columns": [
+   "diagnosis",
+   "sex"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-018",
+  "request": "revenue by region and chanel",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "pivot_table"
+  ],
+  "columns": [
+   "revenue",
+   "region",
+   "channel"
+  ],
+  "note": "agg sum",
+  "reviewed": true
+ },
+ {
+  "id": "phone-019",
+  "request": "% kids below 50 in math each grade",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "threshold_rate"
+  ],
+  "columns": [
+   "math_score",
+   "grade"
+  ],
+  "note": "op <, value 50, group grade",
+  "reviewed": true
+ },
+ {
+  "id": "phone-020",
+  "request": "yield per hectare each crop",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "ratio_by_group"
+  ],
+  "columns": [
+   "yield_kg",
+   "field_ha",
+   "crop"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-021",
+  "request": "put ages in bands n count",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "binning"
+  ],
+  "columns": [
+   "age"
+  ],
+  "note": "clinic ages include -1",
+  "reviewed": true
+ },
+ {
+  "id": "phone-022",
+  "request": "rainfall distrbution chart",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "histogram"
+  ],
+  "columns": [
+   "rainfall_mm"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-023",
+  "request": "boxplot reading by school",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "reading_score",
+   "school"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-024",
+  "request": "any wierd huge revenue values",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "outliers_iqr"
+  ],
+  "columns": [
+   "revenue"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-025",
+  "request": "is bp normaly distributed",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "normality_check",
+   "histogram"
+  ],
+  "columns": [
+   "systolic_bp"
+  ],
+  "reviewed": true,
+  "review_note": "Added histogram: chart plus skew lets an analyst judge the shape."
+ },
+ {
+  "id": "phone-026",
+  "request": "what numbers r related to each other",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "correlation_matrix"
+  ],
+  "columns": [],
+  "reviewed": true
+ },
+ {
+  "id": "phone-027",
+  "request": "does attendance go with math scor",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "correlation_pair",
+   "linear_regression"
+  ],
+  "columns": [
+   "attendance_pct",
+   "math_score"
+  ],
+  "reviewed": true,
+  "review_note": "Added linear_regression: slope and R squared also say whether the two go together."
+ },
+ {
+  "id": "phone-028",
+  "request": "fit line yield from fertilizer",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "linear_regression"
+  ],
+  "columns": [
+   "yield_kg",
+   "fertilizer_kg"
+  ],
+  "note": "y yield_kg, x fertilizer_kg",
+  "reviewed": true
+ },
+ {
+  "id": "phone-029",
+  "request": "do meals kids read better than no meals",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "compare_two_groups",
+   "group_mean",
+   "group_stats",
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "meals_program",
+   "reading_score"
+  ],
+  "note": "yes vs no",
+  "reviewed": true,
+  "review_note": "Added group_mean, group_stats, boxplot_by_group, as in the boys vs girls item."
+ },
+ {
+  "id": "phone-030",
+  "request": "is referal linked to district stat test",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "chi_square"
+  ],
+  "columns": [
+   "referred",
+   "district"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-031",
+  "request": "missing data by region",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "missing_by_group"
+  ],
+  "columns": [
+   "region"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-032",
+  "request": "split students in 3 groups by scores n attendence",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "kmeans_segments"
+  ],
+  "columns": [
+   "math_score",
+   "reading_score",
+   "attendance_pct"
+  ],
+  "note": "k=3",
+  "reviewed": true
+ },
+ {
+  "id": "phone-033",
+  "request": "first and last visit date",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "date_range"
+  ],
+  "columns": [
+   "visit_date"
+  ],
+  "reviewed": true
+ },
+ {
+  "id": "phone-034",
+  "request": "how many kids enrolled each month",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "count_over_time"
+  ],
+  "columns": [
+   "enrolled_date"
+  ],
+  "note": "freq month",
+  "reviewed": true
+ },
+ {
+  "id": "phone-035",
+  "request": "revenu trend by month",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "trend_over_time"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "freq month, agg sum",
+  "reviewed": true
+ },
+ {
+  "id": "phone-036",
+  "request": "7 day rolling avg sales",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "moving_average"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "window 7, daily",
+  "reviewed": true
+ },
+ {
+  "id": "phone-037",
+  "request": "how much revenue grew month to month %",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "period_change"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "month over month",
+  "reviewed": true
+ },
+ {
+  "id": "phone-038",
+  "request": "avg yield by planting month",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "seasonality",
+   "trend_over_time"
+  ],
+  "columns": [
+   "yield_kg",
+   "planting_date"
+  ],
+  "note": "by month of year",
+  "reviewed": true,
+  "review_note": "Added trend_over_time (agg mean, freq month): 'by planting month' can also mean each calendar month."
+ },
+ {
+  "id": "phone-039",
+  "request": "any strange months unusual sales",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "anomalies_over_time"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "freq month",
+  "reviewed": true
+ },
+ {
+  "id": "phone-040",
+  "request": "top 3 products by revenue each month",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "top_categories_over_time"
+  ],
+  "columns": [
+   "product",
+   "revenue",
+   "order_date"
+  ],
+  "note": "K=3, freq month",
+  "reviewed": true
+ },
+ {
+  "id": "phone-041",
+  "request": "promedio rendimiento x cultivo",
+  "dataset": "farm",
+  "lang": "es",
+  "scripts": [
+   "group_mean",
+   "group_stats"
+  ],
+  "columns": [
+   "yield_kg",
+   "crop"
+  ],
+  "note": "average yield per crop",
+  "reviewed": true,
+  "review_note": "Added group_stats: it includes the mean per crop."
+ },
+ {
+  "id": "phone-042",
+  "request": "wanafunzi wangapi kila shule",
+  "dataset": "school",
+  "lang": "sw",
+  "scripts": [
+   "value_counts"
+  ],
+  "columns": [
+   "school"
+  ],
+  "note": "how many pupils in each school",
+  "reviewed": true
+ },
+ {
+  "id": "phone-043",
+  "request": "har region ka total sale",
+  "dataset": "sales",
+  "lang": "hi",
+  "scripts": [
+   "group_sum"
+  ],
+  "columns": [
+   "region",
+   "revenue"
+  ],
+  "note": "romanized Hindi: total sales for each region",
+  "reviewed": true
+ },
+ {
+  "id": "phone-044",
+  "request": "patiens plus de 60 ans",
+  "dataset": "clinic",
+  "lang": "fr",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "age"
+  ],
+  "note": "op >, value 60",
+  "reviewed": true
+ },
+ {
+  "id": "phone-045",
+  "request": "irrigado por aldeia contagem",
+  "dataset": "farm",
+  "lang": "pt",
+  "scripts": [
+   "crosstab"
+  ],
+  "columns": [
+   "irrigated",
+   "village"
+  ],
+  "note": "counts of irrigated yes/no per village",
+  "reviewed": true
+ },
+ {
+  "id": "phone-046",
+  "request": "boys vs girls math",
+  "dataset": "school",
+  "lang": "en",
+  "scripts": [
+   "compare_two_groups",
+   "group_mean",
+   "group_stats",
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "gender",
+   "math_score"
+  ],
+  "note": "ambiguous: test, averages or spread all answer it",
+  "reviewed": true
+ },
+ {
+  "id": "phone-047",
+  "request": "sales by region",
+  "dataset": "sales",
+  "lang": "en",
+  "scripts": [
+   "group_sum",
+   "percent_share",
+   "group_stats",
+   "pareto"
+  ],
+  "columns": [
+   "revenue",
+   "region"
+  ],
+  "note": "ambiguous: total, share or summary per region",
+  "reviewed": true,
+  "review_note": "Added pareto: it lists the revenue total per region, sorted."
+ },
+ {
+  "id": "phone-048",
+  "request": "rainfall vs yield",
+  "dataset": "farm",
+  "lang": "en",
+  "scripts": [
+   "correlation_pair",
+   "linear_regression"
+  ],
+  "columns": [
+   "rainfall_mm",
+   "yield_kg"
+  ],
+  "note": "ambiguous: strength or fitted line",
+  "reviewed": true
+ },
+ {
+  "id": "phone-049",
+  "request": "how is age spread out",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "histogram",
+   "column_profile",
+   "binning",
+   "summary_stats"
+  ],
+  "columns": [
+   "age"
+  ],
+  "note": "ambiguous: distribution of one column",
+  "reviewed": true,
+  "review_note": "Added summary_stats: std and quartiles describe spread."
+ },
+ {
+  "id": "phone-050",
+  "request": "weight by diagnosis",
+  "dataset": "clinic",
+  "lang": "en",
+  "scripts": [
+   "group_mean",
+   "group_stats",
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "weight_kg",
+   "diagnosis"
+  ],
+  "note": "ambiguous: average, summary or spread per diagnosis",
+  "reviewed": true
+ }
+]

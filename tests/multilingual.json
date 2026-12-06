@@ -1,0 +1,1165 @@
+[
+ {
+  "id": "multilingual-001",
+  "request": "¿Cuánto dinero entró en total por cada región?",
+  "dataset": "sales",
+  "lang": "es",
+  "scripts": [
+   "group_sum"
+  ],
+  "columns": [
+   "revenue",
+   "region"
+  ],
+  "note": "How much money came in in total for each region?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-002",
+  "request": "¿Cuántas celdas vacías hay en cada columna?",
+  "dataset": "clinic",
+  "lang": "es",
+  "scripts": [
+   "missing_values"
+  ],
+  "columns": [],
+  "note": "How many empty cells are in each column?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-003",
+  "request": "¿Qué tal rinde cada cultivo en kilos?",
+  "dataset": "farm",
+  "lang": "es",
+  "scripts": [
+   "group_mean",
+   "group_stats",
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "yield_kg",
+   "crop"
+  ],
+  "note": "How does each crop do in kilos? (ambiguous: average, stats or spread)",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-004",
+  "request": "¿Hay alumnos repetidos en la lista?",
+  "dataset": "school",
+  "lang": "es",
+  "scripts": [
+   "duplicates"
+  ],
+  "columns": [],
+  "note": "Are there repeated students in the list?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-005",
+  "request": "Muéstrame los 10 pedidos con más ingresos",
+  "dataset": "sales",
+  "lang": "es",
+  "scripts": [
+   "top_n"
+  ],
+  "columns": [
+   "revenue"
+  ],
+  "note": "Show me the 10 orders with the most revenue",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-006",
+  "request": "¿Cómo ha cambiado el número de consultas mes a mes?",
+  "dataset": "clinic",
+  "lang": "es",
+  "scripts": [
+   "count_over_time",
+   "period_change"
+  ],
+  "columns": [
+   "visit_date"
+  ],
+  "note": "How has the number of visits changed month to month? (ambiguous: counts per month or % change)",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-007",
+  "request": "¿Hay relación entre la lluvia y la cosecha?",
+  "dataset": "farm",
+  "lang": "es",
+  "scripts": [
+   "correlation_pair",
+   "linear_regression"
+  ],
+  "columns": [
+   "rainfall_mm",
+   "yield_kg"
+  ],
+  "note": "Is there a relationship between rain and harvest?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-008",
+  "request": "Quiero ver cómo se reparten las notas de matemáticas",
+  "dataset": "school",
+  "lang": "es",
+  "scripts": [
+   "histogram"
+  ],
+  "columns": [
+   "math_score"
+  ],
+  "note": "I want to see how the math marks are spread out",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-009",
+  "request": "¿Qué porcentaje de las ventas viene de cada canal?",
+  "dataset": "sales",
+  "lang": "es",
+  "scripts": [
+   "percent_share"
+  ],
+  "columns": [
+   "revenue",
+   "channel"
+  ],
+  "note": "What percent of sales comes from each channel?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-010",
+  "request": "Tabla de diagnósticos por distrito, contando pacientes",
+  "dataset": "clinic",
+  "lang": "es",
+  "scripts": [
+   "crosstab"
+  ],
+  "columns": [
+   "diagnosis",
+   "district"
+  ],
+  "note": "Table of diagnoses by district, counting patients",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-011",
+  "request": "Dame un vistazo rápido del archivo: cuántas filas, qué columnas y de qué tipo",
+  "dataset": "farm",
+  "lang": "es",
+  "scripts": [
+   "overview"
+  ],
+  "columns": [],
+  "note": "Give me a quick look at the file: how many rows, which columns and what type",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-012",
+  "request": "¿Las niñas leen mejor que los niños? ¿La diferencia es real o casualidad?",
+  "dataset": "school",
+  "lang": "es",
+  "scripts": [
+   "compare_two_groups"
+  ],
+  "columns": [
+   "reading_score",
+   "gender"
+  ],
+  "note": "Do girls read better than boys? Is the difference real or chance?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-013",
+  "request": "Promedio móvil de los ingresos en ventanas de 7 días",
+  "dataset": "sales",
+  "lang": "es",
+  "scripts": [
+   "moving_average"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "Rolling average of revenue over 7-day windows",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-014",
+  "request": "¿Qué días de la semana se espera más tiempo para ser atendido?",
+  "dataset": "clinic",
+  "lang": "es",
+  "scripts": [
+   "seasonality"
+  ],
+  "columns": [
+   "wait_minutes",
+   "visit_date"
+  ],
+  "note": "Which weekdays have the longest wait to be seen?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-015",
+  "request": "Agrupa a los agricultores en 3 tipos según hectáreas, abono y cosecha",
+  "dataset": "farm",
+  "lang": "es",
+  "scripts": [
+   "kmeans_segments"
+  ],
+  "columns": [
+   "field_ha",
+   "fertilizer_kg",
+   "yield_kg"
+  ],
+  "note": "Group the farmers into 3 types by hectares, fertilizer and harvest",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-016",
+  "request": "Porcentaje de alumnos con asistencia por debajo del 80 en cada escuela",
+  "dataset": "school",
+  "lang": "es",
+  "scripts": [
+   "threshold_rate"
+  ],
+  "columns": [
+   "attendance_pct",
+   "school"
+  ],
+  "note": "Percent of pupils with attendance below 80 in each school",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-017",
+  "request": "Combien de patients pour chaque diagnostic ?",
+  "dataset": "clinic",
+  "lang": "fr",
+  "scripts": [
+   "value_counts"
+  ],
+  "columns": [
+   "diagnosis"
+  ],
+  "note": "How many patients for each diagnosis?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-018",
+  "request": "Évolution du chiffre d'affaires mois par mois, ça monte ou ça baisse ?",
+  "dataset": "sales",
+  "lang": "fr",
+  "scripts": [
+   "trend_over_time"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "Revenue month by month, is it going up or down?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-019",
+  "request": "Rendement par hectare pour chaque village",
+  "dataset": "farm",
+  "lang": "fr",
+  "scripts": [
+   "ratio_by_group"
+  ],
+  "columns": [
+   "yield_kg",
+   "field_ha",
+   "village"
+  ],
+  "note": "Yield per hectare for each village",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-020",
+  "request": "Statistiques de base pour toutes les colonnes chiffrées : moyenne, écart-type, min, max",
+  "dataset": "school",
+  "lang": "fr",
+  "scripts": [
+   "summary_stats"
+  ],
+  "columns": [],
+  "note": "Basic statistics for all number columns: mean, std, min, max",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-021",
+  "request": "Y a-t-il des temps d'attente anormalement longs ou courts ?",
+  "dataset": "clinic",
+  "lang": "fr",
+  "scripts": [
+   "outliers_iqr"
+  ],
+  "columns": [
+   "wait_minutes"
+  ],
+  "note": "Are there abnormally long or short waiting times?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-022",
+  "request": "Quels produits font 80 % du chiffre d'affaires ?",
+  "dataset": "sales",
+  "lang": "fr",
+  "scripts": [
+   "pareto"
+  ],
+  "columns": [
+   "product",
+   "revenue"
+  ],
+  "note": "Which products make 80% of revenue?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-023",
+  "request": "Le choix de la culture dépend-il de l'irrigation ? Fais un test statistique",
+  "dataset": "farm",
+  "lang": "fr",
+  "scripts": [
+   "chi_square"
+  ],
+  "columns": [
+   "crop",
+   "irrigated"
+  ],
+  "note": "Does the choice of crop depend on irrigation? Do a statistical test",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-024",
+  "request": "Montre-moi 5 lignes prises au hasard",
+  "dataset": "school",
+  "lang": "fr",
+  "scripts": [
+   "sample_rows"
+  ],
+  "columns": [],
+  "note": "Show me 5 rows picked at random",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-025",
+  "request": "Tension systolique par district : nombre, moyenne, médiane, minimum et maximum",
+  "dataset": "clinic",
+  "lang": "fr",
+  "scripts": [
+   "group_stats"
+  ],
+  "columns": [
+   "systolic_bp",
+   "district"
+  ],
+  "note": "Systolic pressure by district: count, mean, median, min and max",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-026",
+  "request": "Quels jours les ventes ont-elles été anormalement hautes ou basses ?",
+  "dataset": "sales",
+  "lang": "fr",
+  "scripts": [
+   "anomalies_over_time"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "Which days were sales unusually high or low?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-027",
+  "request": "Fais-moi un bilan de la qualité des données : trous, doublons, valeurs impossibles",
+  "dataset": "farm",
+  "lang": "fr",
+  "scripts": [
+   "data_quality_report"
+  ],
+  "columns": [],
+  "note": "Give me a data quality check: gaps, duplicates, impossible values",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-028",
+  "request": "Note moyenne en maths par classe et par école, dans un tableau",
+  "dataset": "school",
+  "lang": "fr",
+  "scripts": [
+   "pivot_table"
+  ],
+  "columns": [
+   "math_score",
+   "grade",
+   "school"
+  ],
+  "note": "Average math score by grade and by school, in a table",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-029",
+  "request": "Quelle est la première et la dernière date de consultation ?",
+  "dataset": "clinic",
+  "lang": "fr",
+  "scripts": [
+   "date_range"
+  ],
+  "columns": [
+   "visit_date"
+  ],
+  "note": "What is the first and last visit date?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-030",
+  "request": "Les 3 produits qui rapportent le plus, mois après mois, sur un graphique",
+  "dataset": "sales",
+  "lang": "fr",
+  "scripts": [
+   "top_categories_over_time"
+  ],
+  "columns": [
+   "product",
+   "revenue",
+   "order_date"
+  ],
+  "note": "The 3 products that earn the most, month after month, on a chart",
+  "reviewed": true,
+  "review_note": "Added revenue: 'rapportent le plus' ranks products by money earned, so the numeric total column is needed."
+ },
+ {
+  "id": "multilingual-031",
+  "request": "Est-ce que le prix au kilo suit une courbe en cloche ?",
+  "dataset": "farm",
+  "lang": "fr",
+  "scripts": [
+   "normality_check",
+   "histogram"
+  ],
+  "columns": [
+   "price_per_kg"
+  ],
+  "note": "Does the price per kilo follow a bell curve?",
+  "reviewed": true,
+  "review_note": "Added histogram as an alternate: its chart plus skew also answers whether the shape is bell-like."
+ },
+ {
+  "id": "multilingual-032",
+  "request": "Les élèves qui habitent loin ont-ils de moins bonnes notes en maths ?",
+  "dataset": "school",
+  "lang": "fr",
+  "scripts": [
+   "correlation_pair",
+   "linear_regression"
+  ],
+  "columns": [
+   "distance_km",
+   "math_score"
+  ],
+  "note": "Do pupils who live far away get worse math marks?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-033",
+  "request": "Quantos valores diferentes existem em cada coluna?",
+  "dataset": "farm",
+  "lang": "pt",
+  "scripts": [
+   "unique_counts"
+  ],
+  "columns": [],
+  "note": "How many different values are there in each column?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-034",
+  "request": "Receita total por região e categoria numa tabela",
+  "dataset": "sales",
+  "lang": "pt",
+  "scripts": [
+   "pivot_table"
+  ],
+  "columns": [
+   "revenue",
+   "region",
+   "category"
+  ],
+  "note": "Total revenue by region and category in a table",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-035",
+  "request": "Mostre só os pacientes com febre acima de 38 graus",
+  "dataset": "clinic",
+  "lang": "pt",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "temperature_c"
+  ],
+  "note": "Show only the patients with a fever above 38 degrees",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-036",
+  "request": "Quantos alunos há em cada série?",
+  "dataset": "school",
+  "lang": "pt",
+  "scripts": [
+   "value_counts"
+  ],
+  "columns": [
+   "grade"
+  ],
+  "note": "How many pupils are in each grade?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-037",
+  "request": "Me conta tudo sobre a coluna de desconto",
+  "dataset": "sales",
+  "lang": "pt",
+  "scripts": [
+   "column_profile"
+  ],
+  "columns": [
+   "discount_pct"
+  ],
+  "note": "Tell me everything about the discount column",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-038",
+  "request": "Em quais distritos faltam mais dados?",
+  "dataset": "clinic",
+  "lang": "pt",
+  "scripts": [
+   "missing_by_group"
+  ],
+  "columns": [
+   "district"
+  ],
+  "note": "In which districts is the most data missing?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-039",
+  "request": "Divida a área dos campos em 5 faixas e conte quantos caem em cada uma",
+  "dataset": "farm",
+  "lang": "pt",
+  "scripts": [
+   "binning"
+  ],
+  "columns": [
+   "field_ha"
+  ],
+  "note": "Split field area into 5 bands and count how many fall in each",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-040",
+  "request": "Compare a dispersão das notas de leitura entre as escolas com um gráfico de caixa",
+  "dataset": "school",
+  "lang": "pt",
+  "scripts": [
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "reading_score",
+   "school"
+  ],
+  "note": "Compare the spread of reading scores between schools with a box chart",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-041",
+  "request": "Quanto as vendas cresceram de um mês para o outro, em porcentagem?",
+  "dataset": "sales",
+  "lang": "pt",
+  "scripts": [
+   "period_change"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "How much did sales grow from one month to the next, in percent?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-042",
+  "request": "Correlação entre todas as variáveis numéricas, quais andam juntas?",
+  "dataset": "clinic",
+  "lang": "pt",
+  "scripts": [
+   "correlation_matrix"
+  ],
+  "columns": [],
+  "note": "Correlation between all numeric variables, which move together?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-043",
+  "request": "Produção média em cada safra",
+  "dataset": "farm",
+  "lang": "pt",
+  "scripts": [
+   "group_mean"
+  ],
+  "columns": [
+   "yield_kg",
+   "season"
+  ],
+  "note": "Average harvest in each season",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-044",
+  "request": "Quanto a nota de matemática sobe para cada ponto a mais de frequência? Ajuste uma reta",
+  "dataset": "school",
+  "lang": "pt",
+  "scripts": [
+   "linear_regression"
+  ],
+  "columns": [
+   "math_score",
+   "attendance_pct"
+  ],
+  "note": "How much does the math score rise for each extra point of attendance? Fit a line",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-045",
+  "request": "Quantos pedidos tivemos por semana?",
+  "dataset": "sales",
+  "lang": "pt",
+  "scripts": [
+   "count_over_time"
+  ],
+  "columns": [
+   "order_date"
+  ],
+  "note": "How many orders did we have per week?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-046",
+  "request": "Os 10 pacientes que mais esperaram",
+  "dataset": "clinic",
+  "lang": "pt",
+  "scripts": [
+   "top_n"
+  ],
+  "columns": [
+   "wait_minutes"
+  ],
+  "note": "The 10 patients who waited longest",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-047",
+  "request": "Quantas parcelas de cada cultura em cada aldeia?",
+  "dataset": "farm",
+  "lang": "pt",
+  "scripts": [
+   "crosstab"
+  ],
+  "columns": [
+   "crop",
+   "village"
+  ],
+  "note": "How many plots of each crop in each village?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-048",
+  "request": "Como estão as notas de matemática em cada escola?",
+  "dataset": "school",
+  "lang": "pt",
+  "scripts": [
+   "group_mean",
+   "group_stats",
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "math_score",
+   "school"
+  ],
+  "note": "How are the math scores in each school? (ambiguous)",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-049",
+  "request": "Jumla ya mapato kwa kila bidhaa",
+  "dataset": "sales",
+  "lang": "sw",
+  "scripts": [
+   "group_sum"
+  ],
+  "columns": [
+   "revenue",
+   "product"
+  ],
+  "note": "Total revenue for each product",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-050",
+  "request": "Wagonjwa wangapi walikuja kila mwezi?",
+  "dataset": "clinic",
+  "lang": "sw",
+  "scripts": [
+   "count_over_time"
+  ],
+  "columns": [
+   "visit_date"
+  ],
+  "note": "How many patients came each month?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-051",
+  "request": "Mashamba yanayomwagiliwa yanavuna zaidi kuliko yasiyomwagiliwa? Je, tofauti ni ya kweli?",
+  "dataset": "farm",
+  "lang": "sw",
+  "scripts": [
+   "compare_two_groups"
+  ],
+  "columns": [
+   "yield_kg",
+   "irrigated"
+  ],
+  "note": "Do irrigated fields harvest more than non-irrigated ones? Is the difference real?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-052",
+  "request": "Nionyeshe mistari mitano ya kwanza",
+  "dataset": "school",
+  "lang": "sw",
+  "scripts": [
+   "sample_rows"
+  ],
+  "columns": [],
+  "note": "Show me the first five rows",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-053",
+  "request": "Asilimia ya wagonjwa waliopewa rufaa katika kila wilaya",
+  "dataset": "clinic",
+  "lang": "sw",
+  "scripts": [
+   "threshold_rate",
+   "crosstab"
+  ],
+  "columns": [
+   "referred",
+   "district"
+  ],
+  "note": "Percent of patients referred in each district (ambiguous: rate per group or cross-table with row %)",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-054",
+  "request": "Je, kuna mauzo yaliyoandikwa mara mbili kwenye faili?",
+  "dataset": "sales",
+  "lang": "sw",
+  "scripts": [
+   "duplicates"
+  ],
+  "columns": [],
+  "note": "Are there sales written down twice in the file?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-055",
+  "request": "Mvua ilinyesha kiasi gani kwa kawaida? Nionyeshe mgawanyo wa mvua",
+  "dataset": "farm",
+  "lang": "sw",
+  "scripts": [
+   "histogram"
+  ],
+  "columns": [
+   "rainfall_mm"
+  ],
+  "note": "How much rain usually fell? Show me the rainfall distribution",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-056",
+  "request": "Idadi ya wavulana na wasichana katika kila shule",
+  "dataset": "school",
+  "lang": "sw",
+  "scripts": [
+   "crosstab"
+  ],
+  "columns": [
+   "gender",
+   "school"
+  ],
+  "note": "Number of boys and girls in each school",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-057",
+  "request": "Bei ya bidhaa moja kwa kila kundi: wastani, ya chini kabisa na ya juu kabisa",
+  "dataset": "sales",
+  "lang": "sw",
+  "scripts": [
+   "group_stats"
+  ],
+  "columns": [
+   "unit_price",
+   "category"
+  ],
+  "note": "Unit price for each category: average, lowest and highest",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-058",
+  "request": "Kuna uzito wowote usio wa kawaida, ulio mbali sana na wengine?",
+  "dataset": "clinic",
+  "lang": "sw",
+  "scripts": [
+   "outliers_iqr"
+  ],
+  "columns": [
+   "weight_kg"
+  ],
+  "note": "Is there any unusual weight, far from the others?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-059",
+  "request": "Mbolea na mavuno vina uhusiano gani?",
+  "dataset": "farm",
+  "lang": "sw",
+  "scripts": [
+   "correlation_pair",
+   "linear_regression"
+  ],
+  "columns": [
+   "fertilizer_kg",
+   "yield_kg"
+  ],
+  "note": "How are fertilizer and harvest related?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-060",
+  "request": "Kuna data ngapi zinazokosekana katika kila safu?",
+  "dataset": "school",
+  "lang": "sw",
+  "scripts": [
+   "missing_values"
+  ],
+  "columns": [],
+  "note": "How much data is missing in each column?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-061",
+  "request": "Wastani wa mapato kwa kila siku ya wiki",
+  "dataset": "sales",
+  "lang": "sw",
+  "scripts": [
+   "seasonality"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "Average revenue for each day of the week",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-062",
+  "request": "Nieleze kila kitu kuhusu safu ya umri",
+  "dataset": "clinic",
+  "lang": "sw",
+  "scripts": [
+   "column_profile"
+  ],
+  "columns": [
+   "age"
+  ],
+  "note": "Tell me everything about the age column",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-063",
+  "request": "Ni vijiji gani vinavyotoa asilimia themanini ya mavuno yote?",
+  "dataset": "farm",
+  "lang": "sw",
+  "scripts": [
+   "pareto"
+  ],
+  "columns": [
+   "village",
+   "yield_kg"
+  ],
+  "note": "Which villages produce eighty percent of all the harvest?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-064",
+  "request": "Faili hili lina mistari mingapi, na kila safu ina aina gani ya data?",
+  "dataset": "school",
+  "lang": "sw",
+  "scripts": [
+   "overview"
+  ],
+  "columns": [],
+  "note": "How many rows does this file have, and what type of data is in each column?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-065",
+  "request": "हर क्षेत्र का कुल बिक्री में कितना प्रतिशत हिस्सा है?",
+  "dataset": "sales",
+  "lang": "hi",
+  "scripts": [
+   "percent_share"
+  ],
+  "columns": [
+   "revenue",
+   "region"
+  ],
+  "note": "What percent share of total sales does each region have?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-066",
+  "request": "मरीज़ों के शरीर के तापमान का वितरण दिखाओ",
+  "dataset": "clinic",
+  "lang": "hi",
+  "scripts": [
+   "histogram"
+  ],
+  "columns": [
+   "temperature_c"
+  ],
+  "note": "Show the distribution of patients' body temperature",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-067",
+  "request": "हर फसल की कुल पैदावार कितनी हुई?",
+  "dataset": "farm",
+  "lang": "hi",
+  "scripts": [
+   "group_sum"
+  ],
+  "columns": [
+   "yield_kg",
+   "crop"
+  ],
+  "note": "What was the total yield of each crop?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-068",
+  "request": "गणित और पढ़ने के अंकों में कितना संबंध है?",
+  "dataset": "school",
+  "lang": "hi",
+  "scripts": [
+   "correlation_pair",
+   "linear_regression"
+  ],
+  "columns": [
+   "math_score",
+   "reading_score"
+  ],
+  "note": "How related are math and reading scores?",
+  "reviewed": true,
+  "review_note": "Added linear_regression as an alternate, matching the other 'how related are X and Y' items (007, 032, 059)."
+ },
+ {
+  "id": "multilingual-069",
+  "request": "हर महीने की कुल कमाई कैसे बदली, ऊपर गई या नीचे?",
+  "dataset": "sales",
+  "lang": "hi",
+  "scripts": [
+   "trend_over_time",
+   "period_change"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "How did each month's total earnings change, up or down?",
+  "reviewed": true,
+  "review_note": "Added period_change as an alternate: 'how did each month's total change' is also answered by a month-over-month change table."
+ },
+ {
+  "id": "multilingual-070",
+  "request": "क्या लिंग और इलाज के नतीजे में कोई संबंध है? सांख्यिकीय जाँच करो",
+  "dataset": "clinic",
+  "lang": "hi",
+  "scripts": [
+   "chi_square"
+  ],
+  "columns": [
+   "sex",
+   "outcome"
+  ],
+  "note": "Is there a link between sex and treatment outcome? Do a statistical test",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-071",
+  "request": "किन गाँवों में सबसे ज़्यादा जानकारी छूटी हुई है?",
+  "dataset": "farm",
+  "lang": "hi",
+  "scripts": [
+   "missing_by_group"
+  ],
+  "columns": [
+   "village"
+  ],
+  "note": "Which villages have the most information missing?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-072",
+  "request": "स्कूल से घर की दूरी को 4 हिस्सों में बाँटो और हर हिस्से में बच्चे गिनो",
+  "dataset": "school",
+  "lang": "hi",
+  "scripts": [
+   "binning"
+  ],
+  "columns": [
+   "distance_km"
+  ],
+  "note": "Split the distance from school into 4 parts and count children in each",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-073",
+  "request": "10 प्रतिशत से ज़्यादा छूट वाले ऑर्डर दिखाओ",
+  "dataset": "sales",
+  "lang": "hi",
+  "scripts": [
+   "filter_rows"
+  ],
+  "columns": [
+   "discount_pct"
+  ],
+  "note": "Show orders with more than 10 percent discount",
+  "reviewed": true,
+  "review_note": "Threshold changed from 20 to 10: discount_pct only takes 0, 5, 10 and 15, so 'more than 20' matched no rows."
+ },
+ {
+  "id": "multilingual-074",
+  "request": "हर बीमारी में मरीज़ों को कितना इंतज़ार करना पड़ता है?",
+  "dataset": "clinic",
+  "lang": "hi",
+  "scripts": [
+   "group_mean",
+   "group_stats",
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "wait_minutes",
+   "diagnosis"
+  ],
+  "note": "How long do patients have to wait for each illness? (ambiguous)",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-075",
+  "request": "बुवाई की तारीखें कब से कब तक हैं?",
+  "dataset": "farm",
+  "lang": "hi",
+  "scripts": [
+   "date_range"
+  ],
+  "columns": [
+   "planting_date"
+  ],
+  "note": "From when to when do the planting dates run?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-076",
+  "request": "हाज़िरी, गणित और पढ़ने के अंकों के आधार पर बच्चों को तीन समूहों में बाँटो",
+  "dataset": "school",
+  "lang": "hi",
+  "scripts": [
+   "kmeans_segments"
+  ],
+  "columns": [
+   "attendance_pct",
+   "math_score",
+   "reading_score"
+  ],
+  "note": "Divide children into three groups based on attendance, math and reading scores",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-077",
+  "request": "पिछले साल के मुकाबले इस साल बिक्री कितने प्रतिशत बढ़ी?",
+  "dataset": "sales",
+  "lang": "hi",
+  "scripts": [
+   "period_change"
+  ],
+  "columns": [
+   "revenue",
+   "order_date"
+  ],
+  "note": "By what percent did sales grow this year compared to last year?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-078",
+  "request": "हर ज़िले में मरीज़ों की उम्र का फैलाव बॉक्स चार्ट में दिखाओ",
+  "dataset": "clinic",
+  "lang": "hi",
+  "scripts": [
+   "boxplot_by_group"
+  ],
+  "columns": [
+   "age",
+   "district"
+  ],
+  "note": "Show the spread of patients' ages in each district as a box chart",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-079",
+  "request": "हर कॉलम में कितने अलग-अलग मान हैं?",
+  "dataset": "farm",
+  "lang": "hi",
+  "scripts": [
+   "unique_counts"
+  ],
+  "columns": [],
+  "note": "How many different values are in each column?",
+  "reviewed": true
+ },
+ {
+  "id": "multilingual-080",
+  "request": "हर महीने कितने बच्चों का दाखिला हुआ, और कौन-सा महीना असामान्य रहा?",
+  "dataset": "school",
+  "lang": "hi",
+  "scripts": [
+   "anomalies_over_time",
+   "count_over_time"
+  ],
+  "columns": [
+   "enrolled_date"
+  ],
+  "note": "How many children enrolled each month, and which month was unusual? (ambiguous)",
+  "reviewed": true
+ }
+]

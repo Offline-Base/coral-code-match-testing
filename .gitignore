@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv*/
+uploads/
+app/server.out
+app/server.err
+.DS_Store
