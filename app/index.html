@@ -276,7 +276,7 @@ select.ctl[multiple] { height: auto; min-height: 96px; padding: 6px 8px; }
           <p class="disclaimer chat">Answers are computed on this board and can be wrong. Check important numbers.</p>
           <form class="composer" id="composer" autocomplete="off">
             <button class="cbtn" id="plus" type="button" aria-label="Add a file" aria-haspopup="menu"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></button>
-            <textarea id="q" rows="1" placeholder="Ask about your data" enterkeyhint="send" aria-label="Your question"></textarea>
+            <textarea id="q" rows="1" placeholder="Ask anything" enterkeyhint="send" aria-label="Your question"></textarea>
             <button class="pick" id="pick" type="button" aria-haspopup="menu" aria-label="Choose a file"><span id="pickname">file</span><svg class="i s" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
             <button class="send" id="send" type="submit" aria-label="Send"><svg class="i" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button>
           </form>
@@ -412,7 +412,7 @@ const SUG_ICONS = [["chart", "#3c66bf"], ["sigma", "#10a37f"], ["calendar", "#e8
 function pickFile(name) {
   FILE = name; localStorage.file = name;
   const f = fileByName(name);
-  $("#pickname").textContent = name; Q.placeholder = `Ask about ${name}`;
+  $("#pickname").textContent = name; Q.placeholder = "Ask anything";
   const sg = $("#suggest"); sg.replaceChildren();
   f.suggest.slice(0, 4).forEach((s, i) => {
     const ic = svg(SUG_ICONS[i % 4][0]); ic.style.color = SUG_ICONS[i % 4][1];

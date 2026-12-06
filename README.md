@@ -8,6 +8,23 @@ board. A phone on the same Wi-Fi uses it through a chat page.
 This is an experiment, not a product. Every number below was measured on one board on
 2026-12-05.
 
+## Demo
+
+[![Phone walkthrough: click to play](demo/poster.png)](demo/ask-your-data-demo.mp4)
+
+[`demo/ask-your-data-demo.mp4`](demo/ask-your-data-demo.mp4) (87 s, phone size). It was recorded
+on 2026-12-06 against the live board, in a headless browser driven by `demo/record.js`. The
+captions and the blue tap marker are added for the video only. In order, it shows:
+
+1. A question in English.
+2. The details line, which shows which script ran on which columns.
+3. The same question in Swahili.
+4. A Spanish question on another file.
+5. A best guess, then one tap to run the other choice.
+6. An Excel upload, then a question about it.
+7. The raw rows, searched and sorted.
+8. Dark mode.
+
 ## How it works
 
 1. The board embeds the question with EmbeddingGemma-2 on the NPU (about 0.41 s).
